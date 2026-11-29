@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 venv/
 .env
+data/processed/document_embeddings.npz
 
 pdfs_etc/
 doc/

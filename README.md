@@ -8,11 +8,12 @@ Developed as part of the WFP2 course at FH Campus Wien.
 
 - Structured interview data built from 15 synthetic transcripts
 - BM25 keyword search across interview answers and official information
-- Search returns up to 20 positive-scoring results by default
+- Semantic search using multilingual sentence embeddings
+- BM25 returns up to 20 positive-scoring results by default
 - Evaluation on 14 test queries using a graded Silver Standard
 - Precision@10, Recall@10, MRR@10, and nDCG@10 metrics
 
-Semantic retrieval and LLM-based answer generation are not implemented yet.
+LLM-based answer generation is not implemented yet.
 
 ## Data
 
@@ -31,7 +32,7 @@ All people, interviews, and experiences in this project are synthetic. They do n
 
 ## Setup
 
-Create and activate a virtual environment, then install the dependency:
+Create and activate a virtual environment, then install the dependencies:
 
 ```bash
 python -m venv .venv
@@ -78,6 +79,16 @@ python scripts/generate_bm25_results.py
 ```
 
 This writes up to 20 positive-scoring results per query to `results/bm25/` as `bm25_q01_top20.json`, `bm25_q02_top20.json`, and so on.
+
+## Semantic Search
+
+Run a single query:
+
+```bash
+python scripts/semantic_search.py "wohnung kosten paris" --json
+```
+
+The first run downloads the multilingual embedding model and caches document embeddings in `data/processed/document_embeddings.npz`. Later searches reuse the cache; it is rebuilt when the documents or model change. Results are ranked by cosine similarity.
 
 ## Evaluation
 
