@@ -1,5 +1,6 @@
 # scripts/generate_bm25_results.py
 
+import argparse
 import json
 import os
 import subprocess
@@ -11,12 +12,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 EVALUATION_DIR = ROOT / "data" / "evaluation"
 TEST_QUERIES_FILE = EVALUATION_DIR / "test_queries.json"
-RESULTS_DIR = ROOT / "results" / "bm25"
+RESULTS_DIRS = {
+    "bm25": ROOT / "results" / "bm25",
+    "bm25_unboosted": ROOT / "results" / "bm25_unboosted",
+}
 
 BM25_SCRIPT = ROOT / "scripts" / "bm25_search.py"
 
 
-def run_bm25_search(query: str, top_k: int = 20) -> dict:
+def run_bm25_search(
+    query: str,
+    top_k: int = 20,
+    no_official_boost: bool = False,
+) -> dict:
     """Führt das bestehende BM25-Skript aus und liefert die JSON-Ausgabe."""
 
     command = [
@@ -27,6 +35,8 @@ def run_bm25_search(query: str, top_k: int = 20) -> dict:
         str(top_k),
         "--json",
     ]
+    if no_official_boost:
+        command.append("--no-official-boost")
 
     result = subprocess.run(
         command,
@@ -48,6 +58,16 @@ def run_bm25_search(query: str, top_k: int = 20) -> dict:
 
 
 def main():
+    parser = argparse.ArgumentParser(
+        description="Generate BM25 results for all evaluation queries."
+    )
+    parser.add_argument(
+        "--no-official-boost",
+        action="store_true",
+        help="Save unboosted results separately from the default BM25 results.",
+    )
+    args = parser.parse_args()
+
     if not TEST_QUERIES_FILE.exists():
         raise FileNotFoundError(
             f"Testfragen nicht gefunden: {TEST_QUERIES_FILE}"
@@ -68,9 +88,14 @@ def main():
             "In test_queries.json wurden keine Testfragen gefunden."
         )
 
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    retriever = "bm25_unboosted" if args.no_official_boost else "bm25"
+    results_dir = RESULTS_DIRS[retriever]
+    results_dir.mkdir(parents=True, exist_ok=True)
 
-    print(f"Starte BM25-Evaluation für {len(test_queries)} Testfragen.\n")
+    print(
+        f"Starte BM25-Evaluation ({retriever}) "
+        f"für {len(test_queries)} Testfragen.\n"
+    )
 
     for test_query in test_queries:
         query_id = test_query["query_id"]
@@ -79,7 +104,11 @@ def main():
         print(f"[{query_id}] {query}")
 
         try:
-            search_result = run_bm25_search(query, top_k=20)
+            search_result = run_bm25_search(
+                query,
+                top_k=20,
+                no_official_boost=args.no_official_boost,
+            )
         except Exception as error:
             print(f"  Fehler: {error}\n")
             continue
@@ -88,20 +117,21 @@ def main():
             "query_id": query_id,
             "query": query,
             "information_need": test_query.get("information_need"),
-            "retriever": "bm25",
+            "retriever": retriever,
+            "official_boost": not args.no_official_boost,
             "top_k": 20,
             "results": search_result.get("results", []),
         }
 
-        output_filename = f"bm25_{query_id.lower()}_top20.json"
-        output_path = RESULTS_DIR / output_filename
+        output_filename = f"{retriever}_{query_id.lower()}_top20.json"
+        output_path = results_dir / output_filename
 
         with output_path.open("w", encoding="utf-8") as file:
             json.dump(output, file, ensure_ascii=False, indent=2)
 
         print(f"  Gespeichert: {output_path.relative_to(ROOT)}\n")
 
-    print("BM25-Evaluation abgeschlossen.")
+    print(f"BM25-Evaluation ({retriever}) abgeschlossen.")
 
 
 if __name__ == "__main__":

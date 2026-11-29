@@ -69,7 +69,7 @@ def load_documents():
     return documents
 
 
-def search(query, documents, top_k=20):
+def search(query, documents, top_k=20, official_boost=True):
     tokenized_corpus = [
         tokenize(document["text"])
         for document in documents
@@ -85,7 +85,7 @@ def search(query, documents, top_k=20):
     scores = bm25.get_scores(tokenized_query)
 
     def get_boost(document):
-        if document["source_type"] == "official":
+        if official_boost and document["source_type"] == "official":
             return 1.2
         return 1.0
 
@@ -161,6 +161,11 @@ def main():
         action="store_true",
         help="Ergebnis als JSON ausgeben"
     )
+    parser.add_argument(
+        "--no-official-boost",
+        action="store_true",
+        help="Offizielle Dokumente nicht zusätzlich gewichten",
+    )
 
     parser.add_argument(
     "--output",
@@ -171,12 +176,18 @@ def main():
     args = parser.parse_args()
 
     documents = load_documents()
-    results = search(args.query, documents, top_k=args.top_k)
+    results = search(
+        args.query,
+        documents,
+        top_k=args.top_k,
+        official_boost=not args.no_official_boost,
+    )
 
     if args.json or args.output:
         result = {
             "query": args.query,
             "top_k": args.top_k,
+            "official_boost": not args.no_official_boost,
             "results": results
         }
 
