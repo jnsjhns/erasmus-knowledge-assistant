@@ -1,0 +1,217 @@
+{
+  "query_id": "Q13",
+  "query": "Wie hoch sind die monatlichen Ausgaben für Austauschstudierende in Paris und wie können sie ihr Budget planen?",
+  "query_field": "information_need",
+  "keyword_query": "monatliche ausgaben paris",
+  "information_need": "Wie hoch sind die monatlichen Ausgaben für Austauschstudierende in Paris und wie können sie ihr Budget planen?",
+  "retriever": "semantic_chunked_information_need",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunking_strategy": "fixed",
+  "chunk_size_tokens": 100,
+  "chunk_overlap_tokens": 20,
+  "sentence_overlap_count": null,
+  "include_question_context": false,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.7256,
+      "base_score": 0.7256,
+      "document_id": "EXT_01",
+      "source_type": "external",
+      "topic": "living_costs",
+      "text": "Für ein WG-Zimmer in Paris werden etwa 600 bis 900 Euro pro Monat genannt. Für Einkäufe und Mahlzeiten rechnet Erasmus Place mit etwa 200 bis 300 Euro monatlich. Für den studentischen Navigo-Imagine-R-Tarif wird ein zusätzlicher monatlicher Transportposten angegeben.",
+      "matched_text": "Für ein WG-Zimmer in Paris werden etwa 600 bis 900 Euro pro Monat genannt. Für Einkäufe und Mahlzeiten rechnet Erasmus Place mit etwa 200 bis 300 Euro monatlich. Für den studentischen Navigo-Imagine-R-Tarif wird ein zusätzlicher monatlicher Transportposten angegeben."
+    },
+    {
+      "rank": 2,
+      "score": 0.7177,
+      "base_score": 0.7177,
+      "document_id": "OFF_09",
+      "source_type": "official",
+      "topic": "living_costs",
+      "text": "Die ISEP schätzt die monatlichen Lebenshaltungskosten in Paris auf etwa 700 bis 1.100 Euro. Dieser Betrag umfasst Unterkunft, Verpflegung und Transport. Die tatsächlichen Kosten hängen insbesondere von der Wohnform und Lage ab.",
+      "matched_text": "Die ISEP schätzt die monatlichen Lebenshaltungskosten in Paris auf etwa 700 bis 1.100 Euro. Dieser Betrag umfasst Unterkunft, Verpflegung und Transport. Die tatsächlichen Kosten hängen insbesondere von der Wohnform und Lage ab."
+    },
+    {
+      "rank": 3,
+      "score": 0.6876,
+      "base_score": 0.6876,
+      "document_id": "p13_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe in einem Studentenwohnheim gewohnt und ungefähr 600 Euro im Monat für das Zimmer bezahlt. Mein gesamtes Budget lag bei ungefähr 900 Euro, deshalb musste ich bei anderen Ausgaben schon aufpassen.\n Paris ist natürlich teuer, vor allem beim Essen und bei spontanen Unternehmungen. Ich bin meistens mit der Metro gefahren oder zu Fuß gegangen und habe nicht ständig in Restaurants gegessen. Dadurch ging es einigermaßen, aber besonders viel finanzieller Spielraum war nicht da.",
+      "matched_text": "Ich habe in einem Studentenwohnheim gewohnt und ungefähr 600 Euro im Monat für das Zimmer bezahlt. Mein gesamtes Budget lag bei ungefähr 900 Euro, deshalb musste ich bei anderen Ausgaben schon aufpassen. Paris ist natürlich teuer, vor allem beim Essen und bei spontanen Unternehmungen. Ich bin meistens mit der Metro gefahren oder zu Fuß gegangen und habe nicht ständig in Restaurants gegessen. Dadurch ging es einigermaßen, aber besonders viel finanzieller Spielraum war nicht da."
+    },
+    {
+      "rank": 4,
+      "score": 0.6774,
+      "base_score": 0.6774,
+      "document_id": "p07_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne im Wohnheim Maison de l'Inde, also in einem Zimmer auf dem Campus der Cité. Das ist praktisch, und man trifft ständig andere Studierende. Die genauen Kosten möchte ich nicht aus dem Kopf nennen, weil ich sie nicht sicher habe. Insgesamt ist Paris aber deutlich teurer als Bologna, vor allem Essen gehen und Cafés. Ich bin meistens mit der Métro oder zu Fuß unterwegs. Ich rechne ziemlich genau, was ich ausgebe, sonst läuft es schnell aus dem Ruder.",
+      "matched_text": "Ich wohne im Wohnheim Maison de l'Inde, also in einem Zimmer auf dem Campus der Cité. Das ist praktisch, und man trifft ständig andere Studierende. Die genauen Kosten möchte ich nicht aus dem Kopf nennen, weil ich sie nicht sicher habe. Insgesamt ist Paris aber deutlich teurer als Bologna, vor allem Essen gehen und Cafés. Ich bin meistens mit der Métro oder zu Fuß unterwegs. Ich rechne ziemlich genau, was ich ausgebe, sonst läuft"
+    },
+    {
+      "rank": 5,
+      "score": 0.6725,
+      "base_score": 0.6725,
+      "document_id": "p11_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne in einer WG im 15. Arrondissement und zahle ungefähr 700 Euro im Monat. Mein Gesamtbudget liegt bei etwa 1.200 Euro, also muss ich schon ein bisschen aufpassen.\n Paris ist nicht gerade billig, besonders wenn man oft auswärts isst oder spontan irgendwo hingeht. Andererseits kann man einiges zu Fuß oder mit dem Fahrrad machen, und dadurch spare ich zumindest bei den Fahrten.\n Das Zusammenleben in der WG ist nicht immer ganz einfach. Meine Mitbewohner sind teilweise ziemlich kindisch, gerade bei Ordnung und gemeinsamen Regeln. Es ist nichts Dramatisches, aber es nervt, wenn man nach einem langen Studientag nach Hause kommt und sich dann noch über Kleinigkeiten ärgern muss.",
+      "matched_text": "Ich wohne in einer WG im 15. Arrondissement und zahle ungefähr 700 Euro im Monat. Mein Gesamtbudget liegt bei etwa 1.200 Euro, also muss ich schon ein bisschen aufpassen. Paris ist nicht gerade billig, besonders wenn man oft auswärts isst oder spontan irgendwo hingeht. Andererseits kann man einiges zu Fuß oder mit dem Fahrrad machen, und dadurch spare ich zumindest bei den Fahrten. Das Zusammenleben in der WG ist nicht immer ganz einfach. Meine Mit"
+    },
+    {
+      "rank": 6,
+      "score": 0.6639,
+      "base_score": 0.6639,
+      "document_id": "p03_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne in einer 3er-WG in Belleville, im 20. Arrondissement, mit einer Französin und einem Spanier. Das ist echt nett, lebendig, viel los abends. Mein Zimmer kostet 1.050 Euro warm, das ist schon happig, aber für Paris wohl nicht ungewöhnlich. Insgesamt habe ich ca. 2.100 Euro im Monat zur Verfügung, durch das Werkstudentengehalt und den Erasmus-Zuschuss. Dadurch ist es bei mir komfortabel, ich muss nicht jeden Euro umdrehen. Wenn ich nur vom Zuschuss leben müsste, wäre es dagegen ziemlich eng, das sieht man bei anderen hier. Ich fahre viel Rad und Métro, Essen und Cafés gehen schnell ins Geld, aber das ist mir egal. Meine Sorge ist eher der Winter, die Altbauwohnung ist bestimmt schlecht isoliert, mal sehen, wie kalt es wird.",
+      "matched_text": "Ich wohne in einer 3er-WG in Belleville, im 20. Arrondissement, mit einer Französin und einem Spanier. Das ist echt nett, lebendig, viel los abends. Mein Zimmer kostet 1.050 Euro warm, das ist schon happig, aber für Paris wohl nicht ungewöhnlich. Insgesamt habe ich ca. 2.100 Euro im Monat zur Verfügung, durch das Werkstudentengehalt und den Erasmus-Zuschuss. Dadurch ist es bei mir"
+    },
+    {
+      "rank": 7,
+      "score": 0.6589,
+      "base_score": 0.6589,
+      "document_id": "p09_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Wie gesagt: anfangs Airbnb, und nach etwa drei, vier Wochen habe ich über eine Online-Annonce eine WG gefunden. Zwei Mitbewohner, eine Französin und ein Franzose, in Vanves, also quasi um die Ecke von der ISEP – mit dem Fahrrad war ich in zehn Minuten an der Schule. Das Zimmer hat mich rund 700 Euro im Monat gekostet, mit Nebenkosten. Dort habe ich mich dann wirklich sehr wohlgefühlt, vor allem auch wegen der Mitbewohner, mit denen ich viel Zeit verbracht habe und über die ich erst richtig ins französische Alltagsleben reingekommen bin.\n Die Lebenshaltungskosten insgesamt: Paris ist teuer, keine Frage. Ich würde sagen, ohne Miete brauchte ich so 600 bis 700 Euro im Monat, wenn man mal richtig fein essen geht, auch mehr. Erasmus-Zuschuss von zu Hause, etwas Erspartes, dann passt das – aber ein Hotel-Budget sollte man nicht planen.",
+      "matched_text": "gekostet, mit Nebenkosten. Dort habe ich mich dann wirklich sehr wohlgefühlt, vor allem auch wegen der Mitbewohner, mit denen ich viel Zeit verbracht habe und über die ich erst richtig ins französische Alltagsleben reingekommen bin. Die Lebenshaltungskosten insgesamt: Paris ist teuer, keine Frage. Ich würde sagen, ohne Miete brauchte ich so 600 bis 700 Euro im Monat, wenn man mal richtig fein essen geht, auch mehr. Erasmus-"
+    },
+    {
+      "rank": 8,
+      "score": 0.6359,
+      "base_score": 0.6359,
+      "document_id": "p05_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne in einer WG im 13. Arrondissement, ein Zimmer mit eigenem Bad, aber geteilter Küche und Wohnzimmer. Die Miete liegt bei etwa 750 Euro im Monat, was für Paris noch okay ist, aber schon ein großer Teil meines Budgets.\n Die Lebenshaltungskosten insgesamt sind deutlich höher als in Turin. Essen gehen, Metro-Tickets, selbst Supermarkt – alles ist teurer. Ich versuche, durch Kochen zu Hause und ein bisschen Budgetplanung gegenzusteuern. Aber klar: Paris ist keine günstige Stadt, das merkt man jeden Monat.",
+      "matched_text": "Ich wohne in einer WG im 13. Arrondissement, ein Zimmer mit eigenem Bad, aber geteilter Küche und Wohnzimmer. Die Miete liegt bei etwa 750 Euro im Monat, was für Paris noch okay ist, aber schon ein großer Teil meines Budgets. Die Lebenshaltungskosten insgesamt sind deutlich höher als in Turin. Essen gehen, Metro-Tickets, selbst Supermarkt – alles ist teurer. Ich versuche, durch Kochen zu Hause und"
+    },
+    {
+      "rank": 9,
+      "score": 0.6304,
+      "base_score": 0.6304,
+      "document_id": "OFF_08",
+      "source_type": "official",
+      "topic": "erasmus_funding",
+      "text": "Die Erasmus+-Förderung ist ein Zuschuss zu den zusätzlichen Lebenshaltungskosten während eines Studien- oder Praktikumsaufenthalts im Ausland. Für Mobilität zwischen EU-Mitgliedstaaten unterscheidet der Erasmus+ Programme Guide 2026 Ländergruppen nach Lebenshaltungskosten. Für ein Zielland mit höheren Lebenshaltungskosten, etwa Frankreich, liegt der höhere Förderbereich bei etwa 348 bis 674 Euro pro Monat. Der konkrete Betrag wird von der nationalen Agentur und der entsendenden Hochschule festgelegt.",
+      "matched_text": "bei etwa 348 bis 674 Euro pro Monat. Der konkrete Betrag wird von der nationalen Agentur und der entsendenden Hochschule festgelegt."
+    },
+    {
+      "rank": 10,
+      "score": 0.6241,
+      "base_score": 0.6241,
+      "document_id": "p15_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement.\n Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen, wie viele laufende Abgaben, Gruppenarbeiten und Anwesenheitspflichten ein Kurs hat. Und plant neben dem Studium bewusst Zeit für Paris ein, aber nicht so, als gäbe es am nächsten Morgen keine Uni. Ich hätte mir einiges erspart, wenn ich früher verstanden hätte, dass ein Erasmus-Semester gleichzeitig Studium und Aufenthalt ist.",
+      "matched_text": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement. Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen, wie viele laufende Abgaben, Gruppenarbeiten und Anwesenheitspflichten ein Kurs hat. Und plant neben dem Studium bewusst Zeit für Paris ein, aber nicht so, als"
+    },
+    {
+      "rank": 11,
+      "score": 0.6222,
+      "base_score": 0.6222,
+      "document_id": "p12_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am schwierigsten war für mich wahrscheinlich die Kombination aus dem begrenzten Budget und den hohen Kosten in Paris. Die Miete hat schon einen großen Teil meines Geldes verbraucht. Gleichzeitig wollte ich natürlich nicht nur studieren und in der Wohnung sitzen. Ich wollte Paris auch wirklich erleben.\n Französisch war ebenfalls manchmal ein Problem, besonders bei Behörden oder mit Vermietern. Wenn jemand nicht gut Englisch gesprochen hat, war ich teilweise ziemlich aufgeschmissen.\n Und dann war da noch die Sache mit dem Studium. Ich hatte erwartet, dass ich fachlich stärker gefordert werde. Als ich gemerkt habe, dass manche Kurse für mich eher einfach sind, war ich zuerst etwas enttäuscht. Irgendwann habe ich versucht, das nicht mehr als großes Problem zu sehen und einfach das mitzunehmen, was für mich interessant ist.",
+      "matched_text": "Am schwierigsten war für mich wahrscheinlich die Kombination aus dem begrenzten Budget und den hohen Kosten in Paris. Die Miete hat schon einen großen Teil meines Geldes verbraucht. Gleichzeitig wollte ich natürlich nicht nur studieren und in der Wohnung sitzen. Ich wollte Paris auch wirklich erleben. Französisch war ebenfalls manchmal ein Problem, besonders bei Behörden oder mit Vermietern. Wenn jemand nicht gut Englisch gesprochen hat, war ich teilweise ziemlich aufgeschmissen. Und dann war da"
+    },
+    {
+      "rank": 12,
+      "score": 0.6165,
+      "base_score": 0.6165,
+      "document_id": "OFF_10",
+      "source_type": "official",
+      "topic": "campus_location",
+      "text": "Die ISEP hat in der Region Paris zwei Campus: den Campus Notre-Dame-des-Champs im 6. Arrondissement von Paris und den Campus Notre-Dame-de-Lorette in Issy-les-Moulineaux. Austauschstudierende sollten vor der Ankunft prüfen, an welchem Campus ihre Kurse stattfinden.",
+      "matched_text": "Die ISEP hat in der Region Paris zwei Campus: den Campus Notre-Dame-des-Champs im 6. Arrondissement von Paris und den Campus Notre-Dame-de-Lorette in Issy-les-Moulineaux. Austauschstudierende sollten vor der Ankunft prüfen, an welchem Campus ihre Kurse stattfinden."
+    },
+    {
+      "rank": 13,
+      "score": 0.6068,
+      "base_score": 0.6068,
+      "document_id": "p14_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne allein in einem kleinen Studio nahe Montparnasse und zahle ungefähr 980 Euro warm. Mein gesamtes monatliches Budget liegt bei etwa 1.600 Euro, finanziert durch schwedische CSN-Studienförderung, Erasmus und Ersparnisse aus meiner Werkstudententätigkeit. Die Miete nimmt also schon einen ziemlich unangenehmen Teil davon weg. Ich wollte trotzdem bewusst keine WG, weil ich zum Arbeiten und nach einem langen Hochschultag Ruhe brauche. Dafür koche ich viel selbst und überlege bei größeren Ausgaben. Meist fahre ich mit meinem Rennrad, gelegentlich nehme ich die Metro. Essen gehen und Kultur mache ich schon, aber nicht jeden Abend. Das Studio ist mein Luxus, nicht die Cocktailkarte.",
+      "matched_text": "Ich wohne allein in einem kleinen Studio nahe Montparnasse und zahle ungefähr 980 Euro warm. Mein gesamtes monatliches Budget liegt bei etwa 1.600 Euro, finanziert durch schwedische CSN-Studienförderung, Erasmus und Ersparnisse aus meiner Werkstudententätigkeit. Die Miete nimmt also schon einen ziemlich unangenehmen Teil davon weg. Ich wollte trotzdem bewusst keine WG, weil ich zum Arbeiten und nach einem langen Hochschultag Ruhe brauche. Dafür"
+    },
+    {
+      "rank": 14,
+      "score": 0.6054,
+      "base_score": 0.6054,
+      "document_id": "p05_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein wichtigster Rat: Nutzt die Zeit nicht nur für die Uni, sondern auch für euch selbst. Paris bietet so viel, und ihr seid nur ein Semester hier. Geht auf Events, lernt Leute kennen, probiert Dinge aus, auch wenn sie nicht direkt mit dem Studium zu tun haben.\n Wenn ihr überlegt, in Frankreich zu arbeiten: Fangt früh an, euch zu informieren. Spricht mit Leuten, die schon hier arbeiten, und seid realistisch, was Sprachkenntnisse und Anforderungen angeht. Und last euch nicht entmutigen, wenn es am Anfang schwierig ist – das gehört dazu.",
+      "matched_text": "Mein wichtigster Rat: Nutzt die Zeit nicht nur für die Uni, sondern auch für euch selbst. Paris bietet so viel, und ihr seid nur ein Semester hier. Geht auf Events, lernt Leute kennen, probiert Dinge aus, auch wenn sie nicht direkt mit dem Studium zu tun haben. Wenn ihr überlegt, in Frankreich zu arbeiten: Fangt früh an, euch zu informieren. Spricht mit Leuten, die schon hier arbeiten, und seid realistisch, was Sprachkenntnisse"
+    },
+    {
+      "rank": 15,
+      "score": 0.6012,
+      "base_score": 0.6012,
+      "document_id": "p08_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe in einer Studierendenresidenz gewohnt, in einem eigenen kleinen Zimmer mit Gemeinschaftsküche. Das war gut, weil ich nicht selbst auf Wohnungssuche in Paris hätte successfully durchhalten müssen – aber es war auch nicht besonders günstig. Paris ist einfach teuer, da kommt man nicht drum herum. Ich habe versucht, viel selbst zu kochen und beim Einkaufen auf Preise zu achten, aber spontan essen gehen oder so war für mein Budget kaum drin. Mit dem Abo für die Metro bin ich überall hingekommen, das war okay von den Kosten her. Ich würde sagen, man braucht wirklich ein realistisches Budget – Paris wird einen immer irgendwie einen Euro mehr kosten lassen, als man gedacht hat.",
+      "matched_text": "achten, aber spontan essen gehen oder so war für mein Budget kaum drin. Mit dem Abo für die Metro bin ich überall hingekommen, das war okay von den Kosten her. Ich würde sagen, man braucht wirklich ein realistisches Budget – Paris wird einen immer irgendwie einen Euro mehr kosten lassen, als man gedacht hat."
+    },
+    {
+      "rank": 16,
+      "score": 0.5966,
+      "base_score": 0.5966,
+      "document_id": "p11_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Unterkunft würde ich nicht nur darauf achten, ob das Zimmer günstig ist und gut aussieht. Gerade bei einer WG würde ich versuchen, vorher möglichst viel über die Mitbewohner und das Zusammenleben herauszufinden. Wenn möglich, würde ich auch einmal mit den zukünftigen Mitbewohnern telefonieren oder zumindest genauer nachfragen, wie sie sich die Aufgaben in der Wohnung vorstellen. 700 Euro für ein Zimmer sind im Nachhinein nicht unbedingt günstig, wenn man sich dafür jeden Tag über das Zusammenleben ärgert.\n Bei der Kurswahl würde ich außerdem nicht versuchen, möglichst viele anspruchsvolle Kurse gleichzeitig zu nehmen. Wenn mehrere Kurse gleichzeitig Projekte und Prüfungen haben, kann sich der Arbeitsaufwand plötzlich ziemlich stark konzentrieren. Ich würde deshalb nicht nur auf die ECTS schauen, sondern auch darauf, wie die Prüfungs- und Abgabetermine liegen.\n Und was Paris selbst betrifft: Ich würde mir nicht vornehmen, in den ersten Wochen unbedingt alles sehen zu müssen. Ich hatte am Anfang ständig das Gefühl, ich müsste jede freie Stunde nutzen, um etwas zu unternehmen. Dadurch hatte ich irgendwann fast mehr Stress mit meiner Freizeit als mit dem Studium. Mittlerweile plane ich nicht mehr alles im Voraus und lasse auch einfach einmal einen Abend frei.\n Am wichtigsten finde ich aber, dass man sich selbst ein bisschen aus der Komfortzone bewegt. Gerade wenn man offen auf andere zugeht, findet man relativ schnell Leute. Gleichzeitig würde ich nicht erwarten, dass der gesamte Aufenthalt automatisch durch Erasmus-Veranstaltungen organisiert wird. Man muss schon selbst aktiv werden und auch einmal allein irgendwo hingehen.",
+      "matched_text": ". 700 Euro für ein Zimmer sind im Nachhinein nicht unbedingt günstig, wenn man sich dafür jeden Tag über das Zusammenleben ärgert. Bei der Kurswahl würde ich außerdem nicht versuchen, möglichst viele anspruchsvolle Kurse gleichzeitig zu nehmen. Wenn mehrere Kurse gleichzeitig Projekte und Prüfungen haben, kann sich der Arbeitsaufwand plötzlich ziemlich stark konzentrieren. Ich würde deshalb nicht nur auf die ECTS schauen, sondern auch darauf, wie die Prüfungs- und Abgabetermine liegen. Und was Paris selbst"
+    },
+    {
+      "rank": 17,
+      "score": 0.5834,
+      "base_score": 0.5834,
+      "document_id": "p14_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein konkreter Rat wäre: Fragt vor der Kurswahl nicht nur nach Inhalten und ECTS, sondern auch nach Anwesenheit, laufenden Abgaben und Prüfungsformen. Ich hatte die Fachbeschreibungen gründlich gelesen, aber den tatsächlichen Wochenrhythmus unterschätzt. Und wenn ihr einen französischsprachigen Fachkurs machen wollt, bereitet euch mit Material aus genau diesem Fachgebiet vor. Mir hat das mehr gebracht als noch einmal allgemeine Grammatikübungen durchzugehen. Für die Unterkunft würde ich früh ein vollständiges Bewerbungsdossier vorbereiten und ehrlich rechnen, wie viel nach der Miete übrig bleibt. Paris macht mehr Spaß, wenn man nicht bei jedem Kaffee seine Finanzierung neu verhandeln muss.",
+      "matched_text": "genau diesem Fachgebiet vor. Mir hat das mehr gebracht als noch einmal allgemeine Grammatikübungen durchzugehen. Für die Unterkunft würde ich früh ein vollständiges Bewerbungsdossier vorbereiten und ehrlich rechnen, wie viel nach der Miete übrig bleibt. Paris macht mehr Spaß, wenn man nicht bei jedem Kaffee seine Finanzierung neu verhandeln muss."
+    },
+    {
+      "rank": 18,
+      "score": 0.5702,
+      "base_score": 0.5702,
+      "document_id": "p11_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Also, ich bin Pierre, 22 Jahre alt, komme aus Belgien und studiere Informatik an der Université de Liège. Ich bin jetzt im fünften Semester. Ich wollte schon ziemlich lange einmal in Paris wohnen, nicht nur für ein verlängertes Wochenende, und die ISEP hat mich wegen der technischen Ausrichtung besonders interessiert. Ich hatte den Eindruck, dass ich dort fachlich wirklich viel lernen kann – und bisher hat sich das auch bestätigt.",
+      "matched_text": "Also, ich bin Pierre, 22 Jahre alt, komme aus Belgien und studiere Informatik an der Université de Liège. Ich bin jetzt im fünften Semester. Ich wollte schon ziemlich lange einmal in Paris wohnen, nicht nur für ein verlängertes Wochenende, und die ISEP hat mich wegen der technischen Ausrichtung besonders interessiert. Ich hatte den Eindruck, dass ich dort fachlich wirklich viel lernen kann – und bisher hat sich das auch bestätigt."
+    },
+    {
+      "rank": 19,
+      "score": 0.5696,
+      "base_score": 0.5696,
+      "document_id": "p10_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe ein eigenes Zimmer bei meiner Gastfamilie. Durch die Au-pair-Vereinbarung zahle ich keine klassische Miete, sondern übernehme bestimmte Aufgaben und die Betreuung der Kinder. Das ist finanziell natürlich ein großer Vorteil gegenüber einer normalen Wohnung in Paris. Gleichzeitig muss man sich bewusst sein, dass man dadurch weniger unabhängig ist und die Aufgaben und Arbeitszeiten mit dem Studium vereinbaren muss. Bei den sonstigen Ausgaben versuche ich eher sparsam zu sein und viel zu Fuß oder mit der Metro zu machen.",
+      "matched_text": "Ich habe ein eigenes Zimmer bei meiner Gastfamilie. Durch die Au-pair-Vereinbarung zahle ich keine klassische Miete, sondern übernehme bestimmte Aufgaben und die Betreuung der Kinder. Das ist finanziell natürlich ein großer Vorteil gegenüber einer normalen Wohnung in Paris. Gleichzeitig muss man sich bewusst sein, dass man dadurch weniger unabhängig ist und die Aufgaben und Arbeitszeiten mit dem Studium vereinbaren muss. Bei den sonstigen Ausgaben versuche ich eher sparsam zu sein und viel zu Fuß"
+    },
+    {
+      "rank": 20,
+      "score": 0.5611,
+      "base_score": 0.5611,
+      "document_id": "p04_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "matched_text": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während"
+    }
+  ]
+}

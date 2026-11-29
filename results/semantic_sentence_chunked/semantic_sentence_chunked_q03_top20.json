@@ -1,0 +1,215 @@
+{
+  "query_id": "Q03",
+  "query": "learning agreement",
+  "information_need": "Welche Erfahrungen, Probleme und Tipps gibt es zum Learning Agreement?",
+  "retriever": "semantic_sentence_chunked",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunking_strategy": "sentence",
+  "chunk_size_tokens": 100,
+  "chunk_overlap_tokens": null,
+  "sentence_overlap_count": 1,
+  "include_question_context": false,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.5062,
+      "base_score": 0.5062,
+      "document_id": "p13_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein wichtigster Rat wäre, die Unterkunft und alle wichtigen Dokumente möglichst früh zu organisieren. Gerade beim Learning Agreement würde ich nicht davon ausgehen, dass sich offene Fragen irgendwann von selbst klären.\n Wenn man neu an der ISEP ist, würde ich außerdem versuchen, möglichst schnell ein paar Kontakte zu anderen Studierenden aufzubauen. Wenn man einmal jemanden kennt, kann diese Person bei organisatorischen Fragen oder verpasstem Unterricht oft viel schneller weiterhelfen als eine allgemeine E-Mail-Adresse.\n Und falls man krank wird oder aus einem anderen Grund den Studienstart verpasst, würde ich sofort Bescheid sagen und mir gezielt von Kommilitonen die Unterlagen und Informationen besorgen. Ich habe damit leider zu lange gewartet und dadurch den Einstieg unnötig schwer gemacht.\n Außerdem würde ich alle wichtigen E-Mails, Zusagen und Dokumente aufbewahren. Gerade bei Learning Agreement und Anerkennung kann es später hilfreich sein, wenn man noch nachvollziehen kann, was wann vereinbart wurde.",
+      "matched_text": "Ich habe damit leider zu lange gewartet und dadurch den Einstieg unnötig schwer gemacht. Außerdem würde ich alle wichtigen E-Mails, Zusagen und Dokumente aufbewahren. Gerade bei Learning Agreement und Anerkennung kann es später hilfreich sein, wenn man noch nachvollziehen kann, was wann vereinbart wurde."
+    },
+    {
+      "rank": 2,
+      "score": 0.5039,
+      "base_score": 0.5039,
+      "document_id": "p07_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe drei Kurse gewählt: Software Security, Virtualized Architectures und Distributed Architectures and Programming. Sie passen gut zu meinem Cybersecurity-Schwerpunkt. Die Einschreibung lief halbwegs strukturiert, aber ich musste öfter nachfragen, bis mir klar war, was wann fehlt. Ich bin da manchmal ungeduldig, ich will einfach schnell eine klare Antwort. Zur ECTS-Anerkennung kann ich noch nicht viel sagen, weil das Semester läuft. Ich habe das Learning Agreement mit Bologna abgestimmt und hoffe, dass am Ende alles so angerechnet wird.",
+      "matched_text": "Zur ECTS-Anerkennung kann ich noch nicht viel sagen, weil das Semester läuft. Ich habe das Learning Agreement mit Bologna abgestimmt und hoffe, dass am Ende alles so angerechnet wird."
+    },
+    {
+      "rank": 3,
+      "score": 0.5007,
+      "base_score": 0.5007,
+      "document_id": "p09_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war vorher im Learning Agreement festgelegt und lief dann vor Ort reibungslos. Ich hatte vier Kurse: Governance and Organization of Information Systems, Management Training, Risk Management and Audit und das Learning Track Project. Zusammen 17 ECTS, in Englisch unterrichtet. Genau diese Mischung war ja der Grund für die ISEP, also war ich mit der Auswahl zufrieden.\n Die Einschreibung vor Ort war ein Nachmittag Papierkram, aber kein Drama. Die Anerkennung an der HZ war im Vorfeld abgestimmt – die Kurse wurden auf mein Curriculum angerechnet, solange ich die 17 ECTS bestand. Mein Tipp an der Stelle: das vorher schriftlich fixieren, nicht erst nach der Rückkehr diskutieren.",
+      "matched_text": "Die Kurswahl war vorher im Learning Agreement festgelegt und lief dann vor Ort reibungslos. Ich hatte vier Kurse: Governance and Organization of Information Systems, Management Training, Risk Management and Audit und das Learning Track Project. Zusammen 17 ECTS, in Englisch unterrichtet. Genau diese Mischung war ja der Grund für die ISEP, also war ich mit der Auswahl zufrieden. Die Einschreibung vor Ort war ein Nachmittag Papierkram, aber kein Drama."
+    },
+    {
+      "rank": 4,
+      "score": 0.4903,
+      "base_score": 0.4903,
+      "document_id": "p13_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Kurswahl hatte ich mich für Webentwicklung, Datenbanken, Grundlagen der KI und einen Französischkurs entschieden. Die Unterrichtssprache war Englisch, was für mich grundsätzlich gut funktioniert hat.\n Die Einschreibung und das Learning Agreement waren trotzdem nicht ganz einfach, weil sich manche Informationen für mich widersprochen haben oder nicht rechtzeitig kamen. Ich sollte ungefähr 30 ECTS erreichen. Bei der Anerkennung musste ich deshalb relativ genau mit meiner Heimathochschule abgleichen, welche Kurse angerechnet werden können.",
+      "matched_text": "Bei der Kurswahl hatte ich mich für Webentwicklung, Datenbanken, Grundlagen der KI und einen Französischkurs entschieden. Die Unterrichtssprache war Englisch, was für mich grundsätzlich gut funktioniert hat. Die Einschreibung und das Learning Agreement waren trotzdem nicht ganz einfach, weil sich manche Informationen für mich widersprochen haben oder nicht rechtzeitig kamen. Ich sollte ungefähr 30 ECTS erreichen. Bei der Anerkennung musste ich deshalb relativ genau mit meiner Heimathochschule abgleichen, welche Kurse angerechnet werden können."
+    },
+    {
+      "rank": 5,
+      "score": 0.4861,
+      "base_score": 0.4861,
+      "document_id": "p12_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war grundsätzlich gut organisiert, aber es gab ein paar Überschneidungen und später auch Änderungen bei den Stundenplänen. Ich hatte Software Engineering, Web Development, Datenbanken, Projektmanagement und einen Französischkurs ausgewählt.\n Ich habe die Kurse zuerst mit dem Angebot der ISEP und danach mit meiner Universität in Zagreb verglichen. Bei manchen Kursen musste ich dann noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen.\n Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst ziemlich genau aufpassen. Ich habe irgendwann gemerkt, dass man sich nicht darauf verlassen sollte, dass automatisch alles passt, nur weil ein Kurs im Learning Agreement steht. Ich wollte 30 ECTS machen und hatte deshalb schon etwas Angst, dass am Ende ein Kurs nicht anerkannt wird.",
+      "matched_text": "Bei manchen Kursen musste ich dann noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen. Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst ziemlich genau aufpassen. Ich habe irgendwann gemerkt, dass man sich nicht darauf verlassen sollte, dass automatisch alles passt, nur weil ein Kurs im Learning Agreement steht. Ich wollte 30 ECTS machen und hatte deshalb schon etwas Angst, dass am Ende ein Kurs nicht anerkannt wird."
+    },
+    {
+      "rank": 6,
+      "score": 0.4826,
+      "base_score": 0.4826,
+      "document_id": "p11_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Kurswahl habe ich mich für Deep Learning, Data Bases & Big Data sowie Advanced Algorithmic & Programming entschieden. Die Kurse sind auf Englisch und passen ziemlich gut zu meinem Informatikstudium in Liège. Insgesamt ging es um ungefähr 20 ECTS.\n Die Anerkennung musste natürlich mit meiner Heimatuniversität abgestimmt werden, und manche Details waren nicht sofort hundertprozentig klar. Ich habe deshalb lieber einmal mehr nachgefragt, bevor ich später Probleme mit dem Learning Agreement bekomme.",
+      "matched_text": "Bei der Kurswahl habe ich mich für Deep Learning, Data Bases & Big Data sowie Advanced Algorithmic & Programming entschieden. Die Kurse sind auf Englisch und passen ziemlich gut zu meinem Informatikstudium in Liège. Insgesamt ging es um ungefähr 20 ECTS. Die Anerkennung musste natürlich mit meiner Heimatuniversität abgestimmt werden, und manche Details waren nicht sofort hundertprozentig klar. Ich habe deshalb lieber einmal mehr nachgefragt, bevor ich später Probleme mit dem Learning Agreement bekomme."
+    },
+    {
+      "rank": 7,
+      "score": 0.4819,
+      "base_score": 0.4819,
+      "document_id": "p08_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Was mir dann letztlich geholfen hat: Ich habe ein paar Kurse wieder abgewählt. Das war für mich ein schwieriger Schritt, weil es sich erstmal wie ein Eingeständnis angefühlt hat, dass ich es nicht schaffe – aber rückblicklich war es genau richtig. Ich habe mich auf die Kurse konzentriert, die ich für mein Erasmus brauche, und der Druck wurde deutlich weniger. Reden musste ich dafür mit der internationalen Koordination an der ISEP, und das war – wieder mal typisch für mich – das eigentliche Hindernis. Ich habe die E-Mail dreimal umformuliert, bevor ich sie abgeschickt habe. Aber die Antwort war total unkompliziert, abwählen war in der Frist kein Problem, und man hat mir auch versichert, dass mein Learning Agreement angepasst werden kann. Meine Koordinatorin in Köln war auch per E-Mail erreichbar und hat beruhigt. So ganz allein gelassen wurde ich also nicht, ich musste nur den ersten Schritt machen, und das war für mich die eigentliche Herausforderung.",
+      "matched_text": "Aber die Antwort war total unkompliziert, abwählen war in der Frist kein Problem, und man hat mir auch versichert, dass mein Learning Agreement angepasst werden kann. Meine Koordinatorin in Köln war auch per E-Mail erreichbar und hat beruhigt. So ganz allein gelassen wurde ich also nicht, ich musste nur den ersten Schritt machen, und das war für mich die eigentliche Herausforderung."
+    },
+    {
+      "rank": 8,
+      "score": 0.481,
+      "base_score": 0.481,
+      "document_id": "p03_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hab vier Kurse gewählt: Advanced Cloud Computing, AI & Decision Support, Human-Computer Interaction und French Language & Culture. Das sind insgesamt 20 ECTS, mit Absicht eher reduziert, damit ich den Job und das Studium unter einen Hut kriege. Die Kurswahl selbst war okay, aber wie gesagt, das Learning Agreement hab ich mehrmals geändert, weil sich Zeiten überschnitten haben. Zur Anerkennung zuhause kann ich noch nicht viel sagen, das kommt ja erst nach dem Semester. Ich hoffe einfach, dass die 20 ECTS ohne Probleme durchgehen, weil ich mein Masterstudium nicht unnötig verlängern will. Ob da noch was hakt, weiß ich ehrlich gesagt nicht.",
+      "matched_text": "Die Kurswahl selbst war okay, aber wie gesagt, das Learning Agreement hab ich mehrmals geändert, weil sich Zeiten überschnitten haben. Zur Anerkennung zuhause kann ich noch nicht viel sagen, das kommt ja erst nach dem Semester. Ich hoffe einfach, dass die 20 ECTS ohne Probleme durchgehen, weil ich mein Masterstudium nicht unnötig verlängern will. Ob da noch was hakt, weiß ich ehrlich gesagt nicht."
+    },
+    {
+      "rank": 9,
+      "score": 0.4684,
+      "base_score": 0.4684,
+      "document_id": "p01_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "ISEP Paris geben? Ich würde zuerst sagen: Kümmert euch früh um die Unterkunft und fragt nicht nur auf den großen Wohnungsportalen. Bei mir hat es über persönliche Kontakte geklappt. Deshalb würde ich auch bei der Hochschule und im eigenen Umfeld nachfragen, selbst wenn man erst einmal denkt, dass dort wahrscheinlich niemand etwas weiß.\n Beim Budget würde ich vorsichtig rechnen. Geld, das beantragt ist, aber noch nicht ausgezahlt wurde, würde ich nicht für die nächste Miete einplanen. Mir hat dieser Puffer einiges an Stress erspart.\n Für das Studium: Klärt vorher möglichst genau, welche Kurse ihr anerkennen lassen könnt. Und sobald ihr vor Ort seid, schaut nach, ob der Stundenplan tatsächlich funktioniert. Mein Learning Agreement war abgestimmt, trotzdem gab es noch die Überschneidung bei den Laboren.\n Bei Gruppenprojekten lohnt es sich, am Anfang über Erwartungen zu sprechen. Ich hätte gern früh Klarheit darüber, wer was übernimmt und wie wir zusammenarbeiten. Gleichzeitig würde ich mir selbst sagen: Du musst nicht jede Kleinigkeit vorgeben, nur weil du schon Berufserfahrung hast.\n Und ein bisschen Französisch vor der Abreise würde ich auf jeden Fall wieder machen. Mein A1-Kurs hat nicht alle Probleme gelöst, aber ich musste wenigstens nicht bei jedem Einkauf komplett bei null anfangen.\n Was ich genauso machen würde: mir Zeit für die Stadt nehmen. Wenn ich nur zwischen Wohnung und Hochschule unterwegs wäre, hätte ich zwar meine Kurse in Paris absolviert, aber von Paris selbst ziemlich wenig mitbekommen.",
+      "matched_text": "Mein Learning Agreement war abgestimmt, trotzdem gab es noch die Überschneidung bei den Laboren. Bei Gruppenprojekten lohnt es sich, am Anfang über Erwartungen zu sprechen. Ich hätte gern früh Klarheit darüber, wer was übernimmt und wie wir zusammenarbeiten. Gleichzeitig würde ich mir selbst sagen: Du musst nicht jede Kleinigkeit vorgeben, nur weil du schon Berufserfahrung hast. Und ein bisschen Französisch vor der Abreise würde ich auf jeden Fall wieder machen."
+    },
+    {
+      "rank": 10,
+      "score": 0.4623,
+      "base_score": 0.4623,
+      "document_id": "p01_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei den Unterlagen war ich ziemlich gründlich. Vielleicht stellenweise auch zu gründlich, aber ich wollte bei der Kursanerkennung keine Überraschung erleben. Durch die Bildungskarenz muss ich Studienleistungen nachweisen. Deshalb war mir wichtig, vorher mit der FH Campus Wien abzuklären, welche Kurse passen.\n Ich habe die Modulbeschreibungen zusammengesucht und das Learning Agreement abgestimmt. Am Ende waren es 29 ECTS. Im Sommer habe ich außerdem einen A1-Intensivkurs an der Universität Wien gemacht. Mir war klar, dass Englisch für die Lehrveranstaltungen reichen würde, aber vermutlich nicht für alles außerhalb der Hochschule.\n Die Unterkunftssuche war deutlich schwieriger. Auf den Wohnungsportalen wurden oft Unterlagen oder ein französischer Bürge verlangt, die ich nicht einfach vorweisen konnte. Irgendwann hatte ich das Gefühl, dass ich mit den normalen Anzeigen nicht wirklich weiterkomme.\n Geklappt hat es schließlich über Bekannte. Freunde aus Wien kannten Leute in Paris, die ein möbliertes Studio im 14. Arrondissement vermietet haben. 950 Euro warm, ungefähr 25 Quadratmeter. Viel Geld, aber ich wollte gern allein wohnen und einen vernünftigen Platz zum Arbeiten haben.\n Angereist bin ich mit dem Nachtzug von Wien nach Paris. Mit zwei großen Koffern fand ich das angenehm. Nach der Ankunft musste ich noch die Wohnungsversicherung abschließen und mich um die ersten Dinge vor Ort kümmern.",
+      "matched_text": "Bei den Unterlagen war ich ziemlich gründlich. Vielleicht stellenweise auch zu gründlich, aber ich wollte bei der Kursanerkennung keine Überraschung erleben. Durch die Bildungskarenz muss ich Studienleistungen nachweisen. Deshalb war mir wichtig, vorher mit der FH Campus Wien abzuklären, welche Kurse passen. Ich habe die Modulbeschreibungen zusammengesucht und das Learning Agreement abgestimmt. Am Ende waren es 29 ECTS."
+    },
+    {
+      "rank": 11,
+      "score": 0.4559,
+      "base_score": 0.4559,
+      "document_id": "p01_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl stand größtenteils schon vor der Anreise fest. Ich habe Advanced Deep Learning, Software Security, Distributed Programming, Management Training und Französisch gewählt. Zusammen waren das 29 ECTS.\n Für die Anerkennung hatte ich die Inhalte vorher mit meinem Studiengang in Wien abgestimmt. Das war mir wichtiger als nur die Frage, ob ein Kurstitel interessant klingt. Ich wollte wissen, ob die Lehrveranstaltung auch tatsächlich in mein Studium passt.\n Die Einschreibung über das Portal der ISEP war insgesamt okay. Unsicher wurde es noch einmal beim Stundenplan: Zwei Labortermine haben sich anfangs überschnitten. Da musste ich direkt vor Ort nachfragen, weil ich nicht einfach regelmäßig bei einem davon fehlen konnte.\n Über das International Office und die Modulverantwortlichen konnte ich schließlich in eine andere Laborgruppe wechseln. Es hat etwas Abstimmung gebraucht, aber es ließ sich lösen.\n Die Anerkennung in Wien ist damit vorbereitet, aber noch nicht abgeschlossen. Dafür brauche ich am Ende die Leistungsübersicht. Mein Ziel ist, alle vereinbarten Kurse im ersten Anlauf zu bestehen und die Nachweise rechtzeitig einzureichen. Bei einem späteren Prüfungstermin müsste ich klären, was das für meine Bildungskarenz bedeutet. Genau diese Unsicherheit möchte ich vermeiden.",
+      "matched_text": "Es hat etwas Abstimmung gebraucht, aber es ließ sich lösen. Die Anerkennung in Wien ist damit vorbereitet, aber noch nicht abgeschlossen. Dafür brauche ich am Ende die Leistungsübersicht. Mein Ziel ist, alle vereinbarten Kurse im ersten Anlauf zu bestehen und die Nachweise rechtzeitig einzureichen. Bei einem späteren Prüfungstermin müsste ich klären, was das für meine Bildungskarenz bedeutet. Genau diese Unsicherheit möchte ich vermeiden."
+    },
+    {
+      "rank": 12,
+      "score": 0.4502,
+      "base_score": 0.4502,
+      "document_id": "p14_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe Distributed Systems, Cloud Architecture, Machine Learning und den französischsprachigen Kurs „Sécurité des Réseaux et Cryptographie“ gewählt. Besonders beim Sicherheitskurs habe ich vorher genau auf die Inhalte geschaut, nicht nur auf den Titel. Die geplanten 30 ECTS habe ich mit der zuständigen Person an der KTH im Learning Agreement abgestimmt. Die Einschreibung ging bei mir ohne größere Schwierigkeiten. Die endgültige Anerkennung kann ich noch nicht beurteilen, das Semester läuft ja noch. Für mich war wichtig, die Zustimmung vorher schriftlich zu haben und die Modulbeschreibungen aufzubewahren. Ich möchte nachher nicht darüber diskutieren müssen, ob ein Kurs plötzlich doch nicht fachlich genug war.",
+      "matched_text": "Ich habe Distributed Systems, Cloud Architecture, Machine Learning und den französischsprachigen Kurs „Sécurité des Réseaux et Cryptographie“ gewählt. Besonders beim Sicherheitskurs habe ich vorher genau auf die Inhalte geschaut, nicht nur auf den Titel. Die geplanten 30 ECTS habe ich mit der zuständigen Person an der KTH im Learning Agreement abgestimmt. Die Einschreibung ging bei mir ohne größere Schwierigkeiten."
+    },
+    {
+      "rank": 13,
+      "score": 0.4416,
+      "base_score": 0.4416,
+      "document_id": "p01_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Fachlich finde ich die Kurse interessant, aber ich muss schon ordentlich arbeiten. Gerade bei Advanced Deep Learning und Distributed Programming kann ich nicht einfach nur in der Vorlesung sitzen und hoffen, dass es danach irgendwie passt. Ich muss die Aufgaben selbst durchgehen und manchmal auch Grundlagen nacharbeiten.\n Was mich überrascht hat, war der Umgang im Unterricht. Ich habe ihn bisher strenger erlebt als an meiner Hochschule in Wien. In einer Laborübung wurden zwei Studierende, die ein paar Minuten zu spät kamen, vor dem Kurs ziemlich deutlich zurechtgewiesen und mussten den Raum verlassen. Das fand ich unangenehm. Ich saß da und dachte: Das hätte man auch anders lösen können.\n Ich würde daraus jetzt nicht machen, dass alle Lehrenden gleich sind. Aber Anwesenheit und Pünktlichkeit spielen in meinen Kursen schon eine große Rolle.\n Der Unterricht auf Englisch funktioniert für mich gut. An einzelne Akzente musste ich mich gewöhnen, aber das ist nicht mein größtes Problem.\n Anstrengend ist eher, dass vieles gleichzeitig läuft: Gruppenprojekte, kleinere Tests, Laborberichte. Es gibt nicht nur eine große Prüfung am Ende, auf die man sich irgendwann vorbereitet. Ich muss laufend dranbleiben.\n Mit den Gruppenarbeiten komme ich grundsätzlich zurecht. Schwierig wird es, wenn jemand sagt: „Das machen wir kurz vor der Abgabe“, und ich lieber vorher etwas Fertiges sehen möchte. Ich weiß aber auch, dass meine Art nicht automatisch für alle die angenehmste ist. Ich muss aufpassen, dass aus meinem Wunsch nach Planung nicht das Gefühl entsteht, ich würde die anderen kontrollieren.",
+      "matched_text": "Fachlich finde ich die Kurse interessant, aber ich muss schon ordentlich arbeiten. Gerade bei Advanced Deep Learning und Distributed Programming kann ich nicht einfach nur in der Vorlesung sitzen und hoffen, dass es danach irgendwie passt. Ich muss die Aufgaben selbst durchgehen und manchmal auch Grundlagen nacharbeiten. Was mich überrascht hat, war der Umgang im Unterricht. Ich habe ihn bisher strenger erlebt als an meiner Hochschule in Wien."
+    },
+    {
+      "rank": 14,
+      "score": 0.4376,
+      "base_score": 0.4376,
+      "document_id": "p02_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl hatte ich größtenteils schon vor der Anreise gemacht, wegen des Learning Agreements. Ich hatte Virtualized Architectures, Smart Cities, Risk Management and Audit und das Web Development Project ausgewählt. Architektur und das Webprojekt waren für mich die klarsten Entscheidungen. Bei Risk Management war ich erst nicht so überzeugt – ich wollte eigentlich lieber noch etwas Technisches. Aber ich fand es dann ganz sinnvoll, auch mal die andere Seite kennenzulernen, nicht immer nur implementieren.\n Ich habe die Auswahl mit dem zuständigen Ansprechpartner in Bologna abgestimmt. Bei einem Kurs musste ich noch die genauere Beschreibung nachreichen, weil aus dem Titel nicht wirklich hervorging, was wir dort machen würden. Das war die Korrektur, die ich vorhin meinte. Ich habe also nicht einfach vier Namen eingetragen und gehofft, dass es hinterher passt.\n Die Einschreibung an der ISEP war dann relativ unspektakulär. Am Anfang war ich nur unsicher, ob meine bestätigte Kurswahl auch schon bedeutete, dass ich überall richtig registriert war. Ich habe im International Office persönlich nachgefragt. Mir ist das lieber, als eine Mail zu schreiben und dann ständig zu schauen, ob schon eine Antwort da ist. Danach musste ich noch kontrollieren, ob ich Zugriff auf die jeweiligen Kursunterlagen hatte.\n Geplant waren insgesamt 30 ECTS. Die Anerkennung war vorher über das Learning Agreement abgestimmt, aber endgültig abgeschlossen ist sie noch nicht – das Semester läuft ja noch. Dafür muss am Ende erst die Leistungsübersicht vorliegen. Ich rechne damit, dass die vereinbarten Kurse anerkannt werden, wenn ich sie bestehe. Aber „alles erledigt“ würde ich erst sagen, wenn die Punkte wirklich in Bologna eingetragen sind.",
+      "matched_text": "Danach musste ich noch kontrollieren, ob ich Zugriff auf die jeweiligen Kursunterlagen hatte. Geplant waren insgesamt 30 ECTS. Die Anerkennung war vorher über das Learning Agreement abgestimmt, aber endgültig abgeschlossen ist sie noch nicht – das Semester läuft ja noch. Dafür muss am Ende erst die Leistungsübersicht vorliegen. Ich rechne damit, dass die vereinbarten Kurse anerkannt werden, wenn ich sie bestehe. Aber „alles erledigt“ würde ich erst sagen, wenn die Punkte wirklich in Bologna eingetragen sind."
+    },
+    {
+      "rank": 15,
+      "score": 0.4268,
+      "base_score": 0.4268,
+      "document_id": "p15_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement.\n Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen, wie viele laufende Abgaben, Gruppenarbeiten und Anwesenheitspflichten ein Kurs hat. Und plant neben dem Studium bewusst Zeit für Paris ein, aber nicht so, als gäbe es am nächsten Morgen keine Uni. Ich hätte mir einiges erspart, wenn ich früher verstanden hätte, dass ein Erasmus-Semester gleichzeitig Studium und Aufenthalt ist.",
+      "matched_text": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement. Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen, wie viele laufende Abgaben, Gruppenarbeiten und Anwesenheitspflichten ein Kurs hat."
+    },
+    {
+      "rank": 16,
+      "score": 0.4251,
+      "base_score": 0.4251,
+      "document_id": "p10_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Kurswahl wollte ich nicht zu viele Kurse nehmen, weil ich zusätzlich meine Au-pair-Aufgaben habe. Ich habe mich für Virtualized Architectures, Development of Mobile Applications und Machine Learning entschieden und komme damit auf 17 ECTS. Da mein Französisch zu Beginn noch nicht gut genug für technische Fachkurse war, habe ich hauptsächlich englischsprachige Kurse gewählt. Bei der Auswahl waren für mich sowohl die fachliche Passung zu meinem Studium als auch der erwartete Arbeitsaufwand wichtig. Die Anerkennung habe ich mit meiner Heimathochschule über das Learning Agreement abgestimmt.",
+      "matched_text": "Da mein Französisch zu Beginn noch nicht gut genug für technische Fachkurse war, habe ich hauptsächlich englischsprachige Kurse gewählt. Bei der Auswahl waren für mich sowohl die fachliche Passung zu meinem Studium als auch der erwartete Arbeitsaufwand wichtig. Die Anerkennung habe ich mit meiner Heimathochschule über das Learning Agreement abgestimmt."
+    },
+    {
+      "rank": 17,
+      "score": 0.4229,
+      "base_score": 0.4229,
+      "document_id": "p08_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war am Anfang chaotischer, als ich gedacht hatte. Man musste sich zu Beginn in einiges einwählen und hatte eine Frist, in der man wieder abwählen kann. Ich hatte mir vorher über das Kursverzeichnis der ISEP eine Liste zusammengestellt und die auch mit meinem Learning Agreement abgeglichen, damit die Anerkennung in Köln klappt. Am Anfang war ich in zu vielen Kursen – ich dachte, ich muss das so machen wie zu Hause. Die ECTS-Anerkennung hat zum Glück funktioniert, weil ich alles vorab mit meiner Koordinatorin in Köln abgestimmt hatte. Da kann ich wirklich sagen: das im Vorfeld klären, das hat mir später viel Ärger erspart.",
+      "matched_text": "Die Kurswahl war am Anfang chaotischer, als ich gedacht hatte. Man musste sich zu Beginn in einiges einwählen und hatte eine Frist, in der man wieder abwählen kann. Ich hatte mir vorher über das Kursverzeichnis der ISEP eine Liste zusammengestellt und die auch mit meinem Learning Agreement abgeglichen, damit die Anerkennung in Köln klappt. Am Anfang war ich in zu vielen Kursen – ich dachte, ich muss das so machen wie zu Hause."
+    },
+    {
+      "rank": 18,
+      "score": 0.4178,
+      "base_score": 0.4178,
+      "document_id": "p13_q9_2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde auf jeden Fall empfehlen, nicht nur eine E-Mail an eine allgemeine Adresse zu schicken und dann abzuwarten. Bei mir war das oft so, dass ich an eine zentrale E-Mail-Adresse geschrieben habe und dann tagelang nichts kam.\n Fragt am besten direkt nach konkreten Ansprechpersonen oder spezifischeren Adressen, zum Beispiel über Kommilitonen, die schon länger da sind, oder über die Heimatuni.\n Wenn nach ein paar Tagen immer noch keine Antwort kommt, würde ich eine zweite, kürzere E-Mail schreiben und im Betreff klar markieren, dass es dringend ist – zum Beispiel mit „Urgent: Learning Agreement“. Manchmal gehen E-Mails einfach unter, und eine freundliche Erinnerung hilft schon.\n Außerdem kann man sich parallel an die Koordinatoren der Heimatuniversität wenden. Die haben oft direktere Kontakte zur Gastuni und können manchmal schneller eine Antwort bekommen als man selbst. Bei mir hat das International Office der HTW Berlin dann tatsächlich noch einmal nachgefasst, und plötzlich kamen Antworten.\n Und ganz praktisch: Bewahrt alle E-Mails und Screenshots auf, falls ihr später nachweisen müsst, dass ihr euch rechtzeitig gekümmert habt. Das hat mir im Nachhinein geholfen, als es um die Anerkennung von Kursen ging.\n Am wichtigsten ist aber: Wartet nicht zu lange. Ich habe am Anfang zu viel Zeit verloren, weil ich dachte, es kommt noch eine Antwort. Lieber mehrmals nachfragen, als am Ende Probleme bei der Anerkennung zu bekommen.",
+      "matched_text": "Wenn nach ein paar Tagen immer noch keine Antwort kommt, würde ich eine zweite, kürzere E-Mail schreiben und im Betreff klar markieren, dass es dringend ist – zum Beispiel mit „Urgent: Learning Agreement“. Manchmal gehen E-Mails einfach unter, und eine freundliche Erinnerung hilft schon. Außerdem kann man sich parallel an die Koordinatoren der Heimatuniversität wenden. Die haben oft direktere Kontakte zur Gastuni und können manchmal schneller eine Antwort bekommen als man selbst."
+    },
+    {
+      "rank": 19,
+      "score": 0.4151,
+      "base_score": 0.4151,
+      "document_id": "p03_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Fangt mit der Wohnungssuche viel früher an und verlasst euch nicht auf die Links vom International Office, die waren bei mir veraltet. Private WG-Gruppen sind meiner Erfahrung nach der bessere Weg, aber rechnet mit Stress. Schaut euch eure Stundenpläne genau an, bevor ihr das Learning Agreement abgebt, vor allem wenn ihr nebenbei arbeitet, und sprecht direkt mit den Dozenten, wenn was kollidiert. Die waren bei mir offener als gedacht. Und kauft euch ein gebrauchtes Rad, zum Beispiel über Leboncoin, das hat mir in Paris richtig viel gebracht. Ein bisschen Französisch vorher mehr als nur Duolingo-Vokabeln wäre auch nicht schlecht gewesen.",
+      "matched_text": "Schaut euch eure Stundenpläne genau an, bevor ihr das Learning Agreement abgebt, vor allem wenn ihr nebenbei arbeitet, und sprecht direkt mit den Dozenten, wenn was kollidiert. Die waren bei mir offener als gedacht. Und kauft euch ein gebrauchtes Rad, zum Beispiel über Leboncoin, das hat mir in Paris richtig viel gebracht. Ein bisschen Französisch vorher mehr als nur Duolingo-Vokabeln wäre auch nicht schlecht gewesen."
+    },
+    {
+      "rank": 20,
+      "score": 0.4148,
+      "base_score": 0.4148,
+      "document_id": "p07_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ehrlich gesagt hat mich die Lehre positiv überrascht. Sie ist praxisnah und technisch anspruchsvoll, so hatte ich es mir gewünscht. Mir gefällt, wie die Veranstaltungen aufgebaut sind. Man arbeitet aktiv mit und hört nicht nur zu. In Bologna ist es oft theoretischer und größer, an der ISEP fühlt es sich näher an der Anwendung an. Der Arbeitsaufwand ist okay bis ziemlich ordentlich, mit Projekten und Abgaben neben den Vorlesungen. Unterrichtet wird auf Englisch, das ist für mich kein Problem.",
+      "matched_text": "Ehrlich gesagt hat mich die Lehre positiv überrascht. Sie ist praxisnah und technisch anspruchsvoll, so hatte ich es mir gewünscht. Mir gefällt, wie die Veranstaltungen aufgebaut sind. Man arbeitet aktiv mit und hört nicht nur zu. In Bologna ist es oft theoretischer und größer, an der ISEP fühlt es sich näher an der Anwendung an. Der Arbeitsaufwand ist okay bis ziemlich ordentlich, mit Projekten und Abgaben neben den Vorlesungen."
+    }
+  ]
+}

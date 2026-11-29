@@ -13,6 +13,10 @@ RESULTS_DIRS = {
     "semantic": ROOT / "results" / "semantic",
     "semantic_chunked": ROOT / "results" / "semantic_chunked",
     "semantic_question_chunked": ROOT / "results" / "semantic_question_chunked",
+    "semantic_sentence_chunked": ROOT / "results" / "semantic_sentence_chunked",
+    "semantic_chunked_information_need": ROOT / "results" / "semantic_chunked_information_need",
+    "semantic_question_chunked_information_need": ROOT / "results" / "semantic_question_chunked_information_need",
+    "semantic_sentence_chunked_information_need": ROOT / "results" / "semantic_sentence_chunked_information_need",
 }
 METRICS_FILES = {
     "bm25": ROOT / "results" / "metrics" / "bm25_metrics.json",
@@ -20,6 +24,10 @@ METRICS_FILES = {
     "semantic": ROOT / "results" / "metrics" / "semantic_metrics.json",
     "semantic_chunked": ROOT / "results" / "metrics" / "semantic_chunked_metrics.json",
     "semantic_question_chunked": ROOT / "results" / "metrics" / "semantic_question_chunked_metrics.json",
+    "semantic_sentence_chunked": ROOT / "results" / "metrics" / "semantic_sentence_chunked_metrics.json",
+    "semantic_chunked_information_need": ROOT / "results" / "metrics" / "semantic_chunked_information_need_metrics.json",
+    "semantic_question_chunked_information_need": ROOT / "results" / "metrics" / "semantic_question_chunked_information_need_metrics.json",
+    "semantic_sentence_chunked_information_need": ROOT / "results" / "metrics" / "semantic_sentence_chunked_information_need_metrics.json",
 }
 
 K = 10

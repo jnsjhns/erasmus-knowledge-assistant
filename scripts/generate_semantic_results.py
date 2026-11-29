@@ -4,9 +4,12 @@ from pathlib import Path
 
 from bm25_search import load_documents
 from semantic_search import (
+    CHUNKING_FIXED,
+    CHUNKING_SENTENCE,
     CHUNK_OVERLAP_TOKENS,
     CHUNK_SIZE_TOKENS,
     MODEL_NAME,
+    SENTENCE_OVERLAP_COUNT,
     SentenceTransformer,
     build_or_load_embeddings,
     chunk_documents,
@@ -29,7 +32,24 @@ def main():
         action="store_true",
         help="Include each interview question in its document embeddings.",
     )
+    parser.add_argument(
+        "--sentence-boundaries",
+        action="store_true",
+        help="Create chunks at sentence boundaries without question context.",
+    )
+    parser.add_argument(
+        "--query-field",
+        choices=("query", "information_need"),
+        default="query",
+        help="Which test-query field to use as the search text.",
+    )
     args = parser.parse_args()
+
+    if args.sentence_boundaries and args.include_question_context:
+        parser.error(
+            "--sentence-boundaries cannot be combined with "
+            "--include-question-context."
+        )
 
     if not TEST_QUERIES_FILE.exists():
         raise FileNotFoundError(f"Testfragen nicht gefunden: {TEST_QUERIES_FILE}")
@@ -38,7 +58,17 @@ def main():
     test_queries = evaluation_data.get("test_queries", [])
     if not test_queries:
         raise ValueError("In test_queries.json wurden keine Testfragen gefunden.")
+    for test_query in test_queries:
+        query_text = test_query.get(args.query_field)
+        if not isinstance(query_text, str) or not query_text.strip():
+            raise ValueError(
+                f"Testfrage {test_query.get('query_id', '<unknown>')} "
+                f"hat kein gültiges Feld '{args.query_field}'."
+            )
 
+    chunking_strategy = (
+        CHUNKING_SENTENCE if args.sentence_boundaries else CHUNKING_FIXED
+    )
     documents = load_documents()
     model = SentenceTransformer(MODEL_NAME)
     question_texts = (
@@ -52,13 +82,21 @@ def main():
         model.max_seq_length,
         include_question_context=args.include_question_context,
         question_texts=question_texts,
+        chunking_strategy=chunking_strategy,
     )
-    document_embeddings = build_or_load_embeddings(document_chunks, model)
-    retriever = (
-        "semantic_question_chunked"
-        if args.include_question_context
-        else "semantic_chunked"
+    document_embeddings = build_or_load_embeddings(
+        document_chunks,
+        model,
+        chunking_strategy=chunking_strategy,
     )
+    if args.sentence_boundaries:
+        retriever = "semantic_sentence_chunked"
+    elif args.include_question_context:
+        retriever = "semantic_question_chunked"
+    else:
+        retriever = "semantic_chunked"
+    if args.query_field != "query":
+        retriever = f"{retriever}_{args.query_field}"
     results_dir = ROOT / "results" / retriever
     results_dir.mkdir(parents=True, exist_ok=True)
 
@@ -66,7 +104,7 @@ def main():
 
     for test_query in test_queries:
         query_id = test_query["query_id"]
-        query = test_query["query"]
+        query = test_query[args.query_field]
         results = search(
             query,
             document_chunks,
@@ -78,11 +116,23 @@ def main():
         output = {
             "query_id": query_id,
             "query": query,
+            "query_field": args.query_field,
+            "keyword_query": test_query.get("query"),
             "information_need": test_query.get("information_need"),
             "retriever": retriever,
             "model": MODEL_NAME,
+            "chunking_strategy": chunking_strategy,
             "chunk_size_tokens": CHUNK_SIZE_TOKENS,
-            "chunk_overlap_tokens": CHUNK_OVERLAP_TOKENS,
+            "chunk_overlap_tokens": (
+                CHUNK_OVERLAP_TOKENS
+                if not args.sentence_boundaries
+                else None
+            ),
+            "sentence_overlap_count": (
+                SENTENCE_OVERLAP_COUNT
+                if args.sentence_boundaries
+                else None
+            ),
             "include_question_context": args.include_question_context,
             "top_k": TOP_K,
             "results": results,
