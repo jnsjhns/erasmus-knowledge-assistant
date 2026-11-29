@@ -12,18 +12,75 @@ from bm25_search import load_documents
 ROOT = Path(__file__).resolve().parents[1]
 MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 EMBEDDINGS_FILE = ROOT / "data" / "processed" / "document_embeddings.npz"
+QUESTIONS_FILE = ROOT / "data" / "processed" / "questions.json"
 CHUNK_SIZE_TOKENS = 100
 CHUNK_OVERLAP_TOKENS = 20
 
 
-def chunk_documents(documents, tokenizer):
+def load_question_texts():
+    if not QUESTIONS_FILE.exists():
+        raise FileNotFoundError(f"Interviewfragen nicht gefunden: {QUESTIONS_FILE}")
+
+    question_data = json.loads(QUESTIONS_FILE.read_text(encoding="utf-8"))
+    questions = question_data.get("interview_guide", {}).get("questions", [])
+    if not questions:
+        raise ValueError(f"Keine Interviewfragen gefunden: {QUESTIONS_FILE}")
+
+    return {
+        question["question_id"]: question["text"]
+        for question in questions
+    }
+
+
+def chunk_documents(
+    documents,
+    tokenizer,
+    max_seq_length,
+    include_question_context=False,
+    question_texts=None,
+):
     if CHUNK_SIZE_TOKENS <= CHUNK_OVERLAP_TOKENS:
         raise ValueError("Chunkgröße muss größer als der Überlapp sein.")
 
     chunked_documents = []
-    chunk_step = CHUNK_SIZE_TOKENS - CHUNK_OVERLAP_TOKENS
 
     for document in documents:
+        question_context = None
+        if include_question_context and document["source_type"] == "interview":
+            question_context = document.get("question_text")
+            if not question_context:
+                question_id = (
+                    document.get("question_id")
+                    or document.get("parent_question_id")
+                )
+                question_context = (question_texts or {}).get(question_id)
+
+            if not question_context:
+                raise ValueError(
+                    "Keine passende Interviewfrage für Dokument gefunden: "
+                    f"{document['document_id']}"
+                )
+
+        prefix = (
+            f"Frage: {question_context}\nAntwort: "
+            if question_context
+            else ""
+        )
+        prefix_tokens = len(
+            tokenizer.encode(prefix, add_special_tokens=False, verbose=False)
+        )
+        special_tokens = tokenizer.num_special_tokens_to_add(pair=False)
+        chunk_size = min(
+            CHUNK_SIZE_TOKENS,
+            max_seq_length - prefix_tokens - special_tokens - 4,
+        )
+        if chunk_size <= CHUNK_OVERLAP_TOKENS:
+            raise ValueError(
+                "Die Frage lässt zu wenig Platz für einen Antwort-Chunk: "
+                f"{document['document_id']}"
+            )
+        chunk_step = chunk_size - CHUNK_OVERLAP_TOKENS
+
         token_ids = tokenizer.encode(
             document["text"],
             add_special_tokens=False,
@@ -36,16 +93,33 @@ def chunk_documents(documents, tokenizer):
 
         for chunk_index, start in enumerate(range(0, len(token_ids), chunk_step)):
             chunk_text = tokenizer.decode(
-                token_ids[start:start + CHUNK_SIZE_TOKENS],
+                token_ids[start:start + chunk_size],
                 skip_special_tokens=True,
             )
+            embedding_text = f"{prefix}{chunk_text}"
+            encoded_length = len(
+                tokenizer.encode(
+                    embedding_text,
+                    add_special_tokens=True,
+                    verbose=False,
+                )
+            )
+            if encoded_length > max_seq_length:
+                raise ValueError(
+                    "Frage und Antwort-Chunk überschreiten das Modelllimit "
+                    f"({encoded_length} > {max_seq_length} Tokens): "
+                    f"{document['document_id']}"
+                )
+
             chunk = dict(document)
             chunk["chunk_id"] = f"{document['document_id']}__chunk_{chunk_index}"
             chunk["original_text"] = document["text"]
-            chunk["text"] = chunk_text
+            chunk["text"] = embedding_text
+            chunk["matched_text"] = chunk_text
+            chunk["question_context"] = question_context
             chunked_documents.append(chunk)
 
-            if start + CHUNK_SIZE_TOKENS >= len(token_ids):
+            if start + chunk_size >= len(token_ids):
                 break
 
     return chunked_documents
@@ -58,6 +132,7 @@ def build_or_load_embeddings(document_chunks, model):
             "chunk_id": chunk["chunk_id"],
             "document_id": chunk["document_id"],
             "text": chunk["text"],
+            "question_context": chunk["question_context"],
         }
         for chunk in document_chunks
     ]
@@ -68,6 +143,10 @@ def build_or_load_embeddings(document_chunks, model):
             separators=(",", ":"),
         ).encode("utf-8")
     ).hexdigest()
+
+    question_context_enabled = any(
+        chunk["question_context"] for chunk in document_chunks
+    )
 
     if EMBEDDINGS_FILE.exists():
         with np.load(EMBEDDINGS_FILE, allow_pickle=False) as cache:
@@ -81,6 +160,8 @@ def build_or_load_embeddings(document_chunks, model):
             and metadata.get("max_seq_length") == model.max_seq_length
             and metadata.get("chunk_size_tokens") == CHUNK_SIZE_TOKENS
             and metadata.get("chunk_overlap_tokens") == CHUNK_OVERLAP_TOKENS
+            and metadata.get("question_context_enabled")
+            == question_context_enabled
             and embeddings.ndim == 2
             and embeddings.shape[0] == len(document_chunks)
         ):
@@ -101,6 +182,7 @@ def build_or_load_embeddings(document_chunks, model):
         "max_seq_length": model.max_seq_length,
         "chunk_size_tokens": CHUNK_SIZE_TOKENS,
         "chunk_overlap_tokens": CHUNK_OVERLAP_TOKENS,
+        "question_context_enabled": question_context_enabled,
     }
     np.savez_compressed(
         EMBEDDINGS_FILE,
@@ -156,7 +238,7 @@ def search(query, document_chunks, model, top_k=20, document_embeddings=None):
             "source_type": item["chunk"]["source_type"],
             "topic": item["chunk"].get("topic", ""),
             "text": item["chunk"]["original_text"],
-            "matched_text": item["chunk"]["text"],
+            "matched_text": item["chunk"]["matched_text"],
         }
         for rank, item in enumerate(ranked, start=1)
     ]
@@ -197,6 +279,11 @@ def main():
         help="Ergebnis als JSON ausgeben",
     )
     parser.add_argument(
+        "--include-question-context",
+        action="store_true",
+        help="Die zugehörige Interviewfrage in die Dokument-Embeddings aufnehmen",
+    )
+    parser.add_argument(
         "--output",
         type=Path,
         help="Pfad zur JSON-Ausgabedatei",
@@ -208,7 +295,18 @@ def main():
 
     documents = load_documents()
     model = SentenceTransformer(MODEL_NAME)
-    document_chunks = chunk_documents(documents, model.tokenizer)
+    question_texts = (
+        load_question_texts()
+        if args.include_question_context
+        else None
+    )
+    document_chunks = chunk_documents(
+        documents,
+        model.tokenizer,
+        model.max_seq_length,
+        include_question_context=args.include_question_context,
+        question_texts=question_texts,
+    )
     document_embeddings = build_or_load_embeddings(document_chunks, model)
     results = search(
         args.query,
@@ -225,6 +323,7 @@ def main():
             "model": MODEL_NAME,
             "chunk_size_tokens": CHUNK_SIZE_TOKENS,
             "chunk_overlap_tokens": CHUNK_OVERLAP_TOKENS,
+            "include_question_context": args.include_question_context,
             "results": results,
         }
 

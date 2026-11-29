@@ -47,6 +47,8 @@ def load_documents():
                 "interview_id": interview["interview_id"],
                 "persona_id": interview["persona_id"],
                 "question_id": answer["question_id"],
+                "question_text": answer.get("question_text"),
+                "parent_question_id": answer.get("parent_question_id"),
                 "answer_id": answer["answer_id"],
                 "topic": "",
                 "text": answer["text"]

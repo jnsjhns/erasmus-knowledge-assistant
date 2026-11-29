@@ -1,0 +1,213 @@
+{
+  "query_id": "Q04",
+  "query": "erasmus förderung",
+  "information_need": "Welche Erasmus-Förderung gibt es und wie hoch kann sie sein?",
+  "retriever": "semantic_question_chunked",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunk_size_tokens": 100,
+  "chunk_overlap_tokens": 20,
+  "include_question_context": true,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.4686,
+      "base_score": 0.4686,
+      "document_id": "p01_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Fachlich finde ich die Kurse interessant, aber ich muss schon ordentlich arbeiten. Gerade bei Advanced Deep Learning und Distributed Programming kann ich nicht einfach nur in der Vorlesung sitzen und hoffen, dass es danach irgendwie passt. Ich muss die Aufgaben selbst durchgehen und manchmal auch Grundlagen nacharbeiten.\n Was mich überrascht hat, war der Umgang im Unterricht. Ich habe ihn bisher strenger erlebt als an meiner Hochschule in Wien. In einer Laborübung wurden zwei Studierende, die ein paar Minuten zu spät kamen, vor dem Kurs ziemlich deutlich zurechtgewiesen und mussten den Raum verlassen. Das fand ich unangenehm. Ich saß da und dachte: Das hätte man auch anders lösen können.\n Ich würde daraus jetzt nicht machen, dass alle Lehrenden gleich sind. Aber Anwesenheit und Pünktlichkeit spielen in meinen Kursen schon eine große Rolle.\n Der Unterricht auf Englisch funktioniert für mich gut. An einzelne Akzente musste ich mich gewöhnen, aber das ist nicht mein größtes Problem.\n Anstrengend ist eher, dass vieles gleichzeitig läuft: Gruppenprojekte, kleinere Tests, Laborberichte. Es gibt nicht nur eine große Prüfung am Ende, auf die man sich irgendwann vorbereitet. Ich muss laufend dranbleiben.\n Mit den Gruppenarbeiten komme ich grundsätzlich zurecht. Schwierig wird es, wenn jemand sagt: „Das machen wir kurz vor der Abgabe“, und ich lieber vorher etwas Fertiges sehen möchte. Ich weiß aber auch, dass meine Art nicht automatisch für alle die angenehmste ist. Ich muss aufpassen, dass aus meinem Wunsch nach Planung nicht das Gefühl entsteht, ich würde die anderen kontrollieren.",
+      "matched_text": "man sich irgendwann vorbereitet. Ich muss laufend dranbleiben. Mit den Gruppenarbeiten komme ich grundsätzlich zurecht. Schwierig wird es, wenn jemand sagt: „Das machen wir kurz vor der Abgabe“, und ich lieber vorher etwas Fertiges sehen möchte. Ich weiß aber auch, dass meine Art nicht automatisch für alle die angenehmste ist. Ich muss aufpassen, dass aus meinem Wunsch nach Planung nicht das Gefühl entsteht, ich würde die anderen kontrollieren."
+    },
+    {
+      "rank": 2,
+      "score": 0.4411,
+      "base_score": 0.4411,
+      "document_id": "p02_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe erst mal versucht, nicht bei jeder kleinen Schwierigkeit sofort auf Englisch umzuschalten. Also beim Bestellen meinen Satz auf Französisch sagen, die Antwort abwarten und, wenn ich nichts verstehe, um Wiederholung bitten. Vorher habe ich oft schon Englisch gesprochen, bevor die andere Person überhaupt etwas sagen konnte. War bequem, aber so lerne ich natürlich nichts.\n Ein Freund hat mir ein paar Sätze aufgeschrieben, die ich tatsächlich brauche. Nicht irgendwelche Beispielsätze über einen Hund im Garten, sondern „Kannst du langsamer sprechen?“ oder „Ich hätte gern …“. Die habe ich auf dem Handy. In der Küche im Wohnheim frage ich auch manchmal nach einzelnen Wörtern. Da ist es mir ziemlich egal, wenn ich etwas falsch ausspreche. Die Leute korrigieren mich, wir lachen kurz, fertig.\n Nach dem Abend in der Bar habe ich meinem Freund auch gesagt, dass ich ziemlich raus war. Er hatte das gar nicht so wahrgenommen, weil er zwischendurch übersetzt hatte. Seitdem achtet er etwas mehr darauf, mich wieder ins Gespräch zu holen. Ich will aber nicht, dass er den ganzen Abend mein Dolmetscher ist. Das wäre für uns beide nervig.\n Bei der ISEP habe ich im International Office persönlich gefragt, welche Möglichkeiten es für Französisch auf Anfängerniveau gibt. Ich habe Hinweise zu einem Sprachkurs bekommen, aber bisher noch nicht regelmäßig daran teilgenommen. Da muss ich schon ehrlich sein: Die Unterstützung war da, nur habe ich am Anfang den Kurs nicht besonders dringend gefunden. Dann waren wieder Projekttermine und Verabredungen wichtiger.\n Am meisten helfen mir bisher also die Leute um mich herum und diese kleinen Alltagssituationen. Für einfache Bestellungen reicht es inzwischen. Um in einer französischen Runde wirklich mitzureden, noch lange nicht. Das ist bisher eher ein Anfang als eine gelöste Sache.",
+      "matched_text": "nicht regelmäßig daran teilgenommen. Da muss ich schon ehrlich sein: Die Unterstützung war da, nur habe ich am Anfang den Kurs nicht besonders dringend gefunden. Dann waren wieder Projekttermine und Verabredungen wichtiger. Am meisten helfen mir bisher also die Leute um mich herum und diese kleinen Alltagssituationen. Für einfache Bestellungen reicht es inzwischen. Um in einer französischen Runde wirklich mitzureden, noch lange nicht. Das ist bisher eher ein Anfang als eine"
+    },
+    {
+      "rank": 3,
+      "score": 0.4298,
+      "base_score": 0.4298,
+      "document_id": "p14_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe danach noch einmal ruhiger mit ihm gesprochen und versucht, die Diskussion von „Ich will nicht kommen“ zu „Wie kann ich sinnvoll mitarbeiten?“ zu verschieben. Eine generelle Ausnahme habe ich nicht bekommen. Ich habe auch bei der Austauschkoordination nachgefragt, damit ich die Vorgaben und mögliche Folgen richtig verstehe. Das war hilfreich zur Klärung, aber die konnten die Kursregeln natürlich nicht einfach aufheben. Praktisch habe ich meine Projektarbeit auf freie Zeitfenster gelegt und versuche, bei Aufgaben stärker in die Tiefe zu gehen, wenn das möglich ist. Andere Studierende haben mir außerdem erklärt, welche Abläufe man einfach früh kennen sollte. Ich suche inzwischen gezielter nach Spielraum, statt jedes Prinzip einzeln zu bekämpfen. Dafür ist mein Semester dann doch zu kurz.",
+      "matched_text": "inzwischen gezielter nach Spielraum, statt jedes Prinzip einzeln zu bekämpfen. Dafür ist mein Semester dann doch zu kurz."
+    },
+    {
+      "rank": 4,
+      "score": 0.429,
+      "base_score": 0.429,
+      "document_id": "p12_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Beim Geld habe ich am Anfang ehrlich gesagt ein bisschen zu locker gelebt. Nach dem ersten Monat habe ich dann gemerkt, dass ich so nicht weit komme. Danach habe ich angefangen, meine Ausgaben genauer aufzuschreiben und mir ungefähr festzulegen, wie viel ich pro Woche für Essen und Freizeit ausgeben kann.\n Wir haben auch oft gemeinsam in der WG gekocht. Das war günstiger und gleichzeitig eine gute Möglichkeit, etwas mit den anderen zu machen. Für Freizeit habe ich öfter kostenlose Sachen gemacht, zum Beispiel Spaziergänge oder Sport.\n Bei organisatorischen Problemen habe ich meistens zuerst selbst auf der ISEP-Webseite oder in meinen Unterlagen gesucht. Wenn ich danach noch nicht weiterwusste, habe ich beim International Office nachgefragt. Andere Austauschstudierende waren ebenfalls sehr hilfreich, weil manche Probleme bei ihnen schon einmal aufgetreten waren.\n Beim Französisch habe ich versucht, nicht sofort auf Englisch zu wechseln. Das hat nicht immer funktioniert und manchmal war es auch etwas unangenehm, wenn ich kaum verstanden habe, was die andere Person sagt. Aber wahrscheinlich habe ich dadurch mehr gelernt, als wenn ich immer sofort ins Englische gewechselt hätte.",
+      "matched_text": "gekocht. Das war günstiger und gleichzeitig eine gute Möglichkeit, etwas mit den anderen zu machen. Für Freizeit habe ich öfter kostenlose Sachen gemacht, zum Beispiel Spaziergänge oder Sport. Bei organisatorischen Problemen habe ich meistens zuerst selbst auf der ISEP-Webseite oder in meinen Unterlagen gesucht. Wenn ich danach noch nicht weiterwusste, habe ich beim International Office nachgefragt. Andere Austauschstudierende waren ebenfalls sehr hilfreich, weil manche Probleme bei"
+    },
+    {
+      "rank": 5,
+      "score": 0.4186,
+      "base_score": 0.4186,
+      "document_id": "p01_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "hast du dabei von der ISEP oder anderen Stellen erhalten? Bei den Gruppenarbeiten hilft mir, möglichst früh konkret zu werden. Nicht nur: „Wir sollten bald anfangen“, sondern: Wer übernimmt welchen Teil, und wann schauen wir gemeinsam darauf?\n Ich habe dafür zum Beispiel das Repository eingerichtet und eine Struktur für die Dokumentation vorbereitet. So etwas liegt mir durch meine frühere Arbeit. Ich versuche aber, die Aufgaben nicht einfach für alle festzulegen, sondern gemeinsam abzustimmen.\n Das klappt nicht immer sofort. Ich muss manchmal auch akzeptieren, dass jemand anders arbeitet als ich und trotzdem rechtzeitig ein gutes Ergebnis liefert.\n Bei der Kursüberschneidung hat mir das International Office geholfen. Für die Organisation innerhalb unserer Projektgruppen mussten wir bisher eher selbst eine Lösung finden.\n Bei der CAF habe ich irgendwann alle Unterlagen ausgedruckt und bin persönlich zu einer Außenstelle gegangen. Vorher hatte ich mir die wichtigsten Sätze auf Französisch aufgeschrieben.\n Im Gespräch stellte sich heraus, dass es ein Missverständnis bei einer Angabe in der Vermieterbescheinigung gab. Das konnte ich dort klären. Die Auszahlung ist damit aber nicht automatisch erledigt; darauf warte ich weiterhin. Immerhin wusste ich danach besser, woran der Antrag gehangen hatte.\n Und ganz praktisch hilft mir die Wohnung. Dort kann ich mich zurückziehen und die Sachen in Ruhe sortieren. Außerdem hatte ich mein Budget ohne CAF-Auszahlung geplant. Dadurch ist die Verzögerung ärgerlich, aber nicht sofort ein finanzieller Notfall.",
+      "matched_text": "durch meine frühere Arbeit. Ich versuche aber, die Aufgaben nicht einfach für alle festzulegen, sondern gemeinsam abzustimmen. Das klappt nicht immer sofort. Ich muss manchmal auch akzeptieren, dass jemand anders arbeitet als ich und trotzdem rechtzeitig ein gutes Ergebnis liefert. Bei der Kursüberschneidung hat mir das International Office geholfen. Für die Organisation innerhalb unserer Projektgruppen mussten wir bisher eher selbst eine Lösung finden. Bei der CAF habe ich irgendwann alle"
+    },
+    {
+      "rank": 6,
+      "score": 0.4069,
+      "base_score": 0.4069,
+      "document_id": "p02_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bis jetzt finde ich das Studium schon praktischer als in Bologna. Wobei, ich bin erst ein paar Wochen hier, also ich kann noch nicht sagen, wie das am Ende mit allen Abgaben wird. Aber gerade im Web Development Project müssen wir tatsächlich etwas entwickeln, nicht nur darüber reden, wie man es entwickeln könnte. Das gefällt mir. Bei Virtualized Architectures interessiert mich auch der Stoff selbst, da beschäftige ich mich gern länger mit einer Aufgabe.\n Der Unterricht ist auf Englisch, damit komme ich gut klar. Manchmal fehlt mir beim Erklären ein genauer Begriff, dann sage ich es eben anders. Ich habe kein Problem damit, eine Frage zu stellen. Was mich eher nervt: Manche sitzen im Unterricht und spielen am Laptop oder hören überhaupt nicht zu. Klar, nicht jede Stunde ist wahnsinnig spannend. Aber wenn der Dozent etwas erklärt, das wir später fürs Projekt brauchen, und danach muss man alles noch mal erzählen … das finde ich schon respektlos.\n Bei den Gruppenarbeiten merke ich jetzt schon, dass wir unterschiedliche Vorstellungen haben. Ich möchte eine wirklich gute Note, nicht einfach irgendwie bestehen. Im Webprojekt habe ich deshalb ziemlich schnell angefangen, Aufgaben zu verteilen und das gemeinsame Repository aufzusetzen. Hat mich niemand offiziell zum Teamleiter gemacht. Ich habe einfach gesehen, dass wir sonst erst mal weiter diskutieren, ohne anzufangen.\n Das ist aber auch ein bisschen mein eigenes Problem. Wenn mir etwas zu langsam geht, mache ich es schnell selbst. Danach ärgere ich mich, dass ich mehr Arbeit habe. Bei einer ersten Aufgabe habe ich abends noch den Code eines anderen überarbeitet, statt ihm am nächsten Tag zu sagen, was geändert werden muss. War vielleicht schneller, aber auf Dauer kann das nicht so laufen.\n Vom Aufwand her ist es bisher machbar. Außerhalb der Kurse arbeite ich regelmäßig an den Aufgaben, aber ich sitze nicht jeden Abend bis Mitternacht da. Ich glaube nur, dass die Projekte später deutlich mehr Zeit fressen werden. Und für die letzten Punkte zu einer sehr guten Note muss ich wahrscheinlich mehr machen, als eigentlich nötig wäre. Das ist dann meine Entscheidung – ich kann nicht erwarten, dass jeder in der Gruppe genauso tickt. Auch wenn mich das manchmal schon nervt.",
+      "matched_text": "jede Stunde ist wahnsinnig spannend. Aber wenn der Dozent etwas erklärt, das wir später fürs Projekt brauchen, und danach muss man alles noch mal erzählen ... das finde ich schon respektlos. Bei den Gruppenarbeiten merke ich jetzt schon, dass wir unterschiedliche Vorstellungen haben. Ich möchte eine wirklich gute Note, nicht einfach irgendwie bestehen. Im Webprojekt habe ich deshalb ziemlich schnell angefangen, Aufgaben zu verteilen und das gemeinsame Repository aufzusetzen. Hat mich niemand offiziell zum Team"
+    },
+    {
+      "rank": 7,
+      "score": 0.4053,
+      "base_score": 0.4053,
+      "document_id": "p03_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin am zweiten Tag nach Semesterbeginn direkt persönlich ins International Office gegangen, ziemlich aufgebracht, das gebe ich zu. Ich hab erklärt, dass ich zwei Termine nicht wahrnehmen kann und eine Lösung brauche. Hilfreich war das Büro dabei eher begrenzt, ehrlich gesagt. Also hab ich den Dozenten direkt angesprochen und mit ihm ausgehandelt, dass ich die Projektabgabe asynchron machen darf. Das hat dann geklappt, er war da zum Glück flexibel. Ob das für das ganze Semester so durchgeht oder ob es nochmal Ärger gibt, weiß ich nicht sicher, ich hoffe es einfach. Bei der Wohnung hab ich mir komplett selbst geholfen, über private WG-Gruppen.",
+      "matched_text": ", dass ich die Projektabgabe asynchron machen darf. Das hat dann geklappt, er war da zum Glück flexibel. Ob das für das ganze Semester so durchgeht oder ob es nochmal Ärger gibt, weiß ich nicht sicher, ich hoffe es einfach. Bei der Wohnung hab ich mir komplett selbst geholfen, über private WG-Gruppen."
+    },
+    {
+      "rank": 8,
+      "score": 0.401,
+      "base_score": 0.401,
+      "document_id": "p09_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die ISEP ist eine kleine, sehr spezialisierte Ingenieursschule – das merkt man überall. Klassen sind klein, die Dozenten sind ansprechbar, vieles ist praxisnah organisiert. Der Unterricht war stärker strukturiert und termingetaktet, als ich es von meiner Hochschule kenne: klare Deadlines, Gruppenprojekte, Präsentationen.\n Der Arbeitsaufwand war meiner Einschätzung nach moderat bis ordentlich. Risk Management und Governance waren leselastig mit Fallstudien, Management Training war eher praktisch mit Übungen und Präsentationen, und das Learning Track Project war der größte Brocken, weil da ein ganzes Projekt über das Semester läuft. Insgesamt: machbar, aber man sollte die Projekte nicht vor sich herschieben. Und man muss sich darauf einstellen, dass die Schule technisch geprägt ist – die wirtschaftliche Tiefe, die ich mir erhofft hatte, war vorhanden, aber halt im Rahmen einer Ingenieursschule.",
+      "matched_text": "nach moderat bis ordentlich. Risk Management und Governance waren leselastig mit Fallstudien, Management Training war eher praktisch mit Übungen und Präsentationen, und das Learning Track Project war der größte Brocken, weil da ein ganzes Projekt über das Semester läuft. Insgesamt: machbar, aber man sollte die Projekte nicht vor sich herschieben. Und man muss sich darauf einstellen, dass die Schule technisch geprägt ist – die wirtschaftliche Tiefe, die ich mir erhofft hatte,"
+    },
+    {
+      "rank": 9,
+      "score": 0.3962,
+      "base_score": 0.3962,
+      "document_id": "p15_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Erst mal habe ich das Problem eine Weile nicht gelöst. Dann habe ich die offenen Aufgaben aufgeschrieben und endlich meine Mails beantwortet. Bei der Erasmus-Koordination in Groningen habe ich nachgefragt, welche Bedingungen in meinem Fall gelten. An der ISEP habe ich mit der zuständigen Kontaktperson geklärt, was noch fehlte und wen ich wegen der Kurse ansprechen musste. Die haben mir Orientierung gegeben, aber keine Leistungen geschenkt. Für die Gruppenarbeit habe ich einen klar abgegrenzten Programmierteil übernommen und diesmal rechtzeitig abgegeben.\n 9a. Du hast erwähnt, dass du zunächst nicht genau wusstest, wie viele ECTS du für Anerkennung und Förderung tatsächlich brauchst. Wie würdest du das heute vor dem Erasmus-Aufenthalt klären?\n Ich würde das vor der Abreise getrennt für Anerkennung und Förderung klären. Bei der Erasmus-Koordination in Groningen würde ich konkret nachfragen: Wie viele ECTS muss ich anmelden, wie viele muss ich tatsächlich bestehen und was passiert mit der Förderung, wenn ich darunter bleibe? Zusätzlich würde ich klären, welche ISEP-Kurse mir tatsächlich für meinen Studiengang angerechnet werden.\n Die Antworten würde ich mir schriftlich geben lassen und zusammen mit dem Learning Agreement speichern. Ich hatte diese beiden Themen vorher ziemlich durcheinandergeworfen und außerdem eine Zahl von 15 bis 20 ECTS aus einer Erasmus-Gruppe übernommen, ohne zu prüfen, ob sie für meinen Fall überhaupt stimmt. Das würde ich heute nicht mehr machen.\n 9b. Du hast gemerkt, dass laufende Abgaben und Gruppenarbeiten problematischer waren als erwartet. Was würdest du bei der Kurswahl oder deiner Zeitplanung heute anders machen?\n Bei der Kurswahl würde ich nicht nur auf den Titel und die Inhalte schauen, sondern auch auf die Prüfungsform und den tatsächlichen Arbeitsrhythmus: Gibt es wöchentliche Aufgaben? Ein Gruppenprojekt? Anwesenheitspflicht? Mehrere kleine Abgaben? Die englischen Informatikkurse haben fachlich gut zu mir gepasst, aber ich hatte unterschätzt, dass ich dadurch während des gesamten Semesters kontinuierlich arbeiten musste.\n Bei Gruppenarbeiten würde ich direkt am Anfang einen klar abgegrenzten Teil übernehmen und einen konkreten Termin dafür vereinbaren. Bei mir war das Problem weniger, dass ich die Aufgaben nicht konnte, sondern dass ich zu spät angefangen habe. Außerdem würde ich feste Zeitblöcke für Abgaben einplanen, zum Beispiel zwei Nachmittage pro Woche.\n Und ich würde Ausgehen nicht komplett streichen, aber realistischer planen. Mein Fehler war, Paris so zu planen, als wäre die Uni die freiwillige Nebenveranstaltung. Zwei gute Abende sind besser als vier Abende und danach Panik wegen einer Abgabe.",
+      "matched_text": "en ich wegen der Kurse ansprechen musste. Die haben mir Orientierung gegeben, aber keine Leistungen geschenkt. Für die Gruppenarbeit habe ich einen klar abgegrenzten Programmierteil übernommen und diesmal rechtzeitig abgegeben. 9a. Du hast erwähnt, dass du zunächst nicht genau wusstest, wie viele ECTS du für Anerkennung und Förderung tatsächlich brauchst. Wie würdest du das heute vor dem Erasmus-Aufenthalt klären? Ich würde das vor der Ab"
+    },
+    {
+      "rank": 10,
+      "score": 0.3801,
+      "base_score": 0.3801,
+      "document_id": "p09_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe es letztlich über den klassischen Weg gelöst: täglich Anzeigen durchsuchen, auf seriöse Inserate schreiben, mit einem kurzen, ordentlichen Vorstellungsschreiben – auf Französisch, das hat glaube ich tatsächlich einen Unterschied gemacht. Beim Besuch der WG hatte ich alle Dokumente dabei: Immatrikulationsbescheinigung, Kontoauszüge, Kopie des Ausweises. Und ich habe relativ früh erwähnt, dass ich mit der Erasmus-Zusage und dem Zuschuss finanziell abgesichert bin.\n Was geholfen hätte und wovon ich erst später erfahren habe: Visale, die staatliche Bürgschaft für Studierende unter 30. Das kann man als internationaler Student beantragen und damit das Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative.",
+      "matched_text": "Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative."
+    },
+    {
+      "rank": 11,
+      "score": 0.3722,
+      "base_score": 0.3722,
+      "document_id": "p09_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war vorher im Learning Agreement festgelegt und lief dann vor Ort reibungslos. Ich hatte vier Kurse: Governance and Organization of Information Systems, Management Training, Risk Management and Audit und das Learning Track Project. Zusammen 17 ECTS, in Englisch unterrichtet. Genau diese Mischung war ja der Grund für die ISEP, also war ich mit der Auswahl zufrieden.\n Die Einschreibung vor Ort war ein Nachmittag Papierkram, aber kein Drama. Die Anerkennung an der HZ war im Vorfeld abgestimmt – die Kurse wurden auf mein Curriculum angerechnet, solange ich die 17 ECTS bestand. Mein Tipp an der Stelle: das vorher schriftlich fixieren, nicht erst nach der Rückkehr diskutieren.",
+      "matched_text": "Die Kurswahl war vorher im Learning Agreement festgelegt und lief dann vor Ort reibungslos. Ich hatte vier Kurse: Governance and Organization of Information Systems, Management Training, Risk Management and Audit und das Learning Track Project. Zusammen 17 ECTS, in Englisch unterrichtet. Genau diese Mischung war ja der Grund für die ISEP, also war ich mit der Auswahl zufrieden. Die Einschreibung vor Ort war ein Nachmittag Papierkram, aber kein Drama. Die Anerkennung an der HZ war im"
+    },
+    {
+      "rank": 12,
+      "score": 0.3715,
+      "base_score": 0.3715,
+      "document_id": "p15_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hatte Web Applications, Intro to Data Science, Human-Computer Interaction und Französisch für Anfänger gewählt. Angemeldet war ich für 30 ECTS. Bei der Einschreibung fehlte zwischendurch noch die aktuelle Version meines Learning Agreements. Das war eher mein Fehler als ein kompliziertes Verfahren. Was genau Groningen später anerkennt, musste ich mit der dortigen Koordination klären. Ich wollte vor allem vermeiden, mit zu wenig bestandenen Leistungen zurückzukommen.",
+      "matched_text": "Koordination klären. Ich wollte vor allem vermeiden, mit zu wenig bestandenen Leistungen zurückzukommen."
+    },
+    {
+      "rank": 13,
+      "score": 0.3648,
+      "base_score": 0.3648,
+      "document_id": "p05_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hab verschiedene Dinge probiert. Erstens hab ich mein CV und Anschreiben auf Französisch überarbeiten lassen – von Freunden und auch vom Career-Service der ISEP. Zweitens bin ich auf ein paar Career-Events und Networking-Abende gegangen, die die ISEP organisiert hat.\n Außerdem hab ich versucht, über LinkedIn Kontakte zu Alumni der ISEP zu knüpfen, die in französischen Firmen arbeiten. Ein paar Gespräche waren echt hilfreich, um zu verstehen, wie der französische Arbeitsmarkt funktioniert. Die ISEP selbst hat mir vor allem bei der Vernetzung geholfen, aber konkrete Jobangebote konnten sie mir nicht vermitteln.\n 9.1 Welche dieser Maßnahmen hat dir am meisten geholfen, und warum?\n Am meisten geholfen haben mir definitiv die Gespräche mit Alumni der ISEP über LinkedIn. Die anderen Sachen waren auch nützlich – das überarbeitete CV hat meine Bewerbungen professioneller aussehen lassen, und die Career-Events waren gut, um ein Gefühl dafür zu bekommen, was Firmen erwarten. Aber die echten Durchbrüche kamen durch die direkten Gespräche mit Leuten, die schon den Weg gegangen sind, den ich gehen will.\n Ein Alumni, der jetzt in einer Tech-Firma im Süden von Paris arbeitet, hat mir zum Beispiel erklärt, warum meine Bewerbungen oft im Nirvana verschwunden sind. Er meinte, dass viele Firmen zwar „Englisch okay\" schreiben, aber im Alltag trotzdem fließendes Französisch erwarten – besonders im Team. Das war so ein Aha-Moment für mich. Bis dahin dachte ich, mein Französisch wäre gut genug, weil ich mich im Alltag verständigen kann. Aber für den Job reicht das offenbar nicht.\n Ein anderer Kontakt hat mir Tipps gegeben, wie ich meine Suche strukturieren kann: nicht nur auf großen Portalen wie Indeed oder LinkedIn suchen, sondern auch auf kleineren French-Tech-Plattformen und direkt auf den Karriereseiten von Firmen. Er hat mir auch gesagt, dass Initiativbewerbungen in Frankreich oft besser funktionieren als das Antworten auf Standard-Stellenanzeigen.\n Warum das am meisten geholfen hat? Weil es nicht nur konkrete Tipps waren, sondern auch so eine Art Reality-Check. Ich hab gemerkt, dass ich meine Erwartungen anpassen muss – sowohl was meine Sprachkenntnisse angeht als auch was die Strategie bei der Jobsuche betrifft. Und diese Art von ehrlichem Feedback bekommt man bei offiziellen Career-Events oder von der ISEP-Beratung nicht so direkt.",
+      "matched_text": "tellenanzeigen. Warum das am meisten geholfen hat? Weil es nicht nur konkrete Tipps waren, sondern auch so eine Art Reality-Check. Ich hab gemerkt, dass ich meine Erwartungen anpassen muss – sowohl was meine Sprachkenntnisse angeht als auch was die Strategie bei der Jobsuche betrifft. Und diese Art von ehrlichem Feedback bekommt man bei offiziellen Career-Events oder von der ISEP-Beratung nicht so direkt."
+    },
+    {
+      "rank": 14,
+      "score": 0.3625,
+      "base_score": 0.3625,
+      "document_id": "p07_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ehrlich gesagt hat mich die Lehre positiv überrascht. Sie ist praxisnah und technisch anspruchsvoll, so hatte ich es mir gewünscht. Mir gefällt, wie die Veranstaltungen aufgebaut sind. Man arbeitet aktiv mit und hört nicht nur zu. In Bologna ist es oft theoretischer und größer, an der ISEP fühlt es sich näher an der Anwendung an. Der Arbeitsaufwand ist okay bis ziemlich ordentlich, mit Projekten und Abgaben neben den Vorlesungen. Unterrichtet wird auf Englisch, das ist für mich kein Problem.",
+      "matched_text": "Ehrlich gesagt hat mich die Lehre positiv überrascht. Sie ist praxisnah und technisch anspruchsvoll, so hatte ich es mir gewünscht. Mir gefällt, wie die Veranstaltungen aufgebaut sind. Man arbeitet aktiv mit und hört nicht nur zu. In Bologna ist es oft theoretischer und größer, an der ISEP fühlt es sich näher an der Anwendung an. Der Arbeitsaufwand ist okay bis ziemlich ordentlich, mit Projekten und Abgaben neben den Vorlesungen. Unterrichtet wird auf Englisch,"
+    },
+    {
+      "rank": 15,
+      "score": 0.3621,
+      "base_score": 0.3621,
+      "document_id": "p08_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Was mir dann letztlich geholfen hat: Ich habe ein paar Kurse wieder abgewählt. Das war für mich ein schwieriger Schritt, weil es sich erstmal wie ein Eingeständnis angefühlt hat, dass ich es nicht schaffe – aber rückblicklich war es genau richtig. Ich habe mich auf die Kurse konzentriert, die ich für mein Erasmus brauche, und der Druck wurde deutlich weniger. Reden musste ich dafür mit der internationalen Koordination an der ISEP, und das war – wieder mal typisch für mich – das eigentliche Hindernis. Ich habe die E-Mail dreimal umformuliert, bevor ich sie abgeschickt habe. Aber die Antwort war total unkompliziert, abwählen war in der Frist kein Problem, und man hat mir auch versichert, dass mein Learning Agreement angepasst werden kann. Meine Koordinatorin in Köln war auch per E-Mail erreichbar und hat beruhigt. So ganz allein gelassen wurde ich also nicht, ich musste nur den ersten Schritt machen, und das war für mich die eigentliche Herausforderung.",
+      "matched_text": "Was mir dann letztlich geholfen hat: Ich habe ein paar Kurse wieder abgewählt. Das war für mich ein schwieriger Schritt, weil es sich erstmal wie ein Eingeständnis angefühlt hat, dass ich es nicht schaffe – aber rückblicklich war es genau richtig. Ich habe mich auf die Kurse konzentriert, die ich für mein Erasmus brauche, und der Druck wurde deutlich weniger. Reden musste ich dafür mit der internationalen Koordination an der IS"
+    },
+    {
+      "rank": 16,
+      "score": 0.3611,
+      "base_score": 0.3611,
+      "document_id": "p11_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe versucht, Probleme möglichst direkt anzusprechen, bevor sie sich über längere Zeit aufstauen. Zum Beispiel haben wir über die Reinigung und gemeinsame Regeln gesprochen. Das funktioniert manchmal ganz gut, aber natürlich kann man nicht erwarten, dass sich alle plötzlich gleich verhalten.\n Ich glaube, ich musste auch lernen, nicht jede Kleinigkeit persönlich zu nehmen. Wenn man mit mehreren Menschen zusammenlebt, gibt es einfach unterschiedliche Gewohnheiten. Bei größeren Problemen würde ich allerdings schon versuchen, klar zu sagen, was mich stört, statt einfach immer nachzugeben.\n Die ISEP war für mich vor allem bei Fragen zum Studium und zur Organisation eine Anlaufstelle. Bei einem WG-Konflikt würde ich jetzt nicht erwarten, dass die Universität das für mich löst.",
+      "matched_text": "Ich habe versucht, Probleme möglichst direkt anzusprechen, bevor sie sich über längere Zeit aufstauen. Zum Beispiel haben wir über die Reinigung und gemeinsame Regeln gesprochen. Das funktioniert manchmal ganz gut, aber natürlich kann man nicht erwarten, dass sich alle plötzlich gleich verhalten. Ich glaube, ich musste auch lernen, nicht jede Kleinigkeit persönlich zu nehmen. Wenn man mit mehreren Menschen zusammenlebt, gibt es einfach unterschiedliche Gewohnheiten. Bei "
+    },
+    {
+      "rank": 17,
+      "score": 0.3591,
+      "base_score": 0.3591,
+      "document_id": "p14_q9_2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ja, ich würde heute deutlich konkreter nach dem Ablauf fragen. Ich hatte vor allem geprüft, was unterrichtet wird und ob es in meinen Master passt. Das war nicht falsch, aber eben nur die halbe Information. Ein interessanter Kurstitel sagt mir noch nicht, ob ich selbstständig an einem größeren Projekt arbeite oder jede Woche mehrere kleine Pflichtaufgaben abgeben muss.\n Ich würde mir möglichst einen tatsächlichen Wochenplan und die Bewertungsregeln geben lassen. Und ich würde jemanden fragen, der den Kurs schon besucht hat: Wie oft musstest du da sein? Was passiert bei einer Fehlzeit? Wie viele laufende Abgaben gibt es wirklich? Vor allem würde ich zwischen offizieller Beschreibung und gelebtem Unterricht unterscheiden. „Eigenständiges Arbeiten“ kann offenbar auch heißen, dass man eigenständig bis morgen ein Arbeitsblatt fertig macht.\n Den französischen Sicherheitskurs würde ich deswegen wahrscheinlich nicht streichen. Die fachliche und sprachliche Herausforderung wollte ich ja bewusst. Ich würde eher darauf achten, dass nicht alle gewählten Kurse gleichzeitig meinen Kalender so eng festlegen. Mein Fehler war nicht, einen anspruchsvollen Kurs zu wählen, sondern anzunehmen, dass anspruchsvoll automatisch auch viel Freiheit bedeutet.",
+      "matched_text": "kann offenbar auch heißen, dass man eigenständig bis morgen ein Arbeitsblatt fertig macht. Den französischen Sicherheitskurs würde ich deswegen wahrscheinlich nicht streichen. Die fachliche und sprachliche Herausforderung wollte ich ja bewusst. Ich würde eher darauf achten, dass nicht alle gewählten Kurse gleichzeitig meinen Kalender so eng festlegen. Mein Fehler war nicht, einen anspruchsvollen Kurs zu"
+    },
+    {
+      "rank": 18,
+      "score": 0.3587,
+      "base_score": 0.3587,
+      "document_id": "p14_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Inhaltlich finde ich gerade die Systems- und Sicherheitsthemen interessant. Was mich stört, ist weniger das Niveau als die Organisation. Ich hatte ein freieres, stärker forschungsorientiertes Studium erwartet, wie ich es von der KTH kenne. Stattdessen gibt es ziemlich feste Tagespläne, Anwesenheitskontrollen, kleinere Hausaufgaben und immer wieder kurze Abfragen. Man ist dadurch ständig beschäftigt, aber beschäftigt sein und etwas vertieft verstehen sind für mich nicht automatisch dasselbe. Der französische Sicherheitskurs fordert mich trotzdem: Ich kann gut mitdiskutieren, muss bei präzisen Fachbegriffen aber manchmal kurz überlegen. Mein Französisch war bei der Ankunft ungefähr B2; inzwischen werde ich vor allem fachlich deutlich sicherer.",
+      "matched_text": "Inhaltlich finde ich gerade die Systems- und Sicherheitsthemen interessant. Was mich stört, ist weniger das Niveau als die Organisation. Ich hatte ein freieres, stärker forschungsorientiertes Studium erwartet, wie ich es von der KTH kenne. Stattdessen gibt es ziemlich feste Tagespläne, Anwesenheitskontrollen, kleinere Hausaufgaben und immer wieder kurze Abfragen. Man ist dadurch ständig beschäftigt, aber beschäftigt sein und etwas vertieft verstehen sind für mich"
+    },
+    {
+      "rank": 19,
+      "score": 0.3495,
+      "base_score": 0.3495,
+      "document_id": "p01_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Herausforderung? Am schwierigsten finde ich die Kombination aus Studium und Verwaltung. Beides wäre für sich wahrscheinlich gut machbar. Aber wenn mehrere Abgaben anstehen und dann noch eine Rückfrage zum Wohngeld kommt, für die ich wieder Unterlagen zusammensuchen muss, wird es irgendwann zu viel.\n Beim Studium setze ich mich auch selbst unter Druck. Ich möchte die Leistungen rechtzeitig abschließen, weil ich die Nachweise für die Bildungskarenz brauche. Dadurch fällt es mir schwer, bei einer Gruppenaufgabe einfach zu sagen: Wird schon irgendwie.\n Wenn andere später anfangen möchten, denke ich sofort darüber nach, was alles schiefgehen könnte. Ich versuche, das sachlich anzusprechen. Aber innerlich bin ich nicht immer so gelassen, wie ich vielleicht wirke.\n Bei der CAF war eher das Warten schwierig. Man reicht etwas ein und weiß dann längere Zeit nicht, ob es passt oder ob noch etwas fehlt. Mit begrenztem Französisch nachzufragen kostet zusätzlich Überwindung.\n Dass ich älter bin als viele andere, spielt da manchmal mit hinein. Ich habe andere Verpflichtungen und denke vielleicht stärker an die Folgen, wenn etwas nicht klappt. Das heißt aber nicht, dass die jüngeren Studierenden grundsätzlich sorglos sind. Manche arbeiten sehr zuverlässig. Es hängt schon von den einzelnen Personen ab.",
+      "matched_text": "für die Bildungskarenz brauche. Dadurch fällt es mir schwer, bei einer Gruppenaufgabe einfach zu sagen: Wird schon irgendwie. Wenn andere später anfangen möchten, denke ich sofort darüber nach, was alles schiefgehen könnte. Ich versuche, das sachlich anzusprechen. Aber innerlich bin ich nicht immer so gelassen, wie ich vielleicht wirke. Bei der CAF war eher das Warten schwierig. Man reicht etwas ein und weiß dann längere Zeit nicht, ob es"
+    },
+    {
+      "rank": 20,
+      "score": 0.3493,
+      "base_score": 0.3493,
+      "document_id": "p10_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die größte Herausforderung ist für mich die Kombination aus Studium und Au-pair. Es gibt Wochen, in denen mehrere Aufgaben oder Projekte an der ISEP gleichzeitig anstehen und ich trotzdem meine Au-pair-Zeiten einhalten muss. Dann habe ich weniger freie Zeit und muss genauer planen. Zusätzlich ist die Sprache manchmal eine Herausforderung, vor allem wenn im Alltag schnell Französisch gesprochen wird.",
+      "matched_text": "Die größte Herausforderung ist für mich die Kombination aus Studium und Au-pair. Es gibt Wochen, in denen mehrere Aufgaben oder Projekte an der ISEP gleichzeitig anstehen und ich trotzdem meine Au-pair-Zeiten einhalten muss. Dann habe ich weniger freie Zeit und muss genauer planen. Zusätzlich ist die Sprache manchmal eine Herausforderung, vor allem wenn im Alltag schnell Französisch gesprochen wird."
+    }
+  ]
+}

@@ -12,12 +12,14 @@ RESULTS_DIRS = {
     "bm25_unboosted": ROOT / "results" / "bm25_unboosted",
     "semantic": ROOT / "results" / "semantic",
     "semantic_chunked": ROOT / "results" / "semantic_chunked",
+    "semantic_question_chunked": ROOT / "results" / "semantic_question_chunked",
 }
 METRICS_FILES = {
     "bm25": ROOT / "results" / "metrics" / "bm25_metrics.json",
     "bm25_unboosted": ROOT / "results" / "metrics" / "bm25_unboosted_metrics.json",
     "semantic": ROOT / "results" / "metrics" / "semantic_metrics.json",
     "semantic_chunked": ROOT / "results" / "metrics" / "semantic_chunked_metrics.json",
+    "semantic_question_chunked": ROOT / "results" / "metrics" / "semantic_question_chunked_metrics.json",
 }
 
 K = 10

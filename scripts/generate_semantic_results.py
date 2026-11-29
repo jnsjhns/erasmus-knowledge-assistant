@@ -1,3 +1,4 @@
+import argparse
 import json
 from pathlib import Path
 
@@ -9,18 +10,27 @@ from semantic_search import (
     SentenceTransformer,
     build_or_load_embeddings,
     chunk_documents,
+    load_question_texts,
     search,
 )
 
 
 ROOT = Path(__file__).resolve().parents[1]
 TEST_QUERIES_FILE = ROOT / "data" / "evaluation" / "test_queries.json"
-RESULTS_DIR = ROOT / "results" / "semantic_chunked"
 TOP_K = 20
-RETRIEVER = "semantic_chunked"
 
 
 def main():
+    parser = argparse.ArgumentParser(
+        description="Generate semantic results for all evaluation queries."
+    )
+    parser.add_argument(
+        "--include-question-context",
+        action="store_true",
+        help="Include each interview question in its document embeddings.",
+    )
+    args = parser.parse_args()
+
     if not TEST_QUERIES_FILE.exists():
         raise FileNotFoundError(f"Testfragen nicht gefunden: {TEST_QUERIES_FILE}")
 
@@ -31,9 +41,26 @@ def main():
 
     documents = load_documents()
     model = SentenceTransformer(MODEL_NAME)
-    document_chunks = chunk_documents(documents, model.tokenizer)
+    question_texts = (
+        load_question_texts()
+        if args.include_question_context
+        else None
+    )
+    document_chunks = chunk_documents(
+        documents,
+        model.tokenizer,
+        model.max_seq_length,
+        include_question_context=args.include_question_context,
+        question_texts=question_texts,
+    )
     document_embeddings = build_or_load_embeddings(document_chunks, model)
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    retriever = (
+        "semantic_question_chunked"
+        if args.include_question_context
+        else "semantic_chunked"
+    )
+    results_dir = ROOT / "results" / retriever
+    results_dir.mkdir(parents=True, exist_ok=True)
 
     print(f"Starte semantische Suche für {len(test_queries)} Testfragen.\n")
 
@@ -52,16 +79,16 @@ def main():
             "query_id": query_id,
             "query": query,
             "information_need": test_query.get("information_need"),
-            "retriever": RETRIEVER,
+            "retriever": retriever,
             "model": MODEL_NAME,
             "chunk_size_tokens": CHUNK_SIZE_TOKENS,
             "chunk_overlap_tokens": CHUNK_OVERLAP_TOKENS,
+            "include_question_context": args.include_question_context,
             "top_k": TOP_K,
             "results": results,
         }
         output_path = (
-            RESULTS_DIR
-            / f"{RETRIEVER}_{query_id.lower()}_top{TOP_K}.json"
+            results_dir / f"{retriever}_{query_id.lower()}_top{TOP_K}.json"
         )
         output_path.write_text(
             json.dumps(output, ensure_ascii=False, indent=2),
@@ -70,7 +97,7 @@ def main():
         print(f"[{query_id}] {query}")
         print(f"  Gespeichert: {output_path.relative_to(ROOT)}\n")
 
-    print("Semantische Suche abgeschlossen.")
+    print(f"Semantische Suche ({retriever}) abgeschlossen.")
 
 
 if __name__ == "__main__":
