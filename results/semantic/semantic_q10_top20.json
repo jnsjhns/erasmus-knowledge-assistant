@@ -1,0 +1,190 @@
+{
+  "query_id": "Q10",
+  "query": "notengebung bewertung",
+  "information_need": "Wie funktioniert die Benotung an der ISEP?",
+  "retriever": "semantic",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.3466,
+      "base_score": 0.3466,
+      "document_id": "OFF_03",
+      "source_type": "official",
+      "topic": "grading_system",
+      "text": "Die ISEP verwendet das europäische ECTS-Notensystem. Die Notenskala reicht von 0 bis 20; die Bestehensgrenze liegt bei 10 Punkten. Die ECTS-Noten werden statistisch verteilt: A für die besten 10 Prozent, B für die nächsten 25 Prozent, C für die nächsten 30 Prozent, D für die nächsten 25 Prozent und E für die nächsten 10 Prozent."
+    },
+    {
+      "rank": 2,
+      "score": 0.3313,
+      "base_score": 0.3313,
+      "document_id": "p15_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die größte Herausforderung war irgendwann die Angst, wegen zu wenig ECTS Geld zurückzahlen zu müssen. Ich hatte Fehlzeiten gesammelt und Beiträge für Gruppenarbeiten aufgeschoben. Einmal schrieb ein Gruppenmitglied ziemlich direkt, dass sie meinen Teil nicht auch noch übernehmen würden. War berechtigt. Mitte Dezember habe ich dann in einem Notizbuch ausgerechnet, welche Leistungen und welche Noten ich in zwei Klausuren noch brauchte. Da war Paris kurz weniger entspannt."
+    },
+    {
+      "rank": 3,
+      "score": 0.3155,
+      "base_score": 0.3155,
+      "document_id": "p02_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Also, ich war da eher minimalistisch unterwegs. Meine Studienkollegin war ja schon an der ISEP gewesen, und ich habe sie einfach gefragt: Was muss ich abgeben, worauf muss ich achten, was kann warten? Ich hatte nicht fünf Tabellen mit Fristen oder so. Rückblickend habe ich mich schon sehr darauf verlassen, dass sie mich auf die wichtigen Sachen hinweist.\n Bei der Bewerbung musste ich natürlich trotzdem selbst die Unterlagen einreichen und die Kursauswahl mit Bologna abstimmen. Das Learning Agreement habe ich an einem Abend gemacht, dann noch mal korrigiert, weil ich bei einem Kurs unsicher war. War jetzt nichts besonders Dramatisches. Ich wollte vor allem passende IT-Kurse auf Englisch. Einen Französischkurs zur Vorbereitung habe ich nicht gemacht. Ich dachte: Die Uni läuft auf Englisch, den Rest kriege ich schon irgendwie hin. Ein bisschen bequem war das schon.\n Die Unterkunft war tatsächlich der einfachste Teil. Über das International Office der ISEP habe ich ein Einzelzimmer in der Maison de l’Inde in der Cité Universitaire bekommen. Es gab da ein Kontingent, und damit musste ich nicht selbst durch irgendwelche Wohnungsanzeigen gehen. 465 Euro im Monat – das passte für mich, also habe ich zugesagt. Das Wohnheim hat auch vieles bei den Formalitäten vereinfacht. Ich hatte Freunde in Paris, aber dauerhaft bei denen unterzukommen war nicht mein Plan. Ein eigenes Zimmer wollte ich schon.\n Angereist bin ich mit dem Flugzeug, mit einem großen Koffer und meinem Laptop im Rucksack. Vorher hatte ich einem Freund geschrieben, wie ich vom Flughafen zur Cité komme. Den Weg habe ich mir dann als Screenshot gespeichert. Viel genauer war meine Anreiseplanung nicht, ehrlich gesagt. Wichtig war mir nur, dass ich zu einer Zeit ankomme, zu der ich auch meinen Schlüssel bekomme. Ich hatte keine Lust, am ersten Abend mit dem Koffer vor einer geschlossenen Tür zu stehen."
+    },
+    {
+      "rank": 4,
+      "score": 0.3141,
+      "base_score": 0.3141,
+      "document_id": "p01_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Herausforderung? Am schwierigsten finde ich die Kombination aus Studium und Verwaltung. Beides wäre für sich wahrscheinlich gut machbar. Aber wenn mehrere Abgaben anstehen und dann noch eine Rückfrage zum Wohngeld kommt, für die ich wieder Unterlagen zusammensuchen muss, wird es irgendwann zu viel.\n Beim Studium setze ich mich auch selbst unter Druck. Ich möchte die Leistungen rechtzeitig abschließen, weil ich die Nachweise für die Bildungskarenz brauche. Dadurch fällt es mir schwer, bei einer Gruppenaufgabe einfach zu sagen: Wird schon irgendwie.\n Wenn andere später anfangen möchten, denke ich sofort darüber nach, was alles schiefgehen könnte. Ich versuche, das sachlich anzusprechen. Aber innerlich bin ich nicht immer so gelassen, wie ich vielleicht wirke.\n Bei der CAF war eher das Warten schwierig. Man reicht etwas ein und weiß dann längere Zeit nicht, ob es passt oder ob noch etwas fehlt. Mit begrenztem Französisch nachzufragen kostet zusätzlich Überwindung.\n Dass ich älter bin als viele andere, spielt da manchmal mit hinein. Ich habe andere Verpflichtungen und denke vielleicht stärker an die Folgen, wenn etwas nicht klappt. Das heißt aber nicht, dass die jüngeren Studierenden grundsätzlich sorglos sind. Manche arbeiten sehr zuverlässig. Es hängt schon von den einzelnen Personen ab."
+    },
+    {
+      "rank": 5,
+      "score": 0.312,
+      "base_score": 0.312,
+      "document_id": "p15_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hatte ein kleines Zimmer zur Zwischenmiete im 11. Arrondissement, in der Gegend Bastille/Oberkampf. Für mich eine gute Lage, für ungefähr 850 Euro allerdings kein Schnäppchen. Insgesamt hatte ich etwa 1.450 Euro im Monat, aus DUO, Erasmus-Förderung und etwas Erspartem. Das ging, aber mit Ausgehen und nächtlichen Uber- oder Bolt-Fahrten wurde es eng. Ich habe dann eher beim Essen gespart als beim Feiern. Nicht unbedingt clever."
+    },
+    {
+      "rank": 6,
+      "score": 0.3034,
+      "base_score": 0.3034,
+      "document_id": "p14_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe Distributed Systems, Cloud Architecture, Machine Learning und den französischsprachigen Kurs „Sécurité des Réseaux et Cryptographie“ gewählt. Besonders beim Sicherheitskurs habe ich vorher genau auf die Inhalte geschaut, nicht nur auf den Titel. Die geplanten 30 ECTS habe ich mit der zuständigen Person an der KTH im Learning Agreement abgestimmt. Die Einschreibung ging bei mir ohne größere Schwierigkeiten. Die endgültige Anerkennung kann ich noch nicht beurteilen, das Semester läuft ja noch. Für mich war wichtig, die Zustimmung vorher schriftlich zu haben und die Modulbeschreibungen aufzubewahren. Ich möchte nachher nicht darüber diskutieren müssen, ob ein Kurs plötzlich doch nicht fachlich genug war."
+    },
+    {
+      "rank": 7,
+      "score": 0.2992,
+      "base_score": 0.2992,
+      "document_id": "p13_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe zunächst versucht, alles allein zu lösen, wahrscheinlich auch zu lange. Ich habe die Kursunterlagen selbst zusammengesucht und meine Kommilitonin um Hilfe gebeten. Sie hat mir beim Nachholen des Stoffes geholfen und beim International Office noch einmal nachgehakt. Für den Arztbesuch und die Unterlagen musste ich mich größtenteils selbst organisieren. Von der ISEP gab es zwar Informationen über die Website und per E-Mail, aber in meiner konkreten Situation hätte ich mir eine deutlich schnellere und persönlichere Unterstützung gewünscht."
+    },
+    {
+      "rank": 8,
+      "score": 0.2891,
+      "base_score": 0.2891,
+      "document_id": "p14_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe danach noch einmal ruhiger mit ihm gesprochen und versucht, die Diskussion von „Ich will nicht kommen“ zu „Wie kann ich sinnvoll mitarbeiten?“ zu verschieben. Eine generelle Ausnahme habe ich nicht bekommen. Ich habe auch bei der Austauschkoordination nachgefragt, damit ich die Vorgaben und mögliche Folgen richtig verstehe. Das war hilfreich zur Klärung, aber die konnten die Kursregeln natürlich nicht einfach aufheben. Praktisch habe ich meine Projektarbeit auf freie Zeitfenster gelegt und versuche, bei Aufgaben stärker in die Tiefe zu gehen, wenn das möglich ist. Andere Studierende haben mir außerdem erklärt, welche Abläufe man einfach früh kennen sollte. Ich suche inzwischen gezielter nach Spielraum, statt jedes Prinzip einzeln zu bekämpfen. Dafür ist mein Semester dann doch zu kurz."
+    },
+    {
+      "rank": 9,
+      "score": 0.2812,
+      "base_score": 0.2812,
+      "document_id": "p15_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Erst mal habe ich das Problem eine Weile nicht gelöst. Dann habe ich die offenen Aufgaben aufgeschrieben und endlich meine Mails beantwortet. Bei der Erasmus-Koordination in Groningen habe ich nachgefragt, welche Bedingungen in meinem Fall gelten. An der ISEP habe ich mit der zuständigen Kontaktperson geklärt, was noch fehlte und wen ich wegen der Kurse ansprechen musste. Die haben mir Orientierung gegeben, aber keine Leistungen geschenkt. Für die Gruppenarbeit habe ich einen klar abgegrenzten Programmierteil übernommen und diesmal rechtzeitig abgegeben.\n 9a. Du hast erwähnt, dass du zunächst nicht genau wusstest, wie viele ECTS du für Anerkennung und Förderung tatsächlich brauchst. Wie würdest du das heute vor dem Erasmus-Aufenthalt klären?\n Ich würde das vor der Abreise getrennt für Anerkennung und Förderung klären. Bei der Erasmus-Koordination in Groningen würde ich konkret nachfragen: Wie viele ECTS muss ich anmelden, wie viele muss ich tatsächlich bestehen und was passiert mit der Förderung, wenn ich darunter bleibe? Zusätzlich würde ich klären, welche ISEP-Kurse mir tatsächlich für meinen Studiengang angerechnet werden.\n Die Antworten würde ich mir schriftlich geben lassen und zusammen mit dem Learning Agreement speichern. Ich hatte diese beiden Themen vorher ziemlich durcheinandergeworfen und außerdem eine Zahl von 15 bis 20 ECTS aus einer Erasmus-Gruppe übernommen, ohne zu prüfen, ob sie für meinen Fall überhaupt stimmt. Das würde ich heute nicht mehr machen.\n 9b. Du hast gemerkt, dass laufende Abgaben und Gruppenarbeiten problematischer waren als erwartet. Was würdest du bei der Kurswahl oder deiner Zeitplanung heute anders machen?\n Bei der Kurswahl würde ich nicht nur auf den Titel und die Inhalte schauen, sondern auch auf die Prüfungsform und den tatsächlichen Arbeitsrhythmus: Gibt es wöchentliche Aufgaben? Ein Gruppenprojekt? Anwesenheitspflicht? Mehrere kleine Abgaben? Die englischen Informatikkurse haben fachlich gut zu mir gepasst, aber ich hatte unterschätzt, dass ich dadurch während des gesamten Semesters kontinuierlich arbeiten musste.\n Bei Gruppenarbeiten würde ich direkt am Anfang einen klar abgegrenzten Teil übernehmen und einen konkreten Termin dafür vereinbaren. Bei mir war das Problem weniger, dass ich die Aufgaben nicht konnte, sondern dass ich zu spät angefangen habe. Außerdem würde ich feste Zeitblöcke für Abgaben einplanen, zum Beispiel zwei Nachmittage pro Woche.\n Und ich würde Ausgehen nicht komplett streichen, aber realistischer planen. Mein Fehler war, Paris so zu planen, als wäre die Uni die freiwillige Nebenveranstaltung. Zwei gute Abende sind besser als vier Abende und danach Panik wegen einer Abgabe."
+    },
+    {
+      "rank": 10,
+      "score": 0.2773,
+      "base_score": 0.2773,
+      "document_id": "p14_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Meine größte Herausforderung war bisher tatsächlich der Umgang mit den starren Vorgaben. In der dritten Semesterwoche habe ich mit einem Dozenten über die Anwesenheitskontrolle diskutiert. Ich hatte den Stoff der betreffenden Vorlesung schon selbst durchgearbeitet und wollte parallel an einem Open-Source-Projekt arbeiten. Für mich war die Frage: Warum zählt meine Anwesenheit stärker als das, was ich nachweislich kann? Für ihn ging es darum, dass dieselben Regeln für alle gelten. Das war keine besonders produktive Begegnung. Ich bin mit einer sachlichen Frage hineingegangen und habe erst im Gespräch gemerkt, wie grundsätzlich wir da unterschiedlich denken."
+    },
+    {
+      "rank": 11,
+      "score": 0.275,
+      "base_score": 0.275,
+      "document_id": "p09_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe es letztlich über den klassischen Weg gelöst: täglich Anzeigen durchsuchen, auf seriöse Inserate schreiben, mit einem kurzen, ordentlichen Vorstellungsschreiben – auf Französisch, das hat glaube ich tatsächlich einen Unterschied gemacht. Beim Besuch der WG hatte ich alle Dokumente dabei: Immatrikulationsbescheinigung, Kontoauszüge, Kopie des Ausweises. Und ich habe relativ früh erwähnt, dass ich mit der Erasmus-Zusage und dem Zuschuss finanziell abgesichert bin.\n Was geholfen hätte und wovon ich erst später erfahren habe: Visale, die staatliche Bürgschaft für Studierende unter 30. Das kann man als internationaler Student beantragen und damit das Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative."
+    },
+    {
+      "rank": 12,
+      "score": 0.2711,
+      "base_score": 0.2711,
+      "document_id": "p02_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bis jetzt würde ich sagen: die Gruppenarbeit. Nicht weil die Aufgaben zu schwierig sind, sondern weil ich damit klarkommen muss, dass nicht alle denselben Anspruch haben wie ich. Ich will eine sehr gute Note. Andere sagen: Wenn es funktioniert und wir bestehen, reicht doch. Und dann sitzen wir zusammen an einem Projekt – das ist schon eine blöde Kombination manchmal.\n Beim Webprojekt hatten wir zum Beispiel vereinbart, dass jeder bis zu unserem nächsten Treffen einen kleinen Teil vorbereitet. Einer hatte dann praktisch nichts gemacht. Er meinte, wir hätten ja noch Zeit. Und ich dachte: Ja, aber wir brauchen deinen Teil, damit wir die anderen Sachen verbinden können. Ich bin da ziemlich direkt geworden. Nicht geschrien oder so, aber man hat mir sicher angesehen, dass ich sauer war.\n Mein erster Reflex ist dann, es selbst zu machen. Genau das hatte ich ja bei einer anderen Aufgabe schon gemacht, als ich abends den Code überarbeitet habe. Aber wenn ich das jedes Mal mache, haben wir irgendwann eine Gruppenarbeit, bei der ich alles kontrolliere und die anderen darauf warten. Darauf habe ich auch keinen Bock.\n Wir haben deshalb beim nächsten Treffen kleinere Aufgaben und konkrete Termine festgelegt. Nicht mehr „Mach mal diesen Bereich“, sondern wirklich: Was soll bis wann im Repository stehen? Und ich habe gesagt, dass sie früh Bescheid geben sollen, wenn sie nicht weiterkommen. Lieber helfe ich zehn Minuten, als zwei Tage später festzustellen, dass nichts passiert ist.\n Ganz gelöst ist das noch nicht. Ich muss auch selbst lernen, nicht jede Lösung umzubauen, nur weil ich es anders machen würde. Das fällt mir ehrlich gesagt schwer. Französisch im Alltag ist auch ein Hindernis, klar. Aber da kann ich zur Not auf etwas zeigen oder jemanden fragen. Bei einer gemeinsamen Note kann ich nicht einfach sagen: Egal, dann nehme ich halt etwas anderes."
+    },
+    {
+      "rank": 13,
+      "score": 0.2697,
+      "base_score": 0.2697,
+      "document_id": "p06_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich versuche immer erst, Sachen selbst zu lösen. Beim Geld habe ich meine Ausgaben im Blick behalten und gespart, wo es ging, zum Beispiel beim Essen und bei den Wegen mit Fahrrad statt Métro. An der Miete selbst konnte ich nichts ändern. Von der ISEP habe ich dafür keine spezielle Hilfe bekommen, und ich habe auch nicht aktiv danach gefragt. Bei der Identitätsfrage hat mir einfach das Reden mit Leuten geholfen."
+    },
+    {
+      "rank": 14,
+      "score": 0.264,
+      "base_score": 0.264,
+      "document_id": "p15_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Eher knapp. Ich habe die Pflichtunterlagen erledigt, aber meistens erst nach einer Erinnerung. Das Learning Agreement musste ich mehrfach nachreichen, weil ich Mails liegen gelassen hatte. Mein Zimmer habe ich kurz vor der Abreise über eine Facebook-Gruppe gefunden, bei einem niederländischen Expat. Angereist bin ich mit dem Zug und ziemlich viel Gepäck. Französisch vorbereitet hatte ich gar nicht."
+    },
+    {
+      "rank": 15,
+      "score": 0.2633,
+      "base_score": 0.2633,
+      "document_id": "p08_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war am Anfang chaotischer, als ich gedacht hatte. Man musste sich zu Beginn in einiges einwählen und hatte eine Frist, in der man wieder abwählen kann. Ich hatte mir vorher über das Kursverzeichnis der ISEP eine Liste zusammengestellt und die auch mit meinem Learning Agreement abgeglichen, damit die Anerkennung in Köln klappt. Am Anfang war ich in zu vielen Kursen – ich dachte, ich muss das so machen wie zu Hause. Die ECTS-Anerkennung hat zum Glück funktioniert, weil ich alles vorab mit meiner Koordinatorin in Köln abgestimmt hatte. Da kann ich wirklich sagen: das im Vorfeld klären, das hat mir später viel Ärger erspart."
+    },
+    {
+      "rank": 16,
+      "score": 0.2612,
+      "base_score": 0.2612,
+      "document_id": "p12_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Beim Geld habe ich am Anfang ehrlich gesagt ein bisschen zu locker gelebt. Nach dem ersten Monat habe ich dann gemerkt, dass ich so nicht weit komme. Danach habe ich angefangen, meine Ausgaben genauer aufzuschreiben und mir ungefähr festzulegen, wie viel ich pro Woche für Essen und Freizeit ausgeben kann.\n Wir haben auch oft gemeinsam in der WG gekocht. Das war günstiger und gleichzeitig eine gute Möglichkeit, etwas mit den anderen zu machen. Für Freizeit habe ich öfter kostenlose Sachen gemacht, zum Beispiel Spaziergänge oder Sport.\n Bei organisatorischen Problemen habe ich meistens zuerst selbst auf der ISEP-Webseite oder in meinen Unterlagen gesucht. Wenn ich danach noch nicht weiterwusste, habe ich beim International Office nachgefragt. Andere Austauschstudierende waren ebenfalls sehr hilfreich, weil manche Probleme bei ihnen schon einmal aufgetreten waren.\n Beim Französisch habe ich versucht, nicht sofort auf Englisch zu wechseln. Das hat nicht immer funktioniert und manchmal war es auch etwas unangenehm, wenn ich kaum verstanden habe, was die andere Person sagt. Aber wahrscheinlich habe ich dadurch mehr gelernt, als wenn ich immer sofort ins Englische gewechselt hätte."
+    },
+    {
+      "rank": 17,
+      "score": 0.2589,
+      "base_score": 0.2589,
+      "document_id": "p09_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war vorher im Learning Agreement festgelegt und lief dann vor Ort reibungslos. Ich hatte vier Kurse: Governance and Organization of Information Systems, Management Training, Risk Management and Audit und das Learning Track Project. Zusammen 17 ECTS, in Englisch unterrichtet. Genau diese Mischung war ja der Grund für die ISEP, also war ich mit der Auswahl zufrieden.\n Die Einschreibung vor Ort war ein Nachmittag Papierkram, aber kein Drama. Die Anerkennung an der HZ war im Vorfeld abgestimmt – die Kurse wurden auf mein Curriculum angerechnet, solange ich die 17 ECTS bestand. Mein Tipp an der Stelle: das vorher schriftlich fixieren, nicht erst nach der Rückkehr diskutieren."
+    },
+    {
+      "rank": 18,
+      "score": 0.2571,
+      "base_score": 0.2571,
+      "document_id": "p08_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Was mir dann letztlich geholfen hat: Ich habe ein paar Kurse wieder abgewählt. Das war für mich ein schwieriger Schritt, weil es sich erstmal wie ein Eingeständnis angefühlt hat, dass ich es nicht schaffe – aber rückblicklich war es genau richtig. Ich habe mich auf die Kurse konzentriert, die ich für mein Erasmus brauche, und der Druck wurde deutlich weniger. Reden musste ich dafür mit der internationalen Koordination an der ISEP, und das war – wieder mal typisch für mich – das eigentliche Hindernis. Ich habe die E-Mail dreimal umformuliert, bevor ich sie abgeschickt habe. Aber die Antwort war total unkompliziert, abwählen war in der Frist kein Problem, und man hat mir auch versichert, dass mein Learning Agreement angepasst werden kann. Meine Koordinatorin in Köln war auch per E-Mail erreichbar und hat beruhigt. So ganz allein gelassen wurde ich also nicht, ich musste nur den ersten Schritt machen, und das war für mich die eigentliche Herausforderung."
+    },
+    {
+      "rank": 19,
+      "score": 0.2525,
+      "base_score": 0.2525,
+      "document_id": "p09_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Drei Punkte:\n Erstens: Das Wohnungsproblem nicht auf die leichte Schulter nehmen. Ich würde genau wie ich eine befristete Übergangslösung für die ersten Wochen buchen und dann vor Ort in Ruhe suchen. Und vorher über Visale informieren, das erspart Frustration.\n Zweitens: Französisch lernen, auch wenn die Kurse auf Englisch sind. Mit B1-Niveau kam ich im Alltag gut klar, und ohne Französisch ist die Wohnungssuche und einfach der ganze Verwaltungsalltag deutlich anstrengender.\n Drittens: Seid offen für die wirtschaftlicheren Kurse, wenn ihr wie ich aus einem technischen Programm kommt – Governance und Risk Management haben mir eine Perspektive gegeben, die ich zu Hause so nicht bekommen hätte.\n Und fahrt Fahrrad in Paris. Vertraut mir."
+    },
+    {
+      "rank": 20,
+      "score": 0.2509,
+      "base_score": 0.2509,
+      "document_id": "p11_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Meine größte Herausforderung war wahrscheinlich tatsächlich die WG, nicht das Studium. Das Studium ist anstrengend, aber auf eine gute Art. In der WG führen Kleinigkeiten dagegen immer wieder zu Frust, weil man unterschiedliche Vorstellungen von Sauberkeit, Ruhe oder Verantwortlichkeiten hat.\n Ich habe versucht, Dinge direkt anzusprechen und nicht alles einfach herunterzuschlucken. Vieles löst sich dadurch, aber nicht alles. Von der ISEP habe ich bei akademischen oder organisatorischen Fragen Unterstützung bekommen; bei privaten WG-Konflikten musste ich eher selbstständig eine Lösung finden."
+    }
+  ]
+}

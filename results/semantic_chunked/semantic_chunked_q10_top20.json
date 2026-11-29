@@ -1,0 +1,212 @@
+{
+  "query_id": "Q10",
+  "query": "notengebung bewertung",
+  "information_need": "Wie funktioniert die Benotung an der ISEP?",
+  "retriever": "semantic_chunked",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunk_size_tokens": 100,
+  "chunk_overlap_tokens": 20,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.439,
+      "base_score": 0.439,
+      "document_id": "p15_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hatte Web Applications, Intro to Data Science, Human-Computer Interaction und Französisch für Anfänger gewählt. Angemeldet war ich für 30 ECTS. Bei der Einschreibung fehlte zwischendurch noch die aktuelle Version meines Learning Agreements. Das war eher mein Fehler als ein kompliziertes Verfahren. Was genau Groningen später anerkennt, musste ich mit der dortigen Koordination klären. Ich wollte vor allem vermeiden, mit zu wenig bestandenen Leistungen zurückzukommen.",
+      "matched_text": "Koordination klären. Ich wollte vor allem vermeiden, mit zu wenig bestandenen Leistungen zurückzukommen."
+    },
+    {
+      "rank": 2,
+      "score": 0.3789,
+      "base_score": 0.3789,
+      "document_id": "p01_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl stand größtenteils schon vor der Anreise fest. Ich habe Advanced Deep Learning, Software Security, Distributed Programming, Management Training und Französisch gewählt. Zusammen waren das 29 ECTS.\n Für die Anerkennung hatte ich die Inhalte vorher mit meinem Studiengang in Wien abgestimmt. Das war mir wichtiger als nur die Frage, ob ein Kurstitel interessant klingt. Ich wollte wissen, ob die Lehrveranstaltung auch tatsächlich in mein Studium passt.\n Die Einschreibung über das Portal der ISEP war insgesamt okay. Unsicher wurde es noch einmal beim Stundenplan: Zwei Labortermine haben sich anfangs überschnitten. Da musste ich direkt vor Ort nachfragen, weil ich nicht einfach regelmäßig bei einem davon fehlen konnte.\n Über das International Office und die Modulverantwortlichen konnte ich schließlich in eine andere Laborgruppe wechseln. Es hat etwas Abstimmung gebraucht, aber es ließ sich lösen.\n Die Anerkennung in Wien ist damit vorbereitet, aber noch nicht abgeschlossen. Dafür brauche ich am Ende die Leistungsübersicht. Mein Ziel ist, alle vereinbarten Kurse im ersten Anlauf zu bestehen und die Nachweise rechtzeitig einzureichen. Bei einem späteren Prüfungstermin müsste ich klären, was das für meine Bildungskarenz bedeutet. Genau diese Unsicherheit möchte ich vermeiden.",
+      "matched_text": "eine andere Laborgruppe wechseln. Es hat etwas Abstimmung gebraucht, aber es ließ sich lösen. Die Anerkennung in Wien ist damit vorbereitet, aber noch nicht abgeschlossen. Dafür brauche ich am Ende die Leistungsübersicht. Mein Ziel ist, alle vereinbarten Kurse im ersten Anlauf zu bestehen und die Nachweise rechtzeitig einzureichen. Bei einem späteren Prüfungstermin müsste ich klären, was das für meine Bildungskarenz bedeutet. Genau diese Unsicherheit möchte ich vermeiden."
+    },
+    {
+      "rank": 3,
+      "score": 0.3633,
+      "base_score": 0.3633,
+      "document_id": "p09_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe es letztlich über den klassischen Weg gelöst: täglich Anzeigen durchsuchen, auf seriöse Inserate schreiben, mit einem kurzen, ordentlichen Vorstellungsschreiben – auf Französisch, das hat glaube ich tatsächlich einen Unterschied gemacht. Beim Besuch der WG hatte ich alle Dokumente dabei: Immatrikulationsbescheinigung, Kontoauszüge, Kopie des Ausweises. Und ich habe relativ früh erwähnt, dass ich mit der Erasmus-Zusage und dem Zuschuss finanziell abgesichert bin.\n Was geholfen hätte und wovon ich erst später erfahren habe: Visale, die staatliche Bürgschaft für Studierende unter 30. Das kann man als internationaler Student beantragen und damit das Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative.",
+      "matched_text": "sagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative."
+    },
+    {
+      "rank": 4,
+      "score": 0.3533,
+      "base_score": 0.3533,
+      "document_id": "p13_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein wichtigster Rat wäre, die Unterkunft und alle wichtigen Dokumente möglichst früh zu organisieren. Gerade beim Learning Agreement würde ich nicht davon ausgehen, dass sich offene Fragen irgendwann von selbst klären.\n Wenn man neu an der ISEP ist, würde ich außerdem versuchen, möglichst schnell ein paar Kontakte zu anderen Studierenden aufzubauen. Wenn man einmal jemanden kennt, kann diese Person bei organisatorischen Fragen oder verpasstem Unterricht oft viel schneller weiterhelfen als eine allgemeine E-Mail-Adresse.\n Und falls man krank wird oder aus einem anderen Grund den Studienstart verpasst, würde ich sofort Bescheid sagen und mir gezielt von Kommilitonen die Unterlagen und Informationen besorgen. Ich habe damit leider zu lange gewartet und dadurch den Einstieg unnötig schwer gemacht.\n Außerdem würde ich alle wichtigen E-Mails, Zusagen und Dokumente aufbewahren. Gerade bei Learning Agreement und Anerkennung kann es später hilfreich sein, wenn man noch nachvollziehen kann, was wann vereinbart wurde.",
+      "matched_text": "schwer gemacht. Außerdem würde ich alle wichtigen E-Mails, Zusagen und Dokumente aufbewahren. Gerade bei Learning Agreement und Anerkennung kann es später hilfreich sein, wenn man noch nachvollziehen kann, was wann vereinbart wurde."
+    },
+    {
+      "rank": 5,
+      "score": 0.3466,
+      "base_score": 0.3466,
+      "document_id": "OFF_03",
+      "source_type": "official",
+      "topic": "grading_system",
+      "text": "Die ISEP verwendet das europäische ECTS-Notensystem. Die Notenskala reicht von 0 bis 20; die Bestehensgrenze liegt bei 10 Punkten. Die ECTS-Noten werden statistisch verteilt: A für die besten 10 Prozent, B für die nächsten 25 Prozent, C für die nächsten 30 Prozent, D für die nächsten 25 Prozent und E für die nächsten 10 Prozent.",
+      "matched_text": "Die ISEP verwendet das europäische ECTS-Notensystem. Die Notenskala reicht von 0 bis 20; die Bestehensgrenze liegt bei 10 Punkten. Die ECTS-Noten werden statistisch verteilt: A für die besten 10 Prozent, B für die nächsten 25 Prozent, C für die nächsten 30 Prozent, D für die nächsten 25 Prozent und E für die nächsten 10 Prozent."
+    },
+    {
+      "rank": 6,
+      "score": 0.3386,
+      "base_score": 0.3386,
+      "document_id": "p04_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Das Studium war schwieriger, als ich vor meiner Anreise erwartet hatte. Ich hatte gedacht, dass der englische Unterricht kein großes Problem sein würde, weil ich mich im Alltag auf Englisch gut verständigen kann. Bei technischen Fachbegriffen und längeren Erklärungen war es aber etwas anderes.\n Während einer Vorlesung habe ich manchmal verstanden, worum es grundsätzlich geht, aber einzelne Details nicht. Deshalb musste ich viele Inhalte später noch einmal selbst bearbeiten. Ich habe Vorlesungsfolien zusammengefasst, unbekannte Fachbegriffe übersetzt und teilweise zusätzliche Erklärungen im Internet gesucht.\n Besonders hilfreich war für mich KI, wenn ich einen technischen Begriff oder ein Konzept zwar grundsätzlich kannte, aber die Erklärung aus der Vorlesung nicht vollständig verstanden hatte. Ich konnte mir den Inhalt dann in einfacheren Worten erklären lassen und anschließend mit den eigentlichen Kursunterlagen vergleichen.",
+      "matched_text": "den Inhalt dann in einfacheren Worten erklären lassen und anschließend mit den eigentlichen Kursunterlagen vergleichen."
+    },
+    {
+      "rank": 7,
+      "score": 0.3359,
+      "base_score": 0.3359,
+      "document_id": "p02_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl hatte ich größtenteils schon vor der Anreise gemacht, wegen des Learning Agreements. Ich hatte Virtualized Architectures, Smart Cities, Risk Management and Audit und das Web Development Project ausgewählt. Architektur und das Webprojekt waren für mich die klarsten Entscheidungen. Bei Risk Management war ich erst nicht so überzeugt – ich wollte eigentlich lieber noch etwas Technisches. Aber ich fand es dann ganz sinnvoll, auch mal die andere Seite kennenzulernen, nicht immer nur implementieren.\n Ich habe die Auswahl mit dem zuständigen Ansprechpartner in Bologna abgestimmt. Bei einem Kurs musste ich noch die genauere Beschreibung nachreichen, weil aus dem Titel nicht wirklich hervorging, was wir dort machen würden. Das war die Korrektur, die ich vorhin meinte. Ich habe also nicht einfach vier Namen eingetragen und gehofft, dass es hinterher passt.\n Die Einschreibung an der ISEP war dann relativ unspektakulär. Am Anfang war ich nur unsicher, ob meine bestätigte Kurswahl auch schon bedeutete, dass ich überall richtig registriert war. Ich habe im International Office persönlich nachgefragt. Mir ist das lieber, als eine Mail zu schreiben und dann ständig zu schauen, ob schon eine Antwort da ist. Danach musste ich noch kontrollieren, ob ich Zugriff auf die jeweiligen Kursunterlagen hatte.\n Geplant waren insgesamt 30 ECTS. Die Anerkennung war vorher über das Learning Agreement abgestimmt, aber endgültig abgeschlossen ist sie noch nicht – das Semester läuft ja noch. Dafür muss am Ende erst die Leistungsübersicht vorliegen. Ich rechne damit, dass die vereinbarten Kurse anerkannt werden, wenn ich sie bestehe. Aber „alles erledigt“ würde ich erst sagen, wenn die Punkte wirklich in Bologna eingetragen sind.",
+      "matched_text": "ständig zu schauen, ob schon eine Antwort da ist. Danach musste ich noch kontrollieren, ob ich Zugriff auf die jeweiligen Kursunterlagen hatte. Geplant waren insgesamt 30 ECTS. Die Anerkennung war vorher über das Learning Agreement abgestimmt, aber endgültig abgeschlossen ist sie noch nicht – das Semester läuft ja noch. Dafür muss am Ende erst die Leistungsübersicht vorliegen. Ich rechne damit, dass die vereinbarten Kurse anerkannt werden, wenn ich sie bestehe. Aber „alles erledigt“ würde"
+    },
+    {
+      "rank": 8,
+      "score": 0.3313,
+      "base_score": 0.3313,
+      "document_id": "p15_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die größte Herausforderung war irgendwann die Angst, wegen zu wenig ECTS Geld zurückzahlen zu müssen. Ich hatte Fehlzeiten gesammelt und Beiträge für Gruppenarbeiten aufgeschoben. Einmal schrieb ein Gruppenmitglied ziemlich direkt, dass sie meinen Teil nicht auch noch übernehmen würden. War berechtigt. Mitte Dezember habe ich dann in einem Notizbuch ausgerechnet, welche Leistungen und welche Noten ich in zwei Klausuren noch brauchte. Da war Paris kurz weniger entspannt.",
+      "matched_text": "Die größte Herausforderung war irgendwann die Angst, wegen zu wenig ECTS Geld zurückzahlen zu müssen. Ich hatte Fehlzeiten gesammelt und Beiträge für Gruppenarbeiten aufgeschoben. Einmal schrieb ein Gruppenmitglied ziemlich direkt, dass sie meinen Teil nicht auch noch übernehmen würden. War berechtigt. Mitte Dezember habe ich dann in einem Notizbuch ausgerechnet, welche Leistungen und welche Noten ich in zwei Klausuren noch brauchte. Da war Paris kurz weniger entspannt."
+    },
+    {
+      "rank": 9,
+      "score": 0.3299,
+      "base_score": 0.3299,
+      "document_id": "p01_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "ISEP Paris geben? Ich würde zuerst sagen: Kümmert euch früh um die Unterkunft und fragt nicht nur auf den großen Wohnungsportalen. Bei mir hat es über persönliche Kontakte geklappt. Deshalb würde ich auch bei der Hochschule und im eigenen Umfeld nachfragen, selbst wenn man erst einmal denkt, dass dort wahrscheinlich niemand etwas weiß.\n Beim Budget würde ich vorsichtig rechnen. Geld, das beantragt ist, aber noch nicht ausgezahlt wurde, würde ich nicht für die nächste Miete einplanen. Mir hat dieser Puffer einiges an Stress erspart.\n Für das Studium: Klärt vorher möglichst genau, welche Kurse ihr anerkennen lassen könnt. Und sobald ihr vor Ort seid, schaut nach, ob der Stundenplan tatsächlich funktioniert. Mein Learning Agreement war abgestimmt, trotzdem gab es noch die Überschneidung bei den Laboren.\n Bei Gruppenprojekten lohnt es sich, am Anfang über Erwartungen zu sprechen. Ich hätte gern früh Klarheit darüber, wer was übernimmt und wie wir zusammenarbeiten. Gleichzeitig würde ich mir selbst sagen: Du musst nicht jede Kleinigkeit vorgeben, nur weil du schon Berufserfahrung hast.\n Und ein bisschen Französisch vor der Abreise würde ich auf jeden Fall wieder machen. Mein A1-Kurs hat nicht alle Probleme gelöst, aber ich musste wenigstens nicht bei jedem Einkauf komplett bei null anfangen.\n Was ich genauso machen würde: mir Zeit für die Stadt nehmen. Wenn ich nur zwischen Wohnung und Hochschule unterwegs wäre, hätte ich zwar meine Kurse in Paris absolviert, aber von Paris selbst ziemlich wenig mitbekommen.",
+      "matched_text": "das beantragt ist, aber noch nicht ausgezahlt wurde, würde ich nicht für die nächste Miete einplanen. Mir hat dieser Puffer einiges an Stress erspart. Für das Studium: Klärt vorher möglichst genau, welche Kurse ihr anerkennen lassen könnt. Und sobald ihr vor Ort seid, schaut nach, ob der Stundenplan tatsächlich funktioniert. Mein Learning Agreement war abgestimmt, trotzdem gab es noch die Überschneidung bei den Laboren. Bei Gruppenprojekt"
+    },
+    {
+      "rank": 10,
+      "score": 0.329,
+      "base_score": 0.329,
+      "document_id": "p01_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "hast du dabei von der ISEP oder anderen Stellen erhalten? Bei den Gruppenarbeiten hilft mir, möglichst früh konkret zu werden. Nicht nur: „Wir sollten bald anfangen“, sondern: Wer übernimmt welchen Teil, und wann schauen wir gemeinsam darauf?\n Ich habe dafür zum Beispiel das Repository eingerichtet und eine Struktur für die Dokumentation vorbereitet. So etwas liegt mir durch meine frühere Arbeit. Ich versuche aber, die Aufgaben nicht einfach für alle festzulegen, sondern gemeinsam abzustimmen.\n Das klappt nicht immer sofort. Ich muss manchmal auch akzeptieren, dass jemand anders arbeitet als ich und trotzdem rechtzeitig ein gutes Ergebnis liefert.\n Bei der Kursüberschneidung hat mir das International Office geholfen. Für die Organisation innerhalb unserer Projektgruppen mussten wir bisher eher selbst eine Lösung finden.\n Bei der CAF habe ich irgendwann alle Unterlagen ausgedruckt und bin persönlich zu einer Außenstelle gegangen. Vorher hatte ich mir die wichtigsten Sätze auf Französisch aufgeschrieben.\n Im Gespräch stellte sich heraus, dass es ein Missverständnis bei einer Angabe in der Vermieterbescheinigung gab. Das konnte ich dort klären. Die Auszahlung ist damit aber nicht automatisch erledigt; darauf warte ich weiterhin. Immerhin wusste ich danach besser, woran der Antrag gehangen hatte.\n Und ganz praktisch hilft mir die Wohnung. Dort kann ich mich zurückziehen und die Sachen in Ruhe sortieren. Außerdem hatte ich mein Budget ohne CAF-Auszahlung geplant. Dadurch ist die Verzögerung ärgerlich, aber nicht sofort ein finanzieller Notfall.",
+      "matched_text": "warte ich weiterhin. Immerhin wusste ich danach besser, woran der Antrag gehangen hatte. Und ganz praktisch hilft mir die Wohnung. Dort kann ich mich zurückziehen und die Sachen in Ruhe sortieren. Außerdem hatte ich mein Budget ohne CAF-Auszahlung geplant. Dadurch ist die Verzögerung ärgerlich, aber nicht sofort ein finanzieller Notfall."
+    },
+    {
+      "rank": 11,
+      "score": 0.318,
+      "base_score": 0.318,
+      "document_id": "p07_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe drei Kurse gewählt: Software Security, Virtualized Architectures und Distributed Architectures and Programming. Sie passen gut zu meinem Cybersecurity-Schwerpunkt. Die Einschreibung lief halbwegs strukturiert, aber ich musste öfter nachfragen, bis mir klar war, was wann fehlt. Ich bin da manchmal ungeduldig, ich will einfach schnell eine klare Antwort. Zur ECTS-Anerkennung kann ich noch nicht viel sagen, weil das Semester läuft. Ich habe das Learning Agreement mit Bologna abgestimmt und hoffe, dass am Ende alles so angerechnet wird.",
+      "matched_text": "erkennung kann ich noch nicht viel sagen, weil das Semester läuft. Ich habe das Learning Agreement mit Bologna abgestimmt und hoffe, dass am Ende alles so angerechnet wird."
+    },
+    {
+      "rank": 12,
+      "score": 0.3107,
+      "base_score": 0.3107,
+      "document_id": "p13_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe zunächst versucht, alles allein zu lösen, wahrscheinlich auch zu lange. Ich habe die Kursunterlagen selbst zusammengesucht und meine Kommilitonin um Hilfe gebeten. Sie hat mir beim Nachholen des Stoffes geholfen und beim International Office noch einmal nachgehakt. Für den Arztbesuch und die Unterlagen musste ich mich größtenteils selbst organisieren. Von der ISEP gab es zwar Informationen über die Website und per E-Mail, aber in meiner konkreten Situation hätte ich mir eine deutlich schnellere und persönlichere Unterstützung gewünscht.",
+      "matched_text": "Ich habe zunächst versucht, alles allein zu lösen, wahrscheinlich auch zu lange. Ich habe die Kursunterlagen selbst zusammengesucht und meine Kommilitonin um Hilfe gebeten. Sie hat mir beim Nachholen des Stoffes geholfen und beim International Office noch einmal nachgehakt. Für den Arztbesuch und die Unterlagen musste ich mich größtenteils selbst organisieren. Von der ISEP gab es zwar Informationen über die Website und per E-Mail, aber in meiner konkreten Situation hätte ich mir eine deutlich"
+    },
+    {
+      "rank": 13,
+      "score": 0.3096,
+      "base_score": 0.3096,
+      "document_id": "p05_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl an der ISEP war eigentlich gut organisiert. Es gab eine Liste mit Kursen, die für Exchange-Students offen sind, und ich konnte relativ frei wählen. Wichtig war nur, dass ich genug ECTS bekomme, die dann in Turin anerkannt werden.\n Ich hab mich für Kurse entschieden, die sowohl technisch als auch management-lastig sind – so eine Mischung aus Ingenieursthemen und ein bisschen Business. Die Einschreibung lief online über das ISEP-Portal, und die ECTS-Anerkennung hab ich vorher mit meinem Koordinator in Turin abgeklärt. Am Ende sollten es so um die 25–30 ECTS werden, die dann problemlos anerkannt wurden.",
+      "matched_text": "themen und ein bisschen Business. Die Einschreibung lief online über das ISEP-Portal, und die ECTS-Anerkennung hab ich vorher mit meinem Koordinator in Turin abgeklärt. Am Ende sollten es so um die 25–30 ECTS werden, die dann problemlos anerkannt wurden."
+    },
+    {
+      "rank": 14,
+      "score": 0.3072,
+      "base_score": 0.3072,
+      "document_id": "p12_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war grundsätzlich gut organisiert, aber es gab ein paar Überschneidungen und später auch Änderungen bei den Stundenplänen. Ich hatte Software Engineering, Web Development, Datenbanken, Projektmanagement und einen Französischkurs ausgewählt.\n Ich habe die Kurse zuerst mit dem Angebot der ISEP und danach mit meiner Universität in Zagreb verglichen. Bei manchen Kursen musste ich dann noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen.\n Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst ziemlich genau aufpassen. Ich habe irgendwann gemerkt, dass man sich nicht darauf verlassen sollte, dass automatisch alles passt, nur weil ein Kurs im Learning Agreement steht. Ich wollte 30 ECTS machen und hatte deshalb schon etwas Angst, dass am Ende ein Kurs nicht anerkannt wird.",
+      "matched_text": "noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen. Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst ziemlich genau aufpassen. Ich habe irgendwann gemerkt, dass man sich nicht darauf verlassen sollte, dass automatisch alles passt, nur weil ein Kurs im Learning Agreement steht. Ich wollte 30 ECTS machen und hatte deshalb schon etwas Angst, dass am Ende ein Kurs nicht anerkannt wird."
+    },
+    {
+      "rank": 15,
+      "score": 0.3063,
+      "base_score": 0.3063,
+      "document_id": "p14_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe Distributed Systems, Cloud Architecture, Machine Learning und den französischsprachigen Kurs „Sécurité des Réseaux et Cryptographie“ gewählt. Besonders beim Sicherheitskurs habe ich vorher genau auf die Inhalte geschaut, nicht nur auf den Titel. Die geplanten 30 ECTS habe ich mit der zuständigen Person an der KTH im Learning Agreement abgestimmt. Die Einschreibung ging bei mir ohne größere Schwierigkeiten. Die endgültige Anerkennung kann ich noch nicht beurteilen, das Semester läuft ja noch. Für mich war wichtig, die Zustimmung vorher schriftlich zu haben und die Modulbeschreibungen aufzubewahren. Ich möchte nachher nicht darüber diskutieren müssen, ob ein Kurs plötzlich doch nicht fachlich genug war.",
+      "matched_text": "bei mir ohne größere Schwierigkeiten. Die endgültige Anerkennung kann ich noch nicht beurteilen, das Semester läuft ja noch. Für mich war wichtig, die Zustimmung vorher schriftlich zu haben und die Modulbeschreibungen aufzubewahren. Ich möchte nachher nicht darüber diskutieren müssen, ob ein Kurs plötzlich doch nicht fachlich genug war."
+    },
+    {
+      "rank": 16,
+      "score": 0.3057,
+      "base_score": 0.3057,
+      "document_id": "p11_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Meine größte Herausforderung war wahrscheinlich tatsächlich die WG, nicht das Studium. Das Studium ist anstrengend, aber auf eine gute Art. In der WG führen Kleinigkeiten dagegen immer wieder zu Frust, weil man unterschiedliche Vorstellungen von Sauberkeit, Ruhe oder Verantwortlichkeiten hat.\n Ich habe versucht, Dinge direkt anzusprechen und nicht alles einfach herunterzuschlucken. Vieles löst sich dadurch, aber nicht alles. Von der ISEP habe ich bei akademischen oder organisatorischen Fragen Unterstützung bekommen; bei privaten WG-Konflikten musste ich eher selbstständig eine Lösung finden.",
+      "matched_text": "s löst sich dadurch, aber nicht alles. Von der ISEP habe ich bei akademischen oder organisatorischen Fragen Unterstützung bekommen; bei privaten WG-Konflikten musste ich eher selbstständig eine Lösung finden."
+    },
+    {
+      "rank": 17,
+      "score": 0.3027,
+      "base_score": 0.3027,
+      "document_id": "p01_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Herausforderung? Am schwierigsten finde ich die Kombination aus Studium und Verwaltung. Beides wäre für sich wahrscheinlich gut machbar. Aber wenn mehrere Abgaben anstehen und dann noch eine Rückfrage zum Wohngeld kommt, für die ich wieder Unterlagen zusammensuchen muss, wird es irgendwann zu viel.\n Beim Studium setze ich mich auch selbst unter Druck. Ich möchte die Leistungen rechtzeitig abschließen, weil ich die Nachweise für die Bildungskarenz brauche. Dadurch fällt es mir schwer, bei einer Gruppenaufgabe einfach zu sagen: Wird schon irgendwie.\n Wenn andere später anfangen möchten, denke ich sofort darüber nach, was alles schiefgehen könnte. Ich versuche, das sachlich anzusprechen. Aber innerlich bin ich nicht immer so gelassen, wie ich vielleicht wirke.\n Bei der CAF war eher das Warten schwierig. Man reicht etwas ein und weiß dann längere Zeit nicht, ob es passt oder ob noch etwas fehlt. Mit begrenztem Französisch nachzufragen kostet zusätzlich Überwindung.\n Dass ich älter bin als viele andere, spielt da manchmal mit hinein. Ich habe andere Verpflichtungen und denke vielleicht stärker an die Folgen, wenn etwas nicht klappt. Das heißt aber nicht, dass die jüngeren Studierenden grundsätzlich sorglos sind. Manche arbeiten sehr zuverlässig. Es hängt schon von den einzelnen Personen ab.",
+      "matched_text": "Herausforderung? Am schwierigsten finde ich die Kombination aus Studium und Verwaltung. Beides wäre für sich wahrscheinlich gut machbar. Aber wenn mehrere Abgaben anstehen und dann noch eine Rückfrage zum Wohngeld kommt, für die ich wieder Unterlagen zusammensuchen muss, wird es irgendwann zu viel. Beim Studium setze ich mich auch selbst unter Druck. Ich möchte die Leistungen rechtzeitig abschließen, weil ich die Nachweise für die Bildungskarenz brauche. Dadurch fällt es mir schwer, bei einer Gruppenaufgabe einfach zu"
+    },
+    {
+      "rank": 18,
+      "score": 0.3024,
+      "base_score": 0.3024,
+      "document_id": "p13_q9_2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde auf jeden Fall empfehlen, nicht nur eine E-Mail an eine allgemeine Adresse zu schicken und dann abzuwarten. Bei mir war das oft so, dass ich an eine zentrale E-Mail-Adresse geschrieben habe und dann tagelang nichts kam.\n Fragt am besten direkt nach konkreten Ansprechpersonen oder spezifischeren Adressen, zum Beispiel über Kommilitonen, die schon länger da sind, oder über die Heimatuni.\n Wenn nach ein paar Tagen immer noch keine Antwort kommt, würde ich eine zweite, kürzere E-Mail schreiben und im Betreff klar markieren, dass es dringend ist – zum Beispiel mit „Urgent: Learning Agreement“. Manchmal gehen E-Mails einfach unter, und eine freundliche Erinnerung hilft schon.\n Außerdem kann man sich parallel an die Koordinatoren der Heimatuniversität wenden. Die haben oft direktere Kontakte zur Gastuni und können manchmal schneller eine Antwort bekommen als man selbst. Bei mir hat das International Office der HTW Berlin dann tatsächlich noch einmal nachgefasst, und plötzlich kamen Antworten.\n Und ganz praktisch: Bewahrt alle E-Mails und Screenshots auf, falls ihr später nachweisen müsst, dass ihr euch rechtzeitig gekümmert habt. Das hat mir im Nachhinein geholfen, als es um die Anerkennung von Kursen ging.\n Am wichtigsten ist aber: Wartet nicht zu lange. Ich habe am Anfang zu viel Zeit verloren, weil ich dachte, es kommt noch eine Antwort. Lieber mehrmals nachfragen, als am Ende Probleme bei der Anerkennung zu bekommen.",
+      "matched_text": ", dass ihr euch rechtzeitig gekümmert habt. Das hat mir im Nachhinein geholfen, als es um die Anerkennung von Kursen ging. Am wichtigsten ist aber: Wartet nicht zu lange. Ich habe am Anfang zu viel Zeit verloren, weil ich dachte, es kommt noch eine Antwort. Lieber mehrmals nachfragen, als am Ende Probleme bei der Anerkennung zu bekommen."
+    },
+    {
+      "rank": 19,
+      "score": 0.2989,
+      "base_score": 0.2989,
+      "document_id": "p02_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Also, ich war da eher minimalistisch unterwegs. Meine Studienkollegin war ja schon an der ISEP gewesen, und ich habe sie einfach gefragt: Was muss ich abgeben, worauf muss ich achten, was kann warten? Ich hatte nicht fünf Tabellen mit Fristen oder so. Rückblickend habe ich mich schon sehr darauf verlassen, dass sie mich auf die wichtigen Sachen hinweist.\n Bei der Bewerbung musste ich natürlich trotzdem selbst die Unterlagen einreichen und die Kursauswahl mit Bologna abstimmen. Das Learning Agreement habe ich an einem Abend gemacht, dann noch mal korrigiert, weil ich bei einem Kurs unsicher war. War jetzt nichts besonders Dramatisches. Ich wollte vor allem passende IT-Kurse auf Englisch. Einen Französischkurs zur Vorbereitung habe ich nicht gemacht. Ich dachte: Die Uni läuft auf Englisch, den Rest kriege ich schon irgendwie hin. Ein bisschen bequem war das schon.\n Die Unterkunft war tatsächlich der einfachste Teil. Über das International Office der ISEP habe ich ein Einzelzimmer in der Maison de l’Inde in der Cité Universitaire bekommen. Es gab da ein Kontingent, und damit musste ich nicht selbst durch irgendwelche Wohnungsanzeigen gehen. 465 Euro im Monat – das passte für mich, also habe ich zugesagt. Das Wohnheim hat auch vieles bei den Formalitäten vereinfacht. Ich hatte Freunde in Paris, aber dauerhaft bei denen unterzukommen war nicht mein Plan. Ein eigenes Zimmer wollte ich schon.\n Angereist bin ich mit dem Flugzeug, mit einem großen Koffer und meinem Laptop im Rucksack. Vorher hatte ich einem Freund geschrieben, wie ich vom Flughafen zur Cité komme. Den Weg habe ich mir dann als Screenshot gespeichert. Viel genauer war meine Anreiseplanung nicht, ehrlich gesagt. Wichtig war mir nur, dass ich zu einer Zeit ankomme, zu der ich auch meinen Schlüssel bekomme. Ich hatte keine Lust, am ersten Abend mit dem Koffer vor einer geschlossenen Tür zu stehen.",
+      "matched_text": "Also, ich war da eher minimalistisch unterwegs. Meine Studienkollegin war ja schon an der ISEP gewesen, und ich habe sie einfach gefragt: Was muss ich abgeben, worauf muss ich achten, was kann warten? Ich hatte nicht fünf Tabellen mit Fristen oder so. Rückblickend habe ich mich schon sehr darauf verlassen, dass sie mich auf die wichtigen Sachen hinweist. Bei der Bewerbung musste ich natürlich trotzdem selbst die Unterlagen einreichen und die Kursauswahl mit Bologna abstimmen"
+    },
+    {
+      "rank": 20,
+      "score": 0.2966,
+      "base_score": 0.2966,
+      "document_id": "p15_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hatte ein kleines Zimmer zur Zwischenmiete im 11. Arrondissement, in der Gegend Bastille/Oberkampf. Für mich eine gute Lage, für ungefähr 850 Euro allerdings kein Schnäppchen. Insgesamt hatte ich etwa 1.450 Euro im Monat, aus DUO, Erasmus-Förderung und etwas Erspartem. Das ging, aber mit Ausgehen und nächtlichen Uber- oder Bolt-Fahrten wurde es eng. Ich habe dann eher beim Essen gespart als beim Feiern. Nicht unbedingt clever.",
+      "matched_text": "Ich hatte ein kleines Zimmer zur Zwischenmiete im 11. Arrondissement, in der Gegend Bastille/Oberkampf. Für mich eine gute Lage, für ungefähr 850 Euro allerdings kein Schnäppchen. Insgesamt hatte ich etwa 1.450 Euro im Monat, aus DUO, Erasmus-Förderung und etwas Erspartem. Das ging, aber mit Ausgehen und nächtlichen Uber- oder Bolt-Fahrten wurde es eng. Ich habe dann eher beim"
+    }
+  ]
+}

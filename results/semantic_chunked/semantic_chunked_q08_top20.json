@@ -1,0 +1,212 @@
+{
+  "query_id": "Q08",
+  "query": "kontakte zu locals",
+  "information_need": "Wie können Austauschstudierende Kontakte zu französischen bzw. lokalen Studierenden aufbauen?",
+  "retriever": "semantic_chunked",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunk_size_tokens": 100,
+  "chunk_overlap_tokens": 20,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.4391,
+      "base_score": 0.4391,
+      "document_id": "p13_q9_2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde auf jeden Fall empfehlen, nicht nur eine E-Mail an eine allgemeine Adresse zu schicken und dann abzuwarten. Bei mir war das oft so, dass ich an eine zentrale E-Mail-Adresse geschrieben habe und dann tagelang nichts kam.\n Fragt am besten direkt nach konkreten Ansprechpersonen oder spezifischeren Adressen, zum Beispiel über Kommilitonen, die schon länger da sind, oder über die Heimatuni.\n Wenn nach ein paar Tagen immer noch keine Antwort kommt, würde ich eine zweite, kürzere E-Mail schreiben und im Betreff klar markieren, dass es dringend ist – zum Beispiel mit „Urgent: Learning Agreement“. Manchmal gehen E-Mails einfach unter, und eine freundliche Erinnerung hilft schon.\n Außerdem kann man sich parallel an die Koordinatoren der Heimatuniversität wenden. Die haben oft direktere Kontakte zur Gastuni und können manchmal schneller eine Antwort bekommen als man selbst. Bei mir hat das International Office der HTW Berlin dann tatsächlich noch einmal nachgefasst, und plötzlich kamen Antworten.\n Und ganz praktisch: Bewahrt alle E-Mails und Screenshots auf, falls ihr später nachweisen müsst, dass ihr euch rechtzeitig gekümmert habt. Das hat mir im Nachhinein geholfen, als es um die Anerkennung von Kursen ging.\n Am wichtigsten ist aber: Wartet nicht zu lange. Ich habe am Anfang zu viel Zeit verloren, weil ich dachte, es kommt noch eine Antwort. Lieber mehrmals nachfragen, als am Ende Probleme bei der Anerkennung zu bekommen.",
+      "matched_text": "Koordinatoren der Heimatuniversität wenden. Die haben oft direktere Kontakte zur Gastuni und können manchmal schneller eine Antwort bekommen als man selbst. Bei mir hat das International Office der HTW Berlin dann tatsächlich noch einmal nachgefasst, und plötzlich kamen Antworten. Und ganz praktisch: Bewahrt alle E-Mails und Screenshots auf, falls ihr später nachweisen müsst, dass ihr euch rechtzeitig gekümmert habt. Das hat mir im Nachhinein geholfen,"
+    },
+    {
+      "rank": 2,
+      "score": 0.4316,
+      "base_score": 0.4316,
+      "document_id": "p02_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Über meine Freunde in Paris hatte ich natürlich einen ziemlich einfachen Einstieg. Die haben mich zu ihren Treffen mitgenommen, und plötzlich kannte ich nicht mehr nur zwei Leute, sondern auch deren Freunde. Das war angenehm, weil ich nicht bei jeder Verabredung erst überlegen musste, ob ich da überhaupt jemanden kenne.\n Die meisten neuen Kontakte habe ich aber in der Cité gefunden. Oft wirklich in der Küche. Einer kocht, jemand anderes wartet auf die Herdplatte, man redet – und später sitzt man zusammen beim Essen. Einmal wollte ich nur schnell Pasta machen und bin dann mit ein paar Leuten noch etwas trinken gegangen. Ich musste am nächsten Morgen früh raus. War also nicht meine intelligenteste Entscheidung, aber ein guter Abend.\n An der ISEP ging es viel über die Kurse und Projektgruppen. Wobei Projektkontakt nicht automatisch Freundschaft bedeutet. Mit manchen arbeite ich gut zusammen, aber danach gehen wir beide nach Hause. Mit anderen hole ich nach dem Unterricht noch einen Kaffee, und dann redet man auch mal über etwas anderes als Aufgaben und Abgaben. Ich spreche Leute einfach an. Wenn nichts zurückkommt, ist das auch okay.\n Mein Freundeskreis hier ist bisher allerdings vor allem international. Mit französischen Studierenden habe ich Kontakt, aber bei einer größeren Runde wird irgendwann Französisch gesprochen, und dann bin ich ziemlich raus. Ich will auch nicht alle fünf Minuten sagen: Könnt ihr bitte wieder Englisch sprechen? Manchmal übersetzt mir jemand kurz etwas, manchmal sitze ich einfach da und versuche, wenigstens den Witz am Gesichtsausdruck zu erkennen. Das nervt mich schon ein bisschen, weil ich normalerweise derjenige bin, der viel redet.\n Paris lerne ich eher durch solche Treffen kennen als durch eine Liste mit Sehenswürdigkeiten. Jemand kennt eine Bar, jemand schlägt einen Spaziergang vor, ich fahre mit Métro oder RER hin. Die ersten Wochen habe ich fast überall zugesagt. Inzwischen sortiere ich etwas mehr aus, auch wegen Geld und Uni. Aber ich möchte schon vermeiden, dass mein Paris am Ende nur aus Wohnheim, Hörsaal und Supermarkt besteht.",
+      "matched_text": "EP ging es viel über die Kurse und Projektgruppen. Wobei Projektkontakt nicht automatisch Freundschaft bedeutet. Mit manchen arbeite ich gut zusammen, aber danach gehen wir beide nach Hause. Mit anderen hole ich nach dem Unterricht noch einen Kaffee, und dann redet man auch mal über etwas anderes als Aufgaben und Abgaben. Ich spreche Leute einfach an. Wenn nichts zurückkommt, ist das auch okay. Mein Freundeskreis hier ist bisher allerdings vor allem international. Mit französischen Studierenden habe"
+    },
+    {
+      "rank": 3,
+      "score": 0.4133,
+      "base_score": 0.4133,
+      "document_id": "p07_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am meisten über das Wohnheim, weil dort viele internationale Leute wohnen. Man kommt in der Küche, im Garten oder bei Veranstaltungen ins Gespräch. An der ISEP lernt man andere Erasmus-Leute in den Kursen kennen. Ich habe auch ErasmusPlace entdeckt. Die organisieren Events und Reisen für Erasmus-Studierende. Das finde ich eine gute Idee, um neue Leute zu treffen und nicht nur in Paris zu hängen. Ich würde das jedem empfehlen, der Anschluss sucht und auch mal raus will.",
+      "matched_text": "treffen und nicht nur in Paris zu hängen. Ich würde das jedem empfehlen, der Anschluss sucht und auch mal raus will."
+    },
+    {
+      "rank": 4,
+      "score": 0.4098,
+      "base_score": 0.4098,
+      "document_id": "p05_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein wichtigster Rat: Nutzt die Zeit nicht nur für die Uni, sondern auch für euch selbst. Paris bietet so viel, und ihr seid nur ein Semester hier. Geht auf Events, lernt Leute kennen, probiert Dinge aus, auch wenn sie nicht direkt mit dem Studium zu tun haben.\n Wenn ihr überlegt, in Frankreich zu arbeiten: Fangt früh an, euch zu informieren. Spricht mit Leuten, die schon hier arbeiten, und seid realistisch, was Sprachkenntnisse und Anforderungen angeht. Und last euch nicht entmutigen, wenn es am Anfang schwierig ist – das gehört dazu.",
+      "matched_text": ". Spricht mit Leuten, die schon hier arbeiten, und seid realistisch, was Sprachkenntnisse und Anforderungen angeht. Und last euch nicht entmutigen, wenn es am Anfang schwierig ist – das gehört dazu."
+    },
+    {
+      "rank": 5,
+      "score": 0.4009,
+      "base_score": 0.4009,
+      "document_id": "p01_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "hast du dabei von der ISEP oder anderen Stellen erhalten? Bei den Gruppenarbeiten hilft mir, möglichst früh konkret zu werden. Nicht nur: „Wir sollten bald anfangen“, sondern: Wer übernimmt welchen Teil, und wann schauen wir gemeinsam darauf?\n Ich habe dafür zum Beispiel das Repository eingerichtet und eine Struktur für die Dokumentation vorbereitet. So etwas liegt mir durch meine frühere Arbeit. Ich versuche aber, die Aufgaben nicht einfach für alle festzulegen, sondern gemeinsam abzustimmen.\n Das klappt nicht immer sofort. Ich muss manchmal auch akzeptieren, dass jemand anders arbeitet als ich und trotzdem rechtzeitig ein gutes Ergebnis liefert.\n Bei der Kursüberschneidung hat mir das International Office geholfen. Für die Organisation innerhalb unserer Projektgruppen mussten wir bisher eher selbst eine Lösung finden.\n Bei der CAF habe ich irgendwann alle Unterlagen ausgedruckt und bin persönlich zu einer Außenstelle gegangen. Vorher hatte ich mir die wichtigsten Sätze auf Französisch aufgeschrieben.\n Im Gespräch stellte sich heraus, dass es ein Missverständnis bei einer Angabe in der Vermieterbescheinigung gab. Das konnte ich dort klären. Die Auszahlung ist damit aber nicht automatisch erledigt; darauf warte ich weiterhin. Immerhin wusste ich danach besser, woran der Antrag gehangen hatte.\n Und ganz praktisch hilft mir die Wohnung. Dort kann ich mich zurückziehen und die Sachen in Ruhe sortieren. Außerdem hatte ich mein Budget ohne CAF-Auszahlung geplant. Dadurch ist die Verzögerung ärgerlich, aber nicht sofort ein finanzieller Notfall.",
+      "matched_text": "versuche aber, die Aufgaben nicht einfach für alle festzulegen, sondern gemeinsam abzustimmen. Das klappt nicht immer sofort. Ich muss manchmal auch akzeptieren, dass jemand anders arbeitet als ich und trotzdem rechtzeitig ein gutes Ergebnis liefert. Bei der Kursüberschneidung hat mir das International Office geholfen. Für die Organisation innerhalb unserer Projektgruppen mussten wir bisher eher selbst eine Lösung finden. Bei der CAF habe ich irgendwann alle Unterlagen ausgedruckt und bin persönlich zu einer Außenstelle gegangen."
+    },
+    {
+      "rank": 6,
+      "score": 0.3937,
+      "base_score": 0.3937,
+      "document_id": "p10_q9_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich plane meine Woche inzwischen möglichst früh und stimme mich mit der Gastfamilie ab, wenn an der ISEP besonders viel zu tun ist. Für die Sprache versuche ich, möglichst viel Französisch im Alltag zu sprechen, auch wenn ich nicht alles verstehe. Neue Wörter schreibe ich mir auf und versuche, sie später wieder zu verwenden. Bei organisatorischen Fragen zur ISEP kann ich mich an das International Office wenden. Bei fachlichen Problemen helfen mir außerdem die Lehrenden oder andere Studierende.",
+      "matched_text": "kann ich mich an das International Office wenden. Bei fachlichen Problemen helfen mir außerdem die Lehrenden oder andere Studierende."
+    },
+    {
+      "rank": 7,
+      "score": 0.3932,
+      "base_score": 0.3932,
+      "document_id": "p09_q3",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Gut organisiert, aber intensiv. Die erste Zeit wohnte ich im Airbnb, das lag in Issy-les-Moulineaux, also relativ nah an der Schule. Die ersten Tage habe ich für Verwaltungsdinge genutzt: Carte Navigo für die Métro besorgt, mir Vélolib-Fahrräder angeschaut, die Uni-Formalitäten. Die Einführungsveranstaltung an der ISEP war ordentlich geregelt, wir bekamen einen Plan, einen Rundgang, die wichtigsten Kontakte.\n Parallel dazu habe ich natürlich die Stadt genossen. Erste Woche abends durchs 6. Arrondissement laufen,沿着 die Seine, klassische Sachen – aber genau das, wofür ich hergekommen bin. Der einzige Dauerstress in den ersten Wochen war das Thema Wohnung, weil ich ja wusste, dass das Airbnb nur befristet war.",
+      "matched_text": "Gut organisiert, aber intensiv. Die erste Zeit wohnte ich im Airbnb, das lag in Issy-les-Moulineaux, also relativ nah an der Schule. Die ersten Tage habe ich für Verwaltungsdinge genutzt: Carte Navigo für die Métro besorgt, mir Vélolib-Fahrräder angeschaut, die Uni-Formalitäten. Die Einführungsveranstaltung an der ISEP war ordentlich geregelt, wir bekamen einen Plan, einen Rundgang,"
+    },
+    {
+      "rank": 8,
+      "score": 0.3931,
+      "base_score": 0.3931,
+      "document_id": "p05_q2_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Wohnungssuche war für mich am schwierigsten, dass es extrem schnell gehen muss in Paris. Du siehst eine Anzeige, schreibst eine Nachricht, und wenn du nicht innerhalb von ein paar Stunden antwortest oder die Unterlagen schickst, ist das Zimmer schon weg. Das war für mich neu – in Turin lief das alles viel entspannter.\n Was mich zusätzlich genervt hat: Viele Vermieter wollen französische Bürgen oder mindestens drei Monatsmieten im Voraus. Als Erasmus-Student ohne französisches Einkommen bist du da natürlich im Nachteil. Ich hab ein paar Absagen bekommen, einfach weil ich keine französischen Garantien vorlegen konnte.\n Was mir letztendlich geholfen hat: Ich hab mich auf WG-Gesuche konzentriert, wo private Untervermieter suchen, nicht große Agenturen. Die sind oft flexibler, was Dokumente angeht. Außerdem hab ich meine Bewerbungsmappe auf Französisch vorbereitet – Anschreiben, Lebenslauf, Scholastic Records, alles kompakt in einer PDF. Das hat professioneller gewirkt.\n Am Ende war es ein Zimmer in einer WG im 13. Arrondissement, das über eine Facebook-Gruppe für internationale Studierende ausgeschrieben war. Der Hauptmieter war selbst Ausländer, hat die Situation verstanden und war bereit, mich ohne französische Bürgschaft zu nehmen. Ich musste nur die erste Miete plus Kaution im Voraus zahlen. War nicht billig, aber besser als nichts.\n Im Nachhinein würde ich sagen: Sei schnell, hab alle Unterlagen bereit, und such eher bei privaten Vermietern oder WGs statt bei großen Agenturen. Das macht es als Ausländer deutlich einfacher.",
+      "matched_text": "Vermietern oder WGs statt bei großen Agenturen. Das macht es als Ausländer deutlich einfacher."
+    },
+    {
+      "rank": 9,
+      "score": 0.3892,
+      "base_score": 0.3892,
+      "document_id": "p03_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Zum einen über die Erasmus-WhatsApp-Gruppen und die Leute aus meinen Kursen, zum anderen über die WG. Meine Mitbewohner haben mich direkt zu Abenden mit ihren Freunden mitgenommen, das ist super, weil man dadurch nicht nur in der Erasmus-Blase hängt. Ich bin auch nicht schüchtern, ich quatsche einfach drauflos, notfalls halt in Denglish oder Franglais. Ich will tiefe Freundschaften aufbauen, nicht nur oberflächliche, ob das klappt, sehe ich bis Januar. Ansonsten viel Rad fahren durch die Stadt, Cafés, abends an der Seine sitzen, das ist genau das, was ich mir erhofft hatte.",
+      "matched_text": "Denglish oder Franglais. Ich will tiefe Freundschaften aufbauen, nicht nur oberflächliche, ob das klappt, sehe ich bis Januar. Ansonsten viel Rad fahren durch die Stadt, Cafés, abends an der Seine sitzen, das ist genau das, was ich mir erhofft hatte."
+    },
+    {
+      "rank": 10,
+      "score": 0.3889,
+      "base_score": 0.3889,
+      "document_id": "p02_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe erst mal versucht, nicht bei jeder kleinen Schwierigkeit sofort auf Englisch umzuschalten. Also beim Bestellen meinen Satz auf Französisch sagen, die Antwort abwarten und, wenn ich nichts verstehe, um Wiederholung bitten. Vorher habe ich oft schon Englisch gesprochen, bevor die andere Person überhaupt etwas sagen konnte. War bequem, aber so lerne ich natürlich nichts.\n Ein Freund hat mir ein paar Sätze aufgeschrieben, die ich tatsächlich brauche. Nicht irgendwelche Beispielsätze über einen Hund im Garten, sondern „Kannst du langsamer sprechen?“ oder „Ich hätte gern …“. Die habe ich auf dem Handy. In der Küche im Wohnheim frage ich auch manchmal nach einzelnen Wörtern. Da ist es mir ziemlich egal, wenn ich etwas falsch ausspreche. Die Leute korrigieren mich, wir lachen kurz, fertig.\n Nach dem Abend in der Bar habe ich meinem Freund auch gesagt, dass ich ziemlich raus war. Er hatte das gar nicht so wahrgenommen, weil er zwischendurch übersetzt hatte. Seitdem achtet er etwas mehr darauf, mich wieder ins Gespräch zu holen. Ich will aber nicht, dass er den ganzen Abend mein Dolmetscher ist. Das wäre für uns beide nervig.\n Bei der ISEP habe ich im International Office persönlich gefragt, welche Möglichkeiten es für Französisch auf Anfängerniveau gibt. Ich habe Hinweise zu einem Sprachkurs bekommen, aber bisher noch nicht regelmäßig daran teilgenommen. Da muss ich schon ehrlich sein: Die Unterstützung war da, nur habe ich am Anfang den Kurs nicht besonders dringend gefunden. Dann waren wieder Projekttermine und Verabredungen wichtiger.\n Am meisten helfen mir bisher also die Leute um mich herum und diese kleinen Alltagssituationen. Für einfache Bestellungen reicht es inzwischen. Um in einer französischen Runde wirklich mitzureden, noch lange nicht. Das ist bisher eher ein Anfang als eine gelöste Sache.",
+      "matched_text": "gefunden. Dann waren wieder Projekttermine und Verabredungen wichtiger. Am meisten helfen mir bisher also die Leute um mich herum und diese kleinen Alltagssituationen. Für einfache Bestellungen reicht es inzwischen. Um in einer französischen Runde wirklich mitzureden, noch lange nicht. Das ist bisher eher ein Anfang als eine gelöste Sache."
+    },
+    {
+      "rank": 11,
+      "score": 0.3876,
+      "base_score": 0.3876,
+      "document_id": "p09_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Bewerbung selbst war unproblematisch. Das lief über mein International Office in Vlissingen und dann direkt mit der ISEP – Learning Agreement ausgefüllt, Kurse eingetragen, unterschreiben lassen, fertig. Weil ich EU-Bürger bin, entfielen Visa und sowas komplett, das hat den Verwaltungsaufwand deutlich reduziert.\n Die Unterkunft war dagegen der kritische Punkt. Ich hatte vorab keine langfristige Wohnung gefunden, und deshalb habe ich bewusst eine Übergangslösung über Airbnb für die ersten Wochen gebucht. Das war eine bewusste Entscheidung: lieber eine teurere Übergangslösung als einen Mietvertrag unterschreiben, den ich nie gesehen habe. Anreise war dann mit dem Zug von Zeeland über Brüssel nach Paris, mit zwei Koffern und einem Radlaptop, alles gut planbar.\n Sprachlich hatte ich vorab schon Französisch auf B1-Niveau, das war bei der Suche und vor Ort dann schon hilfreich.",
+      "matched_text": "top, alles gut planbar. Sprachlich hatte ich vorab schon Französisch auf B1-Niveau, das war bei der Suche und vor Ort dann schon hilfreich."
+    },
+    {
+      "rank": 12,
+      "score": 0.3855,
+      "base_score": 0.3855,
+      "document_id": "p14_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Vorbereitung lief ziemlich strukturiert. Ich habe zuerst die Austauschinformationen der KTH, die Kursbeschreibungen der ISEP und Erfahrungsberichte durchgesehen und dann abgeglichen, was in meinen Master passt. Bewerbung, Learning Agreement und Immatrikulation waren eigentlich schnell erledigt. Mehr Zeit ging für die Wohnung drauf: Ich habe über französische Mietportale und Studapart gesucht und meine Unterlagen gesammelt, damit ich bei einem passenden Angebot direkt reagieren konnte. Am Ende wurde es ein Studio im 14. Arrondissement. Für die Anreise habe ich einen Flug gebucht und mein Rennrad als Sportgepäck mitgenommen. Sprachlich habe ich vorher viel französische Podcasts gehört und Fachtexte gelesen. Alltagsfranzösisch und eine Diskussion über Kryptographie sind eben doch zwei verschiedene Dinge.",
+      "matched_text": "apart gesucht und meine Unterlagen gesammelt, damit ich bei einem passenden Angebot direkt reagieren konnte. Am Ende wurde es ein Studio im 14. Arrondissement. Für die Anreise habe ich einen Flug gebucht und mein Rennrad als Sportgepäck mitgenommen. Sprachlich habe ich vorher viel französische Podcasts gehört und Fachtexte gelesen. Alltagsfranzösisch und eine Diskussion über Kryptographie sind eben doch zwei verschiedene Dinge."
+    },
+    {
+      "rank": 13,
+      "score": 0.3829,
+      "base_score": 0.3829,
+      "document_id": "p05_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Kontakte zu anderen Studierenden waren eigentlich kein Problem. Über die ISEP gab es Welcome-Events, und dann haben sich schnell WhatsApp-Gruppen gebildet. Ich bin auch relativ aktiv, was angeht – hab mich bei ein paar studentischen Initiativen gemeldet und bin öfter mit Leuten was trinken oder essen gegangen.\n Was das Leben in Paris angeht: Ich nutze die Stadt ziemlich viel. Metro und Fahrrad sind meine Hauptverkehrsmittel. Am Wochenende sind wir oft in verschiedene Viertel gefahren, haben Märkte besucht oder sind einfach durch die Stadt gelaufen. So lernt man Paris am besten kennen, finde ich.",
+      "matched_text": "Kontakte zu anderen Studierenden waren eigentlich kein Problem. Über die ISEP gab es Welcome-Events, und dann haben sich schnell WhatsApp-Gruppen gebildet. Ich bin auch relativ aktiv, was angeht – hab mich bei ein paar studentischen Initiativen gemeldet und bin öfter mit Leuten was trinken oder essen gegangen. Was das Leben in Paris angeht: Ich nutze die Stadt ziemlich viel. Metro und Fahrrad sind meine Hauptverkehrsmittel. Am Wochenende sind wir"
+    },
+    {
+      "rank": 14,
+      "score": 0.3807,
+      "base_score": 0.3807,
+      "document_id": "p12_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei mir war die internationale Sportgruppe während der Einführungswoche wahrscheinlich am hilfreichsten. Dort habe ich Studierende aus verschiedenen Ländern kennengelernt und nicht nur Leute von der ISEP. Danach haben wir uns immer wieder getroffen, gemeinsam gekocht oder sind durch verschiedene Viertel von Paris gelaufen.\n An der ISEP selbst gab es natürlich auch Möglichkeiten, andere Austauschstudierende kennenzulernen. Zusätzlich habe ich WhatsApp- und Facebook-Gruppen genutzt. Gerade am Anfang waren die ziemlich praktisch, weil man dort schnell mitbekommen hat, was andere machen.\n Mein Französisch hat sich eher langsam verbessert. Ich habe nicht plötzlich angefangen, fließend zu sprechen. Aber durch alltägliche Situationen konnte ich irgendwann kleine Gespräche führen und mich zum Beispiel in Geschäften oder im öffentlichen Verkehr besser verständigen.",
+      "matched_text": "Bei mir war die internationale Sportgruppe während der Einführungswoche wahrscheinlich am hilfreichsten. Dort habe ich Studierende aus verschiedenen Ländern kennengelernt und nicht nur Leute von der ISEP. Danach haben wir uns immer wieder getroffen, gemeinsam gekocht oder sind durch verschiedene Viertel von Paris gelaufen. An der ISEP selbst gab es natürlich auch Möglichkeiten, andere Austauschstudierende kennenzulernen. Zusätzlich habe ich WhatsApp- und Facebook-Gruppen genutzt. Gerade am Anfang waren die ziemlich praktisch, weil"
+    },
+    {
+      "rank": 15,
+      "score": 0.379,
+      "base_score": 0.379,
+      "document_id": "p03_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Fangt mit der Wohnungssuche viel früher an und verlasst euch nicht auf die Links vom International Office, die waren bei mir veraltet. Private WG-Gruppen sind meiner Erfahrung nach der bessere Weg, aber rechnet mit Stress. Schaut euch eure Stundenpläne genau an, bevor ihr das Learning Agreement abgebt, vor allem wenn ihr nebenbei arbeitet, und sprecht direkt mit den Dozenten, wenn was kollidiert. Die waren bei mir offener als gedacht. Und kauft euch ein gebrauchtes Rad, zum Beispiel über Leboncoin, das hat mir in Paris richtig viel gebracht. Ein bisschen Französisch vorher mehr als nur Duolingo-Vokabeln wäre auch nicht schlecht gewesen.",
+      "matched_text": "Fangt mit der Wohnungssuche viel früher an und verlasst euch nicht auf die Links vom International Office, die waren bei mir veraltet. Private WG-Gruppen sind meiner Erfahrung nach der bessere Weg, aber rechnet mit Stress. Schaut euch eure Stundenpläne genau an, bevor ihr das Learning Agreement abgebt, vor allem wenn ihr nebenbei arbeitet, und sprecht direkt mit den Dozenten, wenn was kollidiert. Die waren bei mir offener"
+    },
+    {
+      "rank": 16,
+      "score": 0.3779,
+      "base_score": 0.3779,
+      "document_id": "p02_q3",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die ersten Tage war ich ziemlich begeistert. Ich hatte mein Zimmer, kannte schon Leute in Paris und musste nicht erst komplett bei null anfangen. Am ersten Abend wollte ich eigentlich nur auspacken und schlafen, aber dann bin ich doch noch mit einem Freund etwas essen gegangen. Der Koffer stand danach noch zwei Tage halb offen herum.\n In der Cité habe ich schnell Leute kennengelernt. Ich bin da nicht besonders schüchtern – wenn in der Gemeinschaftsküche jemand sitzt, rede ich halt mit der Person. Manchmal wurde daraus ein ganzer Abend, manchmal nur ein „Hallo“. Gerade am Anfang habe ich bei ziemlich viel mitgemacht. Irgendwann musste ich mir dann sagen: Luca, du kannst auch mal einen Abend im Zimmer bleiben.\n Was ich unterschätzt hatte, war Französisch im Alltag. In der Uni konnte ich Englisch sprechen, draußen nicht immer. Einmal wollte ich in einer Bäckerei etwas bestellen und die Verkäuferin hat eine Rückfrage gestellt. Keine Ahnung, was sie wissen wollte. Ich habe erst „oui“ gesagt, dann gemerkt, dass das offenbar keine Ja-nein-Frage war. Am Ende haben wir auf die Sachen gezeigt. War nicht schlimm, aber mein Plan „Englisch reicht schon“ hatte da ziemlich schnell ein Loch.\n Die ersten Wege mit Métro und RER waren auch etwas chaotisch. Ich habe einmal den falschen Ausgang genommen und bin unnötig lange mit dem Handy vor der Nase herumgelaufen. Danach bin ich zu den ersten Uni-Terminen lieber zu früh losgefahren. Ich wollte nicht gleich als der Austauschstudent auftauchen, der zwanzig Minuten zu spät kommt.\n An der ISEP war ich vor allem neugierig, wie die Projekte laufen würden. Ich wollte ja nicht nur Paris anschauen, sondern auch wirklich etwas machen. Gleichzeitig waren am Anfang so viele neue Namen, Termine und Eindrücke, dass ich abends manchmal einfach platt war. Heimweh hatte ich nicht sofort stark. Eher so kleine Momente: Du kommst zurück, bist müde und würdest gern mit den Leuten zu Hause am Tisch sitzen, ohne erst erklären zu müssen, wer du bist. Dass schon Freunde in Paris waren, hat mir da wirklich geholfen.",
+      "matched_text": ". Ich bin da nicht besonders schüchtern – wenn in der Gemeinschaftsküche jemand sitzt, rede ich halt mit der Person. Manchmal wurde daraus ein ganzer Abend, manchmal nur ein „Hallo“. Gerade am Anfang habe ich bei ziemlich viel mitgemacht. Irgendwann musste ich mir dann sagen: Luca, du kannst auch mal einen Abend im Zimmer bleiben. Was ich unterschätzt hatte, war Französisch im Alltag. In der Uni konnte ich Englisch sprechen,"
+    },
+    {
+      "rank": 17,
+      "score": 0.3772,
+      "base_score": 0.3772,
+      "document_id": "p04_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei den fachlichen Problemen habe ich zunächst versucht, selbstständig Lösungen zu finden. Ich habe Vorlesungsunterlagen noch einmal durchgearbeitet, zusätzliche Quellen gesucht und KI genutzt, wenn mir ein Konzept oder ein Fachbegriff nicht klar war. Das hat meistens gut funktioniert, solange ich schon ungefähr verstanden hatte, worum es ging.\n Wenn ich organisatorische Fragen hatte, habe ich mich an das International Office der ISEP oder meine Erasmus-Koordinatorin in Sevilla gewandt. Anfangs habe ich manchmal zu allgemein gefragt und dadurch nicht die Antwort bekommen, die ich eigentlich gebraucht hätte. Später habe ich meine Fragen konkreter formuliert und möglichst direkt angegeben, welchen Kurs oder welches Dokument es betrifft.\n Gegen das Heimweh hat mir vor allem geholfen, regelmäßig mit meiner Familie zu telefonieren, aber gleichzeitig meinen Alltag in Paris nicht aufzugeben. Ich habe versucht, mich auch dann mit anderen zu verabreden, wenn ich eigentlich lieber zu Hause geblieben wäre.",
+      "matched_text": "mich an das International Office der ISEP oder meine Erasmus-Koordinatorin in Sevilla gewandt. Anfangs habe ich manchmal zu allgemein gefragt und dadurch nicht die Antwort bekommen, die ich eigentlich gebraucht hätte. Später habe ich meine Fragen konkreter formuliert und möglichst direkt angegeben, welchen Kurs oder welches Dokument es betrifft. Gegen das Heimweh hat mir vor allem geholfen, regelmäßig mit meiner Familie zu telefonieren, aber gleichzeitig meinen Alltag in Paris nicht aufzugeben. Ich habe versucht,"
+    },
+    {
+      "rank": 18,
+      "score": 0.3767,
+      "base_score": 0.3767,
+      "document_id": "p07_q9_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am meisten bei allem, was mit Papierkram zu tun hat. Im Wohnheim kamen am Anfang Infos zur Hausordnung und zu Formularen, und vieles stand nur auf Französisch. Ich habe dann einfach Fotos gemacht und sie mit einer Übersetzungs-App gelesen. Das klappt meistens, aber bei Fachbegriffen hatte ich manchmal Zweifel, ob ich es richtig verstehe. Bei wichtigen Sachen habe ich deshalb lieber nachgefragt, bevor ich etwas unterschreibe.\n Die zweite Situation war der Alltag: Bäckerei, Supermarkt, Métro-Ticket und Navigo-Fragen am Automaten oder Schalter. Wenn die Leute schnell reden, verstehe ich fast nichts. Ein bisschen genervt war ich auch, weil mich manche gleich auf Französisch angeredet haben und dann etwas ungeduldig wurden. Geholfen hat, dass ich mir ein paar Standardsätze gemerkt habe, zum Beispiel Begrüßung, Bestellen und „Pardon, vous pouvez répéter?“. Und ich frage inzwischen direkt, ob wir auf Englisch weitermachen können. Das funktioniert oft besser, als wenn ich mich durchquäle.\n Im Wohnheim haben mir auch andere Bewohner geholfen, die schon besser Französisch können. Das war ehrlich gesagt die praktischste Unterstützung, wenn eine Mail oder ein Aushang unklar war. An der Uni selbst gab es kaum Probleme, weil der Unterricht auf Englisch ist. Trotzdem bereue ich, dass ich vorher nichts gelernt habe.",
+      "matched_text": "dann etwas ungeduldig wurden. Geholfen hat, dass ich mir ein paar Standardsätze gemerkt habe, zum Beispiel Begrüßung, Bestellen und „Pardon, vous pouvez répéter?“. Und ich frage inzwischen direkt, ob wir auf Englisch weitermachen können. Das funktioniert oft besser, als wenn ich mich durchquäle. Im Wohnheim haben mir auch andere Bewohner geholfen, die schon besser Französisch können. Das war ehrlich gesagt die praktischste Unterstützung,"
+    },
+    {
+      "rank": 19,
+      "score": 0.3717,
+      "base_score": 0.3717,
+      "document_id": "p14_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Meine größte Herausforderung war bisher tatsächlich der Umgang mit den starren Vorgaben. In der dritten Semesterwoche habe ich mit einem Dozenten über die Anwesenheitskontrolle diskutiert. Ich hatte den Stoff der betreffenden Vorlesung schon selbst durchgearbeitet und wollte parallel an einem Open-Source-Projekt arbeiten. Für mich war die Frage: Warum zählt meine Anwesenheit stärker als das, was ich nachweislich kann? Für ihn ging es darum, dass dieselben Regeln für alle gelten. Das war keine besonders produktive Begegnung. Ich bin mit einer sachlichen Frage hineingegangen und habe erst im Gespräch gemerkt, wie grundsätzlich wir da unterschiedlich denken.",
+      "matched_text": "Meine größte Herausforderung war bisher tatsächlich der Umgang mit den starren Vorgaben. In der dritten Semesterwoche habe ich mit einem Dozenten über die Anwesenheitskontrolle diskutiert. Ich hatte den Stoff der betreffenden Vorlesung schon selbst durchgearbeitet und wollte parallel an einem Open-Source-Projekt arbeiten. Für mich war die Frage: Warum zählt meine Anwesenheit stärker als das, was ich nachweislich kann? Für ihn ging es darum, dass dieselben Regeln für alle gelten."
+    },
+    {
+      "rank": 20,
+      "score": 0.3709,
+      "base_score": 0.3709,
+      "document_id": "p01_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Florian, 37 Jahre alt, ursprünglich aus Deutschland. Mittlerweile lebe ich in Wien und studiere an der FH Campus Wien Computer Science and Digital Communications, im fünften Semester. Ich bin also etwas später ins Informatikstudium eingestiegen. Vorher habe ich lange gearbeitet, und über die Bildungskarenz konnte ich diesen Wechsel dann angehen.\n Paris wollte ich schon bewusst. Einerseits wegen der Stadt, andererseits wegen der Kurse an der ISEP. Advanced Deep Learning und Distributed Programming haben mich besonders interessiert, und dass ich die auf Englisch machen konnte, war wichtig. Auf Französisch hätte ich mir das fachlich nicht zugetraut.\n Ich wollte auch einmal für längere Zeit in einer anderen Stadt leben, nicht nur ein Wochenende als Tourist. Museen, Architektur, einfach durch verschiedene Viertel gehen – das interessiert mich schon sehr. Dieses klassische Erasmus-Ding mit möglichst vielen Partys war jetzt nicht mein Hauptgrund. Aber ich wollte natürlich trotzdem Leute kennenlernen und nicht nur in meiner Wohnung sitzen.",
+      "matched_text": "bewusst. Einerseits wegen der Stadt, andererseits wegen der Kurse an der ISEP. Advanced Deep Learning und Distributed Programming haben mich besonders interessiert, und dass ich die auf Englisch machen konnte, war wichtig. Auf Französisch hätte ich mir das fachlich nicht zugetraut. Ich wollte auch einmal für längere Zeit in einer anderen Stadt leben, nicht nur ein Wochenende als Tourist. Museen, Architektur, einfach durch verschiedene Viertel gehen – das interessiert mich schon sehr. Dieses"
+    }
+  ]
+}

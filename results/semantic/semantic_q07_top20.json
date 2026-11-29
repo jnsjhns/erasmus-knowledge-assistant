@@ -1,0 +1,190 @@
+{
+  "query_id": "Q07",
+  "query": "französischkurs",
+  "information_need": "Welche Erfahrungen und Empfehlungen gibt es zu Französischkursen und Sprachvorbereitung?",
+  "retriever": "semantic",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.6153,
+      "base_score": 0.6153,
+      "document_id": "p02_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein erster Rat wäre: Macht vor der Abreise wenigstens ein bisschen Französisch. Nicht gleich einen riesigen Intensivkurs, aber genug, um etwas zu bestellen, nachzufragen und zu sagen, dass ihr etwas nicht versteht. Ich habe mich auf die englischen Kurse verlassen. Für die Uni funktioniert das, aber beim Abend mit französischen Leuten hilft dir dein gutes Englisch halt nichts, wenn gerade keiner Englisch spricht. Das hätte ich vorher ernster nehmen sollen.\n Und fragt früh beim International Office nach einer Unterkunft. Mein Zimmer in der Cité habe ich über die ISEP bekommen, das hat mir wirklich viel Sucherei erspart. Ich würde mich aber nicht darauf verlassen, dass es automatisch klappt, nur weil es bei mir einfach war. Fragt konkret, welche Möglichkeiten es gibt und bis wann ihr zusagen müsst.\n Für die Projekte: Sprecht am Anfang darüber, was jeder erreichen will und wer bis wann was macht. Klingt etwas langweilig, ich weiß. Aber lieber zehn Minuten ein unangenehmes Gespräch als später drei Abende allein den Code retten. Und falls ihr so tickt wie ich: Nicht sofort alles selbst übernehmen. Sonst beschwert ihr euch über eine Situation, die ihr auch selbst mit aufgebaut habt.\n Was ich genauso machen würde: am Anfang auf Leute zugehen und bei ein paar Sachen mitgehen, auch wenn ich noch niemanden kenne. Gerade die Küche im Wohnheim war dafür super. Nur nicht jeden Abend zusagen. Ich habe ziemlich schnell gemerkt, dass mein Geld und meine Energie nicht ganz so unbegrenzt sind wie meine Lust, unterwegs zu sein."
+    },
+    {
+      "rank": 2,
+      "score": 0.6084,
+      "base_score": 0.6084,
+      "document_id": "p05_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein wichtigster Rat: Nutzt die Zeit nicht nur für die Uni, sondern auch für euch selbst. Paris bietet so viel, und ihr seid nur ein Semester hier. Geht auf Events, lernt Leute kennen, probiert Dinge aus, auch wenn sie nicht direkt mit dem Studium zu tun haben.\n Wenn ihr überlegt, in Frankreich zu arbeiten: Fangt früh an, euch zu informieren. Spricht mit Leuten, die schon hier arbeiten, und seid realistisch, was Sprachkenntnisse und Anforderungen angeht. Und last euch nicht entmutigen, wenn es am Anfang schwierig ist – das gehört dazu."
+    },
+    {
+      "rank": 3,
+      "score": 0.6008,
+      "base_score": 0.6008,
+      "document_id": "p12_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Der Unterricht war überwiegend auf Englisch, was für mich angenehm war. Nur bei den französischen Sprachkursen war natürlich alles auf Französisch, wobei dort schon Rücksicht darauf genommen wurde, dass wir Anfänger waren.\n Vom Arbeitsaufwand her war es für mich insgesamt machbar. Es gab einige Projekte und Gruppenarbeiten, was ich eigentlich ganz gut fand. Ich hatte allerdings beim akademischen Niveau etwas höhere Erwartungen. Ich hatte gedacht, dass einige der Informatikmodule anspruchsvoller sein würden.\n Vor allem bei manchen Inhalten hatte ich das Gefühl, dass sie für mich eher Grundlagen wiederholen. Web Development und Projektmanagement fand ich trotzdem praktisch und interessant. Also ich würde nicht sagen, dass die Kurse schlecht waren, nur war ich fachlich nicht immer so gefordert, wie ich es erwartet hatte."
+    },
+    {
+      "rank": 4,
+      "score": 0.5826,
+      "base_score": 0.5826,
+      "document_id": "p14_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Kontakte kamen bei mir eher über gemeinsame Aufgaben und Gespräche nach dem Unterricht zustande. Im französischen Kurs war das angenehm, weil ich dadurch auch mit lokalen Studierenden ins Gespräch gekommen bin und nicht nur im englischsprachigen Austauschkreis blieb. Ich bin mit 27 und meiner Arbeitserfahrung manchmal an einem anderen Punkt als jüngere Kommilitonen. Das ist kein Drama, aber ich brauche nicht jede Woche drei Partys. Mir passen gemeinsame Mittagessen, eine Ausstellung oder ein kleiner Konzertabend besser. Französisch zu sprechen macht dabei viel aus. Man ist dann nicht immer die Person, für die alle erst die Sprache wechseln müssen."
+    },
+    {
+      "rank": 5,
+      "score": 0.5751,
+      "base_score": 0.5751,
+      "document_id": "p10_q9_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich plane meine Woche inzwischen möglichst früh und stimme mich mit der Gastfamilie ab, wenn an der ISEP besonders viel zu tun ist. Für die Sprache versuche ich, möglichst viel Französisch im Alltag zu sprechen, auch wenn ich nicht alles verstehe. Neue Wörter schreibe ich mir auf und versuche, sie später wieder zu verwenden. Bei organisatorischen Fragen zur ISEP kann ich mich an das International Office wenden. Bei fachlichen Problemen helfen mir außerdem die Lehrenden oder andere Studierende."
+    },
+    {
+      "rank": 6,
+      "score": 0.5717,
+      "base_score": 0.5717,
+      "document_id": "p07_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bisher ist es die Sprache im Alltag. Mit meinem Englisch kam ich an der Uni gut zurecht, aber bei Behördendingen, im Wohnheim oder bei Verträgen steht oft alles nur auf Französisch. Ich hatte vorher gar nichts gelernt und hab das unterschätzt. Das nervt mich manchmal, weil ich eigentlich selbstständig sein will."
+    },
+    {
+      "rank": 7,
+      "score": 0.5639,
+      "base_score": 0.5639,
+      "document_id": "p14_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein konkreter Rat wäre: Fragt vor der Kurswahl nicht nur nach Inhalten und ECTS, sondern auch nach Anwesenheit, laufenden Abgaben und Prüfungsformen. Ich hatte die Fachbeschreibungen gründlich gelesen, aber den tatsächlichen Wochenrhythmus unterschätzt. Und wenn ihr einen französischsprachigen Fachkurs machen wollt, bereitet euch mit Material aus genau diesem Fachgebiet vor. Mir hat das mehr gebracht als noch einmal allgemeine Grammatikübungen durchzugehen. Für die Unterkunft würde ich früh ein vollständiges Bewerbungsdossier vorbereiten und ehrlich rechnen, wie viel nach der Miete übrig bleibt. Paris macht mehr Spaß, wenn man nicht bei jedem Kaffee seine Finanzierung neu verhandeln muss."
+    },
+    {
+      "rank": 8,
+      "score": 0.5618,
+      "base_score": 0.5618,
+      "document_id": "p02_q8_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Einmal war ich mit einem Freund und ein paar französischen Bekannten in einer Bar. Am Anfang haben wir Englisch gesprochen, später ging es immer mehr ins Französische. Niemand hat mich absichtlich ausgeschlossen, die waren einfach im Gespräch. Aber irgendwann habe ich nur noch an meinem Getränk gesessen. Mein Freund hat zwischendurch übersetzt, nur war der Moment dann meistens schon vorbei. Ich wollte etwas sagen, und die waren längst beim nächsten Thema.\n Da habe ich schon gedacht: Okay, gar kein Französisch vorzubereiten war vielleicht doch etwas zu lässig. Ich hatte nur daran gedacht, ob ich dem Unterricht folgen kann, nicht daran, wie ich außerhalb der Uni Anschluss finde.\n Inzwischen frage ich öfter, was ein Ausdruck bedeutet, und versuche, kleine Sachen selbst auf Französisch zu sagen. In der Bäckerei klappt das mittlerweile meistens, solange keine unerwartete Rückfrage kommt. Aber ein richtiges Gespräch ist noch etwas völlig anderes. Und wenn ich müde bin, wechsle ich sofort wieder ins Englische. Dann bleibe ich natürlich genau in dieser internationalen Blase, über die ich mich vorher ärgere."
+    },
+    {
+      "rank": 9,
+      "score": 0.5544,
+      "base_score": 0.5544,
+      "document_id": "p10_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Über die ISEP habe ich relativ schnell andere internationale Studierende kennengelernt. Dadurch hatte ich Kontakte zu Leuten, die ebenfalls neu in Paris waren. Gleichzeitig habe ich durch meine Gastfamilie einen viel stärkeren Kontakt zum französischen Alltag und zur französischen Sprache. Diese Kombination finde ich eigentlich sehr gut, weil ich über die ISEP internationale Kontakte habe, aber durch die Familie auch regelmäßig Französisch spreche."
+    },
+    {
+      "rank": 10,
+      "score": 0.5533,
+      "base_score": 0.5533,
+      "document_id": "p06_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Hauptsächlich über die Kurse und die Projekte, da kommt man leicht ins Gespräch. Ich wollte beides, also internationale und französische Studierende. Mit den Franzosen war es für mich leichter als für viele andere, wegen der Sprache. Durch die eigene Wohnung war ich weniger im Erasmus-Gruppenleben als andere in WGs. Das war okay für mich, ich bin da eher ruhig."
+    },
+    {
+      "rank": 11,
+      "score": 0.5265,
+      "base_score": 0.5265,
+      "document_id": "p14_q9_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am meisten hat mir geholfen, Fachtexte auf Französisch zu lesen, deren Inhalt ich schon ungefähr kannte. Dann musste ich nicht gleichzeitig ein neues Sicherheitskonzept und die Sprache verstehen. Ich habe mir beispielsweise Begriffe zu Schlüsselaustausch und Authentifizierung notiert und versucht, die Zusammenhänge laut auf Französisch zu erklären. Beim Lesen denkt man schnell: Ja, klar, verstanden. Sobald man selbst erklären soll, merkt man, wo die Wörter fehlen. Die Podcasts waren eher dafür gut, mich an das Tempo zu gewöhnen. Diese Mischung aus Fachliteratur, Podcasts und meinen früheren Französischkursen war meine Vorbereitung.\n Ich würde so einen Kurs wieder wählen. Gerade die Diskussionen mit französischen Studierenden sind für mich ein wichtiger Teil des Austauschs. Allerdings war mein Französisch bei der Ankunft schon auf B2, und die fachlichen Grundlagen waren mir vertraut. Trotzdem suche ich manchmal nach einer präzisen Formulierung. Ich würde anderen deshalb nicht sagen: „Mach das unbedingt, wird schon.“ Eher: Nimm ein Fach, in dem du dich inhaltlich einigermaßen sicher fühlst, und akzeptiere, dass du anfangs nicht jeden Gedanken so elegant ausdrücken kannst wie auf Englisch. Man muss nicht fehlerfrei sprechen, um einen guten fachlichen Einwand zu haben."
+    },
+    {
+      "rank": 12,
+      "score": 0.5168,
+      "base_score": 0.5168,
+      "document_id": "p05_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Meine größte Herausforderung war definitiv die Jobsuche und berufliche Orientierung in Frankreich. Ich wollte ja nicht nur studieren, sondern auch rausfinden, ob ich hier nach dem Master arbeiten könnte. Aber die Suche nach passenden Stellen, Praktika oder auch nur Informationen war schwieriger als erwartet.\n Viele Firmen wollen Französisch auf muttersprachlichem Niveau, andere verlangen spezifische Abschlüsse, die ich so nicht habe. Das war frustrierend, weil ich dachte, mit meinem Hintergrund und den Kontakten von der ISEP wäre es einfacher."
+    },
+    {
+      "rank": 13,
+      "score": 0.5147,
+      "base_score": 0.5147,
+      "document_id": "p06_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Florentin, 22, und studiere Informatik im Bachelor an einer Uni in Schweden. Ich war im fünften Semester, als ich nach Paris gegangen bin. Ich bin in Frankreich geboren und mit zwölf nach Schweden gezogen. Französisch ist also meine Muttersprache, aber Frankreich kannte ich eigentlich nur aus meiner Kindheit und aus Ferien. Ich wollte wieder länger dort leben und gleichzeitig technisch was lernen. Die ISEP hatte genau die Kurse, die mich interessiert haben, vor allem Machine Learning."
+    },
+    {
+      "rank": 14,
+      "score": 0.508,
+      "base_score": 0.508,
+      "document_id": "p10_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Kurswahl wollte ich nicht zu viele Kurse nehmen, weil ich zusätzlich meine Au-pair-Aufgaben habe. Ich habe mich für Virtualized Architectures, Development of Mobile Applications und Machine Learning entschieden und komme damit auf 17 ECTS. Da mein Französisch zu Beginn noch nicht gut genug für technische Fachkurse war, habe ich hauptsächlich englischsprachige Kurse gewählt. Bei der Auswahl waren für mich sowohl die fachliche Passung zu meinem Studium als auch der erwartete Arbeitsaufwand wichtig. Die Anerkennung habe ich mit meiner Heimathochschule über das Learning Agreement abgestimmt."
+    },
+    {
+      "rank": 15,
+      "score": 0.5078,
+      "base_score": 0.5078,
+      "document_id": "p05_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Ahmed, bin 25 und komme ursprünglich aus Algerien. Momentan mache ich meinen Master an der Universität Turin. Für mein Erasmus-Semester habe ich mich bewusst für die ISEP in Paris entschieden, weil ich Frankreich schon länger kennenlernen wollte – nicht nur als Tourist, sondern richtig im Alltag. Gleichzeitig überlege ich, nach dem Studium vielleicht in Frankreich zu arbeiten. Da dachte ich, ein Semester hier ist die perfekte Gelegenheit, um zu sehen, wie das so läuft, und vielleicht auch schon erste Kontakte zu knüpfen."
+    },
+    {
+      "rank": 16,
+      "score": 0.507,
+      "base_score": 0.507,
+      "document_id": "p13_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Kurswahl hatte ich mich für Webentwicklung, Datenbanken, Grundlagen der KI und einen Französischkurs entschieden. Die Unterrichtssprache war Englisch, was für mich grundsätzlich gut funktioniert hat.\n Die Einschreibung und das Learning Agreement waren trotzdem nicht ganz einfach, weil sich manche Informationen für mich widersprochen haben oder nicht rechtzeitig kamen. Ich sollte ungefähr 30 ECTS erreichen. Bei der Anerkennung musste ich deshalb relativ genau mit meiner Heimathochschule abgleichen, welche Kurse angerechnet werden können."
+    },
+    {
+      "rank": 17,
+      "score": 0.4989,
+      "base_score": 0.4989,
+      "document_id": "p15_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Hauptsächlich über WhatsApp-Gruppen und beim Ausgehen. Einer schrieb, dass er irgendwo hingeht, und man kam mit. Mein engerer Kreis bestand fast nur aus internationalen Studierenden. Mit französischen Leuten hatte ich weniger Kontakt. Auf Englisch war alles einfach für mich, und mein Französisch blieb ziemlich bei „bonjour“, „merci“ und Bier bestellen. Da habe ich auch wenig investiert."
+    },
+    {
+      "rank": 18,
+      "score": 0.4966,
+      "base_score": 0.4966,
+      "document_id": "p15_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement.\n Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen, wie viele laufende Abgaben, Gruppenarbeiten und Anwesenheitspflichten ein Kurs hat. Und plant neben dem Studium bewusst Zeit für Paris ein, aber nicht so, als gäbe es am nächsten Morgen keine Uni. Ich hätte mir einiges erspart, wenn ich früher verstanden hätte, dass ein Erasmus-Semester gleichzeitig Studium und Aufenthalt ist."
+    },
+    {
+      "rank": 19,
+      "score": 0.4965,
+      "base_score": 0.4965,
+      "document_id": "p09_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Drei Punkte:\n Erstens: Das Wohnungsproblem nicht auf die leichte Schulter nehmen. Ich würde genau wie ich eine befristete Übergangslösung für die ersten Wochen buchen und dann vor Ort in Ruhe suchen. Und vorher über Visale informieren, das erspart Frustration.\n Zweitens: Französisch lernen, auch wenn die Kurse auf Englisch sind. Mit B1-Niveau kam ich im Alltag gut klar, und ohne Französisch ist die Wohnungssuche und einfach der ganze Verwaltungsalltag deutlich anstrengender.\n Drittens: Seid offen für die wirtschaftlicheren Kurse, wenn ihr wie ich aus einem technischen Programm kommt – Governance und Risk Management haben mir eine Perspektive gegeben, die ich zu Hause so nicht bekommen hätte.\n Und fahrt Fahrrad in Paris. Vertraut mir."
+    },
+    {
+      "rank": 20,
+      "score": 0.4932,
+      "base_score": 0.4932,
+      "document_id": "p12_q3",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die ersten Tage waren schon ziemlich überwältigend. Es waren einfach sehr viele neue Dinge gleichzeitig: neue Wohnung, neue Umgebung, Campus finden, einkaufen und herausfinden, wie alles funktioniert. Dazu kam, dass mein Französisch noch nicht besonders gut war.\n Auf Englisch konnte ich mich meistens gut verständigen, aber bei kleineren Geschäften oder wenn jemand schnell Französisch gesprochen hat, habe ich manchmal einfach nicht verstanden, was die Person von mir wollte. Am Anfang habe ich dann oft einfach gelächelt und gehofft, dass es passt.\n Gleichzeitig habe ich aber relativ schnell Leute kennengelernt. In der Einführungswoche bin ich über eine internationale Sportgruppe mit anderen Austauschstudierenden in Kontakt gekommen. Danach haben wir öfter gemeinsam gekocht oder Paris erkundet. Das gemeinsame Kochen war tatsächlich ziemlich wichtig, weil Essen gehen für mein Budget schnell teuer geworden wäre."
+    }
+  ]
+}
