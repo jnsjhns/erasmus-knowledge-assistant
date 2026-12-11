@@ -29,12 +29,12 @@ Welche Erfahrungen und Empfehlungen gibt es zu Französischkursen und Sprachvorb
 
 Q08
 kontakte zu locals
-Wie können Austauschstudierende Kontakte zu französischen bzw. lokalen Studierenden aufbauen?
+Wie können Austauschstudierende Kontakte zu locals aufbauen?
 Anmerkung: Bewusst umständliche Formulierung mit englischem Begriff „locals“, um die Robustheit des Systems gegenüber unüblichen Ausdrücken zu prüfen.
 
 Q09
-isep campus lage
-Wo liegen die ISEP-Campusse und welcher Campus ist für Austauschstudierende relevant?
+International Office Unterstützung
+Welche Unterstützung bietet das International Office oder die ISEP bei Problemen, und wo müssen Studierende sich selbst helfen?
 
 Q10
 notengebung bewertung
