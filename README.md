@@ -10,7 +10,7 @@ Developed as part of the WFP2 course at FH Campus Wien.
 - BM25 keyword search across interview answers and official information
 - Semantic search using multilingual sentence embeddings
 - BM25 returns up to 20 positive-scoring results by default
-- Evaluation on 14 test queries using a graded Silver Standard
+- Evaluation on 15 test queries using a graded, manually reviewed Reference Standard
 - Precision@10, Recall@10, MRR@10, and nDCG@10 metrics
 
 LLM-based answer generation is not implemented yet.
@@ -27,7 +27,8 @@ All people, interviews, and experiences in this project are synthetic. They do n
 - `data/processed/questions.json` — structured interview guide
 - `data/processed/official_info.json` — official information used by search
 - `data/evaluation/test_queries.json` — evaluation queries and information needs
-- `data/evaluation/silver_standard/` — relevance judgments for each query (`Q01.json` to `Q14.json`)
+- `data/evaluation/reference_standard/` — relevance judgments for each query (`Q01.json` to `Q15.json`), exported from the manual-review workbook
+- Each query file reports the number of judged documents (scores 1–5) and relevant documents (scores 3–5); results contain document IDs and relevance scores, not ranks
 - `data/evaluation/relevance_score.json` — relevance scale and threshold definitions
 
 ## Setup
@@ -102,7 +103,7 @@ python scripts/calculate_metrics.py
 
 The metric script reads the Top-20 files in `results/bm25/`, evaluates their first 10 results, and writes the report to `results/metrics/bm25_metrics.json`.
 
-Queries with no relevant Silver Standard judgments have undefined Recall. Their per-query Recall is stored as `null` and excluded from the mean Recall.
+Queries with no relevant Reference Standard judgments have undefined Recall. Their per-query Recall is stored as `null` and excluded from the mean Recall.
 
 ## Project Structure
 
@@ -112,7 +113,7 @@ Queries with no relevant Silver Standard judgments have undefined Recall. Their 
 │   ├── raw/
 │   ├── processed/
 │   └── evaluation/
-│       ├── silver_standard/
+│       ├── reference_standard/
 │       ├── relevance_score.json
 │       └── test_queries.json
 │

@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-SILVER_STANDARD_DIR = ROOT / "data" / "evaluation" / "silver_standard"
+REFERENCE_STANDARD_DIR = ROOT / "data" / "evaluation" / "reference_standard"
 BM25_RESULTS_DIR = ROOT / "results" / "bm25"
 METRICS_FILE = ROOT / "results" / "metrics" / "bm25_metrics.json"
 
@@ -41,15 +41,15 @@ def get_document_ids(search_result: dict) -> list[str]:
     ]
 
 
-def calculate_metrics(silver_standard: dict, bm25_result: dict) -> dict:
+def calculate_metrics(reference_standard: dict, bm25_result: dict) -> dict:
     """
-    Compare a BM25 top-K ranking with a query's Silver Standard.
-    Documents not listed in the Silver Standard implicitly receive
+    Compare a BM25 top-K ranking with a query's Reference Standard.
+    Documents not listed in the Reference Standard implicitly receive
     a relevance score of 0.
     """
     judgments = {
         item["document_id"]: item["relevance_score"]
-        for item in silver_standard.get("results", [])
+        for item in reference_standard.get("results", [])
     }
 
     retrieved_document_ids = get_document_ids(bm25_result)
@@ -73,8 +73,8 @@ def calculate_metrics(silver_standard: dict, bm25_result: dict) -> dict:
 
     if not relevant_document_ids:
         return {
-            "query_id": silver_standard["query_id"],
-            "query": silver_standard["query"],
+            "query_id": reference_standard["query_id"],
+            "query": reference_standard["query"],
             "evaluation_status": "excluded_no_relevant_judgments",
             "num_retrieved": len(retrieved_document_ids),
             "num_relevant_in_corpus": 0,
@@ -146,8 +146,8 @@ def calculate_metrics(silver_standard: dict, bm25_result: dict) -> dict:
     )
 
     return {
-        "query_id": silver_standard["query_id"],
-        "query": silver_standard["query"],
+        "query_id": reference_standard["query_id"],
+        "query": reference_standard["query"],
         "evaluation_status": "included",
         "num_retrieved": len(retrieved_document_ids),
         "num_relevant_in_corpus": len(relevant_document_ids),
@@ -164,9 +164,9 @@ def calculate_metrics(silver_standard: dict, bm25_result: dict) -> dict:
 
 
 def main():
-    if not SILVER_STANDARD_DIR.exists():
+    if not REFERENCE_STANDARD_DIR.exists():
         raise FileNotFoundError(
-            f"Silver Standard directory not found: {SILVER_STANDARD_DIR}"
+            f"Reference Standard directory not found: {REFERENCE_STANDARD_DIR}"
         )
 
     if not BM25_RESULTS_DIR.exists():
@@ -174,19 +174,19 @@ def main():
             f"BM25 results directory not found: {BM25_RESULTS_DIR}"
         )
 
-    silver_files = sorted(SILVER_STANDARD_DIR.glob("Q*.json"))
+    reference_files = sorted(REFERENCE_STANDARD_DIR.glob("Q*.json"))
 
-    if not silver_files:
+    if not reference_files:
         raise FileNotFoundError(
-            f"No Silver Standard files found in {SILVER_STANDARD_DIR}."
+            f"No Reference Standard files found in {REFERENCE_STANDARD_DIR}."
         )
 
     all_metrics = []
     missing_bm25_results = []
 
-    for silver_file in silver_files:
-        silver_standard = load_json(silver_file)
-        query_id = silver_standard["query_id"]
+    for reference_file in reference_files:
+        reference_standard = load_json(reference_file)
+        query_id = reference_standard["query_id"]
 
         # Q01 -> bm25_q01_top20.json
         bm25_file = BM25_RESULTS_DIR / f"bm25_{query_id.lower()}_top20.json"
@@ -198,13 +198,13 @@ def main():
 
         bm25_result = load_json(bm25_file)
 
-        metrics = calculate_metrics(silver_standard, bm25_result)
+        metrics = calculate_metrics(reference_standard, bm25_result)
         all_metrics.append(metrics)
 
         if metrics["evaluation_status"] != "included":
             print(
                 f"{query_id}: excluded "
-                "(no relevant Silver Standard judgments)"
+                "(no relevant Reference Standard judgments)"
             )
             continue
 
@@ -223,7 +223,7 @@ def main():
 
     if not all_metrics:
         raise ValueError(
-            "No BM25 results could be evaluated against the Silver Standard."
+            "No BM25 results could be evaluated against the Reference Standard."
         )
 
     evaluated_metrics = [
@@ -233,7 +233,7 @@ def main():
 
     if not evaluated_metrics:
         raise ValueError(
-            "No queries have relevant Silver Standard judgments."
+            "No queries have relevant Reference Standard judgments."
         )
 
     mean_ndcg_at_10 = sum(

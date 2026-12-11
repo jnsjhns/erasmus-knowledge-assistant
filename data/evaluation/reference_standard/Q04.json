@@ -1,0 +1,46 @@
+{
+  "query_id": "Q04",
+  "query": "erasmus förderung",
+  "information_need": "Welche Erasmus-Förderung gibt es und wie hoch kann sie sein?",
+  "num_judged_documents": 9,
+  "relevant_score_threshold": 3,
+  "num_relevant_documents": 1,
+  "results": [
+    {
+      "document_id": "OFF_08",
+      "relevance_score": 5
+    },
+    {
+      "document_id": "p15_q10",
+      "relevance_score": 2
+    },
+    {
+      "document_id": "p01_q6",
+      "relevance_score": 1
+    },
+    {
+      "document_id": "p09_q6",
+      "relevance_score": 1
+    },
+    {
+      "document_id": "p09_q9",
+      "relevance_score": 1
+    },
+    {
+      "document_id": "p13_q2",
+      "relevance_score": 1
+    },
+    {
+      "document_id": "p15_q6",
+      "relevance_score": 1
+    },
+    {
+      "document_id": "p15_q9_1",
+      "relevance_score": 1
+    },
+    {
+      "document_id": "OFF_11",
+      "relevance_score": 1
+    }
+  ]
+}

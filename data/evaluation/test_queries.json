@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "created": "2026-10-10",
+  "version": "3.0",
+  "created": "2026-12-11",
   "test_queries": [
     {
       "query_id": "Q01",
@@ -44,8 +44,8 @@
     },
     {
       "query_id": "Q09",
-      "query": "isep campus lage",
-      "information_need": "Wo liegen die ISEP-Campusse und welcher Campus ist für Austauschstudierende relevant?"
+      "query": "international office unterstützung",
+      "information_need": "Welche Unterstützung bietet das International Office oder die ISEP bei Problemen, und wo müssen Studierende sich selbst helfen?"
     },
     {
       "query_id": "Q10",
@@ -64,13 +64,18 @@
     },
     {
       "query_id": "Q13",
-      "query": "monatliche ausgaben paris",
-      "information_need": "Wie hoch sind die monatlichen Ausgaben für Austauschstudierende in Paris und wie können sie ihr Budget planen?"
+      "query": "nach paris ohne französisch",
+      "information_need": "Wie kommen Austauschstudierende in Paris ohne Französischkenntnisse zurecht?"
     },
     {
       "query_id": "Q14",
       "query": "wenig geld paris erleben",
       "information_need": "Ich habe während meines Erasmus-Semesters wenig Geld zur Verfügung, möchte Paris aber trotzdem erleben. Welche Erfahrungen und Strategien helfen dabei?"
+    },
+    {
+      "query_id": "Q15",
+      "query": "wohnung kosten paris",
+      "information_need": "Wie viel kostet das Wohnnen und Leben in Paris für Austauschstudierede?"
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "query_id": "Q11",
+  "query": "krankenversicherung in paris",
+  "information_need": "Wie ist man als Austauschstudierende in Paris krankenversichert?",
+  "num_judged_documents": 4,
+  "relevant_score_threshold": 3,
+  "num_relevant_documents": 0,
+  "results": [
+    {
+      "document_id": "p12_q2",
+      "relevance_score": 2
+    },
+    {
+      "document_id": "p01_q3",
+      "relevance_score": 1
+    },
+    {
+      "document_id": "p04_q2",
+      "relevance_score": 1
+    },
+    {
+      "document_id": "p13_q2",
+      "relevance_score": 1
+    }
+  ]
+}

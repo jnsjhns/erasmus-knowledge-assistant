@@ -33,7 +33,7 @@ Wie können Austauschstudierende Kontakte zu locals aufbauen?
 Anmerkung: Bewusst umständliche Formulierung mit englischem Begriff „locals“, um die Robustheit des Systems gegenüber unüblichen Ausdrücken zu prüfen.
 
 Q09
-International Office Unterstützung
+international office unterstützung
 Welche Unterstützung bietet das International Office oder die ISEP bei Problemen, und wo müssen Studierende sich selbst helfen?
 
 Q10
