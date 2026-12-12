@@ -6,11 +6,8 @@ from pathlib import Path
 from nltk.corpus import stopwords
 from rank_bm25 import BM25Okapi
 
+from search_data import load_documents
 
-ROOT = Path(__file__).resolve().parents[1]
-
-INTERVIEWS_FILE = ROOT / "data" / "processed" / "interviews.json"
-OFFICIAL_FILE = ROOT / "data" / "processed" / "official_info.json"
 STOPWORDS = set(stopwords.words("german"))
 
 
@@ -20,49 +17,6 @@ def tokenize(text):
         for token in re.findall(r"[a-zäöüß0-9]+", text.lower())
         if token not in STOPWORDS
     ]
-
-
-def load_documents():
-    documents = []
-
-    if not INTERVIEWS_FILE.exists():
-        raise FileNotFoundError(f"Interviews nicht gefunden: {INTERVIEWS_FILE}")
-
-    if not OFFICIAL_FILE.exists():
-        raise FileNotFoundError(f"Offizielle Informationen nicht gefunden: {OFFICIAL_FILE}")
-
-    interviews = json.loads(
-        INTERVIEWS_FILE.read_text(encoding="utf-8")
-    )["interviews"]
-
-    for interview in interviews:
-        for answer in interview["answers"]:
-            documents.append({
-                "source_type": "interview",
-                "document_id": answer["answer_id"],
-                "interview_id": interview["interview_id"],
-                "persona_id": interview["persona_id"],
-                "question_id": answer["question_id"],
-                "answer_id": answer["answer_id"],
-                "topic": "",
-                "text": answer["text"]
-            })
-
-    official = json.loads(
-        OFFICIAL_FILE.read_text(encoding="utf-8")
-    )["official_information"]
-
-    for fact in official:
-        documents.append({
-            "source_type": fact["source_type"],
-            "document_id": fact["fact_id"],
-            "fact_id": fact["fact_id"],
-            "source": fact["source"],
-            "topic": fact["topic"],
-            "text": fact["text"]
-        })
-
-    return documents
 
 
 def search(query, documents, top_k=20):
