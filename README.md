@@ -48,6 +48,7 @@ source .venv/Scripts/activate
 source .venv/bin/activate
 
 python -m pip install -r requirements.txt
+python -m nltk.downloader stopwords
 ```
 
 ## Build and Check the Dataset
@@ -61,16 +62,16 @@ python scripts/check_interviews.py
 
 ## BM25 Search
 
-Run a single query. The default is up to 20 positive-scoring results; `--top-k` can override the limit.
+Run a single question. The default is up to 20 positive-scoring results; `--top-k` can override the limit.
 
 ```bash
-python scripts/bm25_search.py "wohnung kosten paris" --json
+python scripts/bm25_search.py "Wie viel kostet das Wohnen und Leben in Paris für Austauschstudierende?" --json
 ```
 
-Save a query result to a JSON file:
+Save the results to a JSON file:
 
 ```bash
-python scripts/bm25_search.py "wohnung kosten paris" --top-k 20 --output results/wohnung_kosten.json
+python scripts/bm25_search.py "Wie viel kostet das Wohnen und Leben in Paris für Austauschstudierende?" --top-k 20 --output results/wohnung_kosten.json
 ```
 
 Generate BM25 results for all evaluation queries:
@@ -80,6 +81,7 @@ python scripts/generate_bm25_results.py
 ```
 
 This writes up to 20 positive-scoring results per query to `results/bm25/` as `bm25_q01_top20.json`, `bm25_q02_top20.json`, and so on.
+BM25 uses each query's full `information_need` question and NLTK's standard German stopword list on questions and documents; no source boost is applied.
 
 ## Semantic Search
 

@@ -3,6 +3,7 @@ import json
 import re
 from pathlib import Path
 
+from nltk.corpus import stopwords
 from rank_bm25 import BM25Okapi
 
 
@@ -10,20 +11,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 INTERVIEWS_FILE = ROOT / "data" / "processed" / "interviews.json"
 OFFICIAL_FILE = ROOT / "data" / "processed" / "official_info.json"
-
-
-STOPWORDS = {
-    "der", "die", "das", "und", "oder", "aber", "ein", "eine", "einen",
-    "einem", "einer", "ich", "du", "er", "sie", "es", "wir", "ihr",
-    "ist", "sind", "war", "waren", "hat", "haben", "wird", "werden",
-    "mit", "von", "zu", "zum", "zur", "im", "in", "am", "an", "auf",
-    "für", "nicht", "auch", "wie", "was", "wenn", "dann", "sich"
-}
+STOPWORDS = set(stopwords.words("german"))
 
 
 def tokenize(text):
-    tokens = re.findall(r"[a-zäöüß0-9]+", text.lower())
-    return [token for token in tokens if token not in STOPWORDS]
+    return [
+        token
+        for token in re.findall(r"[a-zäöüß0-9]+", text.lower())
+        if token not in STOPWORDS
+    ]
 
 
 def load_documents():
@@ -69,7 +65,7 @@ def load_documents():
     return documents
 
 
-def search(query, documents, top_k=20, official_boost=True):
+def search(query, documents, top_k=20):
     tokenized_corpus = [
         tokenize(document["text"])
         for document in documents
@@ -84,43 +80,27 @@ def search(query, documents, top_k=20, official_boost=True):
 
     scores = bm25.get_scores(tokenized_query)
 
-    def get_boost(document):
-        if official_boost and document["source_type"] == "official":
-            return 1.2
-        return 1.0
+    ranked = sorted(
+        (
+            (float(score), document)
+            for score, document in zip(scores, documents)
+            if score > 0
+        ),
+        key=lambda item: item[0],
+        reverse=True,
+    )
 
-    ranked = []
-
-    for score, document in zip(scores, documents):
-        final_score = float(score) * get_boost(document)
-
-        if final_score <= 0:
-            continue
-
-        ranked.append({
-            "document": document,
-            "base_score": float(score),
-            "score": final_score
-        })
-
-    ranked.sort(key=lambda item: item["score"], reverse=True)
-
-    results = []
-
-    for rank, item in enumerate(ranked[:top_k], start=1):
-        document = item["document"]
-
-        results.append({
+    return [
+        {
             "rank": rank,
-            "score": round(item["score"], 4),
-            "base_score": round(item["base_score"], 4),
+            "score": round(score, 4),
             "document_id": document["document_id"],
             "source_type": document["source_type"],
             "topic": document.get("topic", ""),
             "text": document["text"]
-        })
-
-    return results
+        }
+        for rank, (score, document) in enumerate(ranked[:top_k], start=1)
+    ]
 
 
 def print_human_results(query, results):
@@ -162,15 +142,9 @@ def main():
         help="Ergebnis als JSON ausgeben"
     )
     parser.add_argument(
-        "--no-official-boost",
-        action="store_true",
-        help="Offizielle Dokumente nicht zusätzlich gewichten",
-    )
-
-    parser.add_argument(
-    "--output",
-    type=Path,
-    help="Pfad zur JSON-Ausgabedatei"
+        "--output",
+        type=Path,
+        help="Pfad zur JSON-Ausgabedatei"
     )
 
     args = parser.parse_args()
@@ -180,14 +154,12 @@ def main():
         args.query,
         documents,
         top_k=args.top_k,
-        official_boost=not args.no_official_boost,
     )
 
     if args.json or args.output:
         result = {
             "query": args.query,
             "top_k": args.top_k,
-            "official_boost": not args.no_official_boost,
             "results": results
         }
 
