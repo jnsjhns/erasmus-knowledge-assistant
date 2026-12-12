@@ -1,0 +1,212 @@
+{
+  "query_id": "Q15",
+  "query": "Wie viel kostet das Wohnnen und Leben in Paris für Austauschstudierede?",
+  "information_need": "Wie viel kostet das Wohnnen und Leben in Paris für Austauschstudierede?",
+  "retriever": "bm25",
+  "run_id": "chunk100_overlap20",
+  "chunk_size_tokens": 100,
+  "overlap_tokens": 20,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 5.4216,
+      "document_id": "p03_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne in einer 3er-WG in Belleville, im 20. Arrondissement, mit einer Französin und einem Spanier. Das ist echt nett, lebendig, viel los abends. Mein Zimmer kostet 1.050 Euro warm, das ist schon happig, aber für Paris wohl nicht ungewöhnlich. Insgesamt habe ich ca. 2.100 Euro im Monat zur Verfügung, durch das Werkstudentengehalt und den Erasmus-Zuschuss. Dadurch ist es bei mir komfortabel, ich muss nicht jeden Euro umdrehen. Wenn ich nur vom Zuschuss leben müsste, wäre es dagegen ziemlich eng, das sieht man bei anderen hier. Ich fahre viel Rad und Métro, Essen und Cafés gehen schnell ins Geld, aber das ist mir egal. Meine Sorge ist eher der Winter, die Altbauwohnung ist bestimmt schlecht isoliert, mal sehen, wie kalt es wird.",
+      "matched_chunk": "Ich wohne in einer 3er-WG in Belleville, im 20. Arrondissement, mit einer Französin und einem Spanier. Das ist echt nett, lebendig, viel los abends. Mein Zimmer kostet 1.050 Euro warm, das ist schon happig, aber für Paris wohl nicht ungewöhnlich. Insgesamt habe ich ca. 2.100 Euro im Monat zur Verfügung, durch das Werkstudentengehalt und den Erasmus-Zuschuss. Dadurch ist es bei mir",
+      "chunk_id": "p03_q6_0"
+    },
+    {
+      "rank": 2,
+      "score": 5.1138,
+      "document_id": "p04_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "matched_chunk": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während",
+      "chunk_id": "p04_q1_0"
+    },
+    {
+      "rank": 3,
+      "score": 4.7921,
+      "document_id": "p05_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Kontakte zu anderen Studierenden waren eigentlich kein Problem. Über die ISEP gab es Welcome-Events, und dann haben sich schnell WhatsApp-Gruppen gebildet. Ich bin auch relativ aktiv, was angeht – hab mich bei ein paar studentischen Initiativen gemeldet und bin öfter mit Leuten was trinken oder essen gegangen.\n Was das Leben in Paris angeht: Ich nutze die Stadt ziemlich viel. Metro und Fahrrad sind meine Hauptverkehrsmittel. Am Wochenende sind wir oft in verschiedene Viertel gefahren, haben Märkte besucht oder sind einfach durch die Stadt gelaufen. So lernt man Paris am besten kennen, finde ich.",
+      "matched_chunk": "Kontakte zu anderen Studierenden waren eigentlich kein Problem. Über die ISEP gab es Welcome-Events, und dann haben sich schnell WhatsApp-Gruppen gebildet. Ich bin auch relativ aktiv, was angeht – hab mich bei ein paar studentischen Initiativen gemeldet und bin öfter mit Leuten was trinken oder essen gegangen.\n Was das Leben in Paris angeht: Ich nutze die Stadt ziemlich viel. Metro und Fahrrad sind meine Hauptverkehrsmittel. Am Wochenende sind wir",
+      "chunk_id": "p05_q7_0"
+    },
+    {
+      "rank": 4,
+      "score": 4.7921,
+      "document_id": "p06_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Florentin, 22, und studiere Informatik im Bachelor an einer Uni in Schweden. Ich war im fünften Semester, als ich nach Paris gegangen bin. Ich bin in Frankreich geboren und mit zwölf nach Schweden gezogen. Französisch ist also meine Muttersprache, aber Frankreich kannte ich eigentlich nur aus meiner Kindheit und aus Ferien. Ich wollte wieder länger dort leben und gleichzeitig technisch was lernen. Die ISEP hatte genau die Kurse, die mich interessiert haben, vor allem Machine Learning.",
+      "matched_chunk": "Ich bin Florentin, 22, und studiere Informatik im Bachelor an einer Uni in Schweden. Ich war im fünften Semester, als ich nach Paris gegangen bin. Ich bin in Frankreich geboren und mit zwölf nach Schweden gezogen. Französisch ist also meine Muttersprache, aber Frankreich kannte ich eigentlich nur aus meiner Kindheit und aus Ferien. Ich wollte wieder länger dort leben und gleichzeitig technisch was lernen. Die ISEP hatte genau die Kurse, die mich interessiert haben, vor allem Machine Learning",
+      "chunk_id": "p06_q1_0"
+    },
+    {
+      "rank": 5,
+      "score": 4.7244,
+      "document_id": "p10_q3",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die ersten Tage waren aufregend, weil gleichzeitig die neue Stadt, die ISEP und das Leben bei der Gastfamilie neu waren. Durch das Wohnen bei einer französischen Familie hatte ich von Anfang an mehr Kontakt mit der französischen Sprache und dem Alltag. Gleichzeitig hatte ich dadurch etwas weniger Privatsphäre als in einer eigenen Wohnung. Für die Orientierung in Paris habe ich hauptsächlich Metro und Bus genutzt und mich am Anfang auch an anderen Erasmus-Studierenden orientiert.",
+      "matched_chunk": "Die ersten Tage waren aufregend, weil gleichzeitig die neue Stadt, die ISEP und das Leben bei der Gastfamilie neu waren. Durch das Wohnen bei einer französischen Familie hatte ich von Anfang an mehr Kontakt mit der französischen Sprache und dem Alltag. Gleichzeitig hatte ich dadurch etwas weniger Privatsphäre als in einer eigenen Wohnung. Für die Orientierung in Paris habe ich hauptsächlich Metro und Bus genutzt und mich am Anfang auch an anderen Erasmus-Studierenden orientiert.",
+      "chunk_id": "p10_q3_0"
+    },
+    {
+      "rank": 6,
+      "score": 4.5321,
+      "document_id": "p12_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ja, gerne. Ich heiße Luis, bin 22 Jahre alt und komme aus Kroatien. Ich studiere im fünften Bachelorsemester Software Engineering an der Algebra Bernays University in Zagreb. Ich wollte schon länger einmal für längere Zeit ins Ausland und nicht nur für ein paar Wochen verreisen. Ich wollte auch selbstständiger werden und einmal in einer größeren Stadt leben.\n Paris hat mich natürlich wegen der Stadt selbst interessiert, aber ich wollte auch sehen, wie ein eher praxisorientiertes Informatikstudium in Frankreich im Vergleich zu meinem Studium in Zagreb ist. Außerdem wollte ich mein Französisch verbessern. Ich hatte vor der Anreise allerdings erst ungefähr A1 und wusste schon, dass das wahrscheinlich nicht ganz einfach werden würde.",
+      "matched_chunk": "Ja, gerne. Ich heiße Luis, bin 22 Jahre alt und komme aus Kroatien. Ich studiere im fünften Bachelorsemester Software Engineering an der Algebra Bernays University in Zagreb. Ich wollte schon länger einmal für längere Zeit ins Ausland und nicht nur für ein paar Wochen verreisen. Ich wollte auch selbstständiger werden und einmal in einer größeren Stadt leben.\n Paris hat mich natürlich wegen der Stadt selbst interessiert, aber ich wollte auch sehen, wie ein eher praxis",
+      "chunk_id": "p12_q1_0"
+    },
+    {
+      "rank": 7,
+      "score": 4.2764,
+      "document_id": "p01_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am schwierigsten finde ich die Kombination aus Studium und Verwaltung. Beides wäre für sich wahrscheinlich gut machbar. Aber wenn mehrere Abgaben anstehen und dann noch eine Rückfrage zum Wohngeld kommt, für die ich wieder Unterlagen zusammensuchen muss, wird es irgendwann zu viel.\n Beim Studium setze ich mich auch selbst unter Druck. Ich möchte die Leistungen rechtzeitig abschließen, weil ich die Nachweise für die Bildungskarenz brauche. Dadurch fällt es mir schwer, bei einer Gruppenaufgabe einfach zu sagen: Wird schon irgendwie.\n Wenn andere später anfangen möchten, denke ich sofort darüber nach, was alles schiefgehen könnte. Ich versuche, das sachlich anzusprechen. Aber innerlich bin ich nicht immer so gelassen, wie ich vielleicht wirke.\n Bei der CAF war eher das Warten schwierig. Man reicht etwas ein und weiß dann längere Zeit nicht, ob es passt oder ob noch etwas fehlt. Mit begrenztem Französisch nachzufragen kostet zusätzlich Überwindung.\n Dass ich älter bin als viele andere, spielt da manchmal mit hinein. Ich habe andere Verpflichtungen und denke vielleicht stärker an die Folgen, wenn etwas nicht klappt. Das heißt aber nicht, dass die jüngeren Studierenden grundsätzlich sorglos sind. Manche arbeiten sehr zuverlässig. Es hängt schon von den einzelnen Personen ab.",
+      "matched_chunk": "Warten schwierig. Man reicht etwas ein und weiß dann längere Zeit nicht, ob es passt oder ob noch etwas fehlt. Mit begrenztem Französisch nachzufragen kostet zusätzlich Überwindung.\n Dass ich älter bin als viele andere, spielt da manchmal mit hinein. Ich habe andere Verpflichtungen und denke vielleicht stärker an die Folgen, wenn etwas nicht klappt. Das heißt aber nicht, dass die jüngeren Studierenden grundsätzlich sorglos sind. Manche arbeiten sehr zuverlässig. Es hängt",
+      "chunk_id": "p01_q8_2"
+    },
+    {
+      "rank": 8,
+      "score": 4.0412,
+      "document_id": "p02_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne in einem Einzelzimmer in der Maison de l’Inde, in der Cité Universitaire. Das kostet mich 465 Euro im Monat. Für mein Budget passt das ziemlich gut. Vor allem musste ich nicht wochenlang Wohnungen suchen oder erst mal irgendwo auf einem Sofa schlafen. Das Zimmer ist eher schlicht, aber ich habe meinen eigenen Rückzugsort. Tür zu, Kopfhörer auf, arbeiten – das brauche ich schon manchmal.\n Die Küche teile ich mit anderen. Das ist nett, weil man Leute trifft, aber natürlich auch gelegentlich nervig. Du willst schnell kochen und erst mal steht noch schmutziges Geschirr herum. Ich sage dann schon etwas, wenn jemand direkt danebensteht. Ich habe keine Lust, kommentarlos für andere sauber zu machen. Insgesamt fühle ich mich dort aber wohl. Es ist nicht nur ein Ort, an dem ich schlafe.\n Ich habe ungefähr 1.200 Euro im Monat zur Verfügung, durch Unterstützung von meinen Eltern und den Erasmus-Zuschuss. Nach der Miete bleiben also etwa 735 Euro für Essen, Verkehr, Ausgehen und den ganzen Kleinkram. Bisher komme ich damit hin. Aber ich muss schon ein bisschen aufpassen, gerade weil ich am Anfang dauernd unterwegs war.\n Was sich summiert, sind bei mir weniger die Einkäufe als diese spontanen Sachen: Nach dem Kurs noch etwas essen, abends ein paar Getränke, unterwegs einen Kaffee. Einzeln denkst du: Ach, geht schon. Dann schaust du aufs Konto und denkst: Moment, wofür eigentlich? Ich habe deshalb angefangen, häufiger selbst zu kochen und nicht jedes Mal mitzugehen, wenn jemand Essen bestellt.\n Beim Essen bin ich allerdings etwas empfindlich. Ich kaufe lieber vernünftige Zutaten und koche etwas Einfaches, als irgendeine traurige Fertigpasta zu essen. Meine Familie würde mich dafür wahrscheinlich auslachen, aber nach ein paar Wochen habe ich schon angefangen, das Essen zu Hause zu vermissen. Nicht so, dass ich deshalb zurückwill. Nur: Manchmal will ich einfach genau das essen, was ich kenne, und nicht wieder überlegen, wo ich es bekomme.",
+      "matched_chunk": "Ich wohne in einem Einzelzimmer in der Maison de l’Inde, in der Cité Universitaire. Das kostet mich 465 Euro im Monat. Für mein Budget passt das ziemlich gut. Vor allem musste ich nicht wochenlang Wohnungen suchen oder erst mal irgendwo auf einem Sofa schlafen. Das Zimmer ist eher schlicht, aber ich habe meinen eigenen Rückzugsort. Tür zu, Kopfhörer auf, arbeiten – das brauche ich schon manchmal.\n Die Küche teile ich mit anderen. Das ist",
+      "chunk_id": "p02_q6_0"
+    },
+    {
+      "rank": 9,
+      "score": 3.933,
+      "document_id": "p10_q2_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde empfehlen, die Aufgaben und Arbeitszeiten wirklich vor dem Einzug genau zu besprechen. Erasmus und Au-pair lassen sich gut kombinieren, aber beides kostet Zeit und Energie. Für mich ist vor allem die zeitliche Organisation eine Herausforderung, weil ISEP-Aufgaben, Prüfungen und Au-pair-Zeiten zusammenpassen müssen. Deshalb sollte man vorher klären, wie viele Stunden man arbeitet und ob genügend freie Zeit für das Studium bleibt.",
+      "matched_chunk": "Ich würde empfehlen, die Aufgaben und Arbeitszeiten wirklich vor dem Einzug genau zu besprechen. Erasmus und Au-pair lassen sich gut kombinieren, aber beides kostet Zeit und Energie. Für mich ist vor allem die zeitliche Organisation eine Herausforderung, weil ISEP-Aufgaben, Prüfungen und Au-pair-Zeiten zusammenpassen müssen. Deshalb sollte man vorher klären, wie viele Stunden man arbeitet und ob genügend freie Zeit für das Studium bleibt.",
+      "chunk_id": "p10_q2_1_0"
+    },
+    {
+      "rank": 10,
+      "score": 3.7214,
+      "document_id": "p03_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Sophie, 26, komme aus Deutschland und studiere im vierten Semester Informatik im Master an der HAW Hamburg. Ich bin zweisprachig aufgewachsen, also Deutsch und Slowakisch, und arbeite nebenbei remote als Softwareentwicklerin für eine Digitalagentur in Hamburg, 20 Stunden die Woche. Warum Paris? Ehrlich gesagt, ich war privat schon so oft im Urlaub dort und bin einfach komplett verliebt in die Stadt. Die ISEP war für mich sozusagen das organisatorische Ticket, um mal ein halbes Jahr legal, gefördert und ohne schlechtes Gewissen dort zu leben. Fachlich war das nicht der Hauptgrund, das gebe ich offen zu. Ich wollte den Einstieg ins Vollzeitleben noch ein bisschen rausschieben, der Vertrag bei der Agentur ist eh schon unterschrieben.",
+      "matched_chunk": "Urlaub dort und bin einfach komplett verliebt in die Stadt. Die ISEP war für mich sozusagen das organisatorische Ticket, um mal ein halbes Jahr legal, gefördert und ohne schlechtes Gewissen dort zu leben. Fachlich war das nicht der Hauptgrund, das gebe ich offen zu. Ich wollte den Einstieg ins Vollzeitleben noch ein bisschen rausschieben, der Vertrag bei der Agentur ist eh schon unterschrieben.",
+      "chunk_id": "p03_q1_1"
+    },
+    {
+      "rank": 11,
+      "score": 3.41,
+      "document_id": "p01_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Florian, 37 Jahre alt, ursprünglich aus Deutschland. Mittlerweile lebe ich in Wien und studiere an der FH Campus Wien Computer Science and Digital Communications, im fünften Semester. Ich bin also etwas später ins Informatikstudium eingestiegen. Vorher habe ich lange gearbeitet, und über die Bildungskarenz konnte ich diesen Wechsel dann angehen.\n Paris wollte ich schon bewusst. Einerseits wegen der Stadt, andererseits wegen der Kurse an der ISEP. Advanced Deep Learning und Distributed Programming haben mich besonders interessiert, und dass ich die auf Englisch machen konnte, war wichtig. Auf Französisch hätte ich mir das fachlich nicht zugetraut.\n Ich wollte auch einmal für längere Zeit in einer anderen Stadt leben, nicht nur ein Wochenende als Tourist. Museen, Architektur, einfach durch verschiedene Viertel gehen – das interessiert mich schon sehr. Dieses klassische Erasmus-Ding mit möglichst vielen Partys war jetzt nicht mein Hauptgrund. Aber ich wollte natürlich trotzdem Leute kennenlernen und nicht nur in meiner Wohnung sitzen.",
+      "matched_chunk": "bewusst. Einerseits wegen der Stadt, andererseits wegen der Kurse an der ISEP. Advanced Deep Learning und Distributed Programming haben mich besonders interessiert, und dass ich die auf Englisch machen konnte, war wichtig. Auf Französisch hätte ich mir das fachlich nicht zugetraut.\n Ich wollte auch einmal für längere Zeit in einer anderen Stadt leben, nicht nur ein Wochenende als Tourist. Museen, Architektur, einfach durch verschiedene Viertel gehen – das interessiert mich schon sehr. Dieses",
+      "chunk_id": "p01_q1_1"
+    },
+    {
+      "rank": 12,
+      "score": 3.2298,
+      "document_id": "p13_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Daria, 19 Jahre alt, komme aus Deutschland und studiere im dritten Semester Informatik an der HTW Berlin. Ich habe mich für das Erasmus-Semester an der ISEP entschieden, weil ich zum ersten Mal längere Zeit im Ausland leben wollte und die ISEP als technische Hochschule gut zu meinem Studium gepasst hat. Besonders interessant fand ich, dass ich dort technische Kurse auf Englisch belegen konnte. Ich wollte außerdem selbstständiger werden und meine Programmiererfahrung erweitern.",
+      "matched_chunk": "Ich bin Daria, 19 Jahre alt, komme aus Deutschland und studiere im dritten Semester Informatik an der HTW Berlin. Ich habe mich für das Erasmus-Semester an der ISEP entschieden, weil ich zum ersten Mal längere Zeit im Ausland leben wollte und die ISEP als technische Hochschule gut zu meinem Studium gepasst hat. Besonders interessant fand ich, dass ich dort technische Kurse auf Englisch belegen konnte. Ich wollte außerdem selbstständiger werden und meine Programmiererfahrung erweitern.",
+      "chunk_id": "p13_q1_0"
+    },
+    {
+      "rank": 13,
+      "score": 2.0657,
+      "document_id": "p04_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die ersten Kontakte habe ich hauptsächlich über andere Erasmus- und internationale Studierende gefunden. Am Anfang war das für mich einfacher, weil alle neu waren und niemand erwartet hat, dass man perfekt Englisch spricht.\n Ich habe versucht, bei Aktivitäten mitzumachen, auch wenn ich anfangs eher ruhig war. Besonders gut funktioniert hat es, regelmäßig mit denselben Leuten etwas zu unternehmen. Dadurch sind aus ersten Kontakten langsam Freundschaften entstanden.\n Paris selbst habe ich vor allem mit anderen Studierenden erkundet. Wir waren in verschiedenen Vierteln, Museen und Cafés und haben auch einfach Spaziergänge durch die Stadt gemacht. Dadurch habe ich Paris nach und nach eher als meinen Alltag und nicht mehr nur als touristische Stadt erlebt.",
+      "matched_chunk": "sind aus ersten Kontakten langsam Freundschaften entstanden.\n Paris selbst habe ich vor allem mit anderen Studierenden erkundet. Wir waren in verschiedenen Vierteln, Museen und Cafés und haben auch einfach Spaziergänge durch die Stadt gemacht. Dadurch habe ich Paris nach und nach eher als meinen Alltag und nicht mehr nur als touristische Stadt erlebt.",
+      "chunk_id": "p04_q7_1"
+    },
+    {
+      "rank": 14,
+      "score": 2.0482,
+      "document_id": "p07_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am meisten über das Wohnheim, weil dort viele internationale Leute wohnen. Man kommt in der Küche, im Garten oder bei Veranstaltungen ins Gespräch. An der ISEP lernt man andere Erasmus-Leute in den Kursen kennen. Ich habe auch ErasmusPlace entdeckt. Die organisieren Events und Reisen für Erasmus-Studierende. Das finde ich eine gute Idee, um neue Leute zu treffen und nicht nur in Paris zu hängen. Ich würde das jedem empfehlen, der Anschluss sucht und auch mal raus will.",
+      "matched_chunk": "treffen und nicht nur in Paris zu hängen. Ich würde das jedem empfehlen, der Anschluss sucht und auch mal raus will.",
+      "chunk_id": "p07_q7_1"
+    },
+    {
+      "rank": 15,
+      "score": 2.0421,
+      "document_id": "p01_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde zuerst sagen: Kümmert euch früh um die Unterkunft und fragt nicht nur auf den großen Wohnungsportalen. Bei mir hat es über persönliche Kontakte geklappt. Deshalb würde ich auch bei der Hochschule und im eigenen Umfeld nachfragen, selbst wenn man erst einmal denkt, dass dort wahrscheinlich niemand etwas weiß.\n Beim Budget würde ich vorsichtig rechnen. Geld, das beantragt ist, aber noch nicht ausgezahlt wurde, würde ich nicht für die nächste Miete einplanen. Mir hat dieser Puffer einiges an Stress erspart.\n Für das Studium: Klärt vorher möglichst genau, welche Kurse ihr anerkennen lassen könnt. Und sobald ihr vor Ort seid, schaut nach, ob der Stundenplan tatsächlich funktioniert. Mein Learning Agreement war abgestimmt, trotzdem gab es noch die Überschneidung bei den Laboren.\n Bei Gruppenprojekten lohnt es sich, am Anfang über Erwartungen zu sprechen. Ich hätte gern früh Klarheit darüber, wer was übernimmt und wie wir zusammenarbeiten. Gleichzeitig würde ich mir selbst sagen: Du musst nicht jede Kleinigkeit vorgeben, nur weil du schon Berufserfahrung hast.\n Und ein bisschen Französisch vor der Abreise würde ich auf jeden Fall wieder machen. Mein A1-Kurs hat nicht alle Probleme gelöst, aber ich musste wenigstens nicht bei jedem Einkauf komplett bei null anfangen.\n Was ich genauso machen würde: mir Zeit für die Stadt nehmen. Wenn ich nur zwischen Wohnung und Hochschule unterwegs wäre, hätte ich zwar meine Kurse in Paris absolviert, aber von Paris selbst ziemlich wenig mitbekommen.",
+      "matched_chunk": "würde ich auf jeden Fall wieder machen. Mein A1-Kurs hat nicht alle Probleme gelöst, aber ich musste wenigstens nicht bei jedem Einkauf komplett bei null anfangen.\n Was ich genauso machen würde: mir Zeit für die Stadt nehmen. Wenn ich nur zwischen Wohnung und Hochschule unterwegs wäre, hätte ich zwar meine Kurse in Paris absolviert, aber von Paris selbst ziemlich wenig mitbekommen.",
+      "chunk_id": "p01_q10_3"
+    },
+    {
+      "rank": 16,
+      "score": 2.0191,
+      "document_id": "OFF_10",
+      "source_type": "official",
+      "topic": "campus_location",
+      "text": "Die ISEP hat in der Region Paris zwei Campus: den Campus Notre-Dame-des-Champs im 6. Arrondissement von Paris und den Campus Notre-Dame-de-Lorette in Issy-les-Moulineaux. Austauschstudierende sollten vor der Ankunft prüfen, an welchem Campus ihre Kurse stattfinden.",
+      "matched_chunk": "Die ISEP hat in der Region Paris zwei Campus: den Campus Notre-Dame-des-Champs im 6. Arrondissement von Paris und den Campus Notre-Dame-de-Lorette in Issy-les-Moulineaux. Austauschstudierende sollten vor der Ankunft prüfen, an welchem Campus ihre Kurse stattfinden.",
+      "chunk_id": "OFF_10_0"
+    },
+    {
+      "rank": 17,
+      "score": 1.8714,
+      "document_id": "p08_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe in einer Studierendenresidenz gewohnt, in einem eigenen kleinen Zimmer mit Gemeinschaftsküche. Das war gut, weil ich nicht selbst auf Wohnungssuche in Paris hätte successfully durchhalten müssen – aber es war auch nicht besonders günstig. Paris ist einfach teuer, da kommt man nicht drum herum. Ich habe versucht, viel selbst zu kochen und beim Einkaufen auf Preise zu achten, aber spontan essen gehen oder so war für mein Budget kaum drin. Mit dem Abo für die Metro bin ich überall hingekommen, das war okay von den Kosten her. Ich würde sagen, man braucht wirklich ein realistisches Budget – Paris wird einen immer irgendwie einen Euro mehr kosten lassen, als man gedacht hat.",
+      "matched_chunk": "Ich habe in einer Studierendenresidenz gewohnt, in einem eigenen kleinen Zimmer mit Gemeinschaftsküche. Das war gut, weil ich nicht selbst auf Wohnungssuche in Paris hätte successfully durchhalten müssen – aber es war auch nicht besonders günstig. Paris ist einfach teuer, da kommt man nicht drum herum. Ich habe versucht, viel selbst zu kochen und beim Einkaufen auf Preise zu achten, aber spontan essen gehen oder so war für mein Budget kaum drin. Mit dem Abo für",
+      "chunk_id": "p08_q6_0"
+    },
+    {
+      "rank": 18,
+      "score": 1.8714,
+      "document_id": "p11_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Kontakte habe ich vor allem über die ISEP und andere Erasmus-Studierende gefunden. Ich bin ziemlich offen und spreche Leute einfach an, deshalb war das für mich nicht so schwierig.\n Wir haben gemeinsam Paris erkundet, waren etwas trinken oder haben uns auch einfach zwischen den Kursen getroffen. Ich mag, dass dort Leute aus verschiedenen Ländern zusammenkommen.\n Gleichzeitig wollte ich nicht nur in einer internationalen Erasmus-Blase bleiben, sondern auch den normalen Alltag in Paris erleben. Deshalb bin ich auch öfter allein unterwegs gewesen oder habe versucht, Dinge außerhalb der typischen Erasmus-Aktivitäten zu machen.",
+      "matched_chunk": "Kontakte habe ich vor allem über die ISEP und andere Erasmus-Studierende gefunden. Ich bin ziemlich offen und spreche Leute einfach an, deshalb war das für mich nicht so schwierig.\n Wir haben gemeinsam Paris erkundet, waren etwas trinken oder haben uns auch einfach zwischen den Kursen getroffen. Ich mag, dass dort Leute aus verschiedenen Ländern zusammenkommen.\n Gleichzeitig wollte ich nicht nur in einer internationalen Erasmus-Blase bleiben, sondern auch den normalen Alltag in Paris erleben. Deshalb bin",
+      "chunk_id": "p11_q7_0"
+    },
+    {
+      "rank": 19,
+      "score": 1.838,
+      "document_id": "p04_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei den fachlichen Problemen habe ich zunächst versucht, selbstständig Lösungen zu finden. Ich habe Vorlesungsunterlagen noch einmal durchgearbeitet, zusätzliche Quellen gesucht und KI genutzt, wenn mir ein Konzept oder ein Fachbegriff nicht klar war. Das hat meistens gut funktioniert, solange ich schon ungefähr verstanden hatte, worum es ging.\n Wenn ich organisatorische Fragen hatte, habe ich mich an das International Office der ISEP oder meine Erasmus-Koordinatorin in Sevilla gewandt. Anfangs habe ich manchmal zu allgemein gefragt und dadurch nicht die Antwort bekommen, die ich eigentlich gebraucht hätte. Später habe ich meine Fragen konkreter formuliert und möglichst direkt angegeben, welchen Kurs oder welches Dokument es betrifft.\n Gegen das Heimweh hat mir vor allem geholfen, regelmäßig mit meiner Familie zu telefonieren, aber gleichzeitig meinen Alltag in Paris nicht aufzugeben. Ich habe versucht, mich auch dann mit anderen zu verabreden, wenn ich eigentlich lieber zu Hause geblieben wäre.",
+      "matched_chunk": "meiner Familie zu telefonieren, aber gleichzeitig meinen Alltag in Paris nicht aufzugeben. Ich habe versucht, mich auch dann mit anderen zu verabreden, wenn ich eigentlich lieber zu Hause geblieben wäre.",
+      "chunk_id": "p04_q9_2"
+    },
+    {
+      "rank": 20,
+      "score": 1.8331,
+      "document_id": "p12_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am schwierigsten war für mich wahrscheinlich die Kombination aus dem begrenzten Budget und den hohen Kosten in Paris. Die Miete hat schon einen großen Teil meines Geldes verbraucht. Gleichzeitig wollte ich natürlich nicht nur studieren und in der Wohnung sitzen. Ich wollte Paris auch wirklich erleben.\n Französisch war ebenfalls manchmal ein Problem, besonders bei Behörden oder mit Vermietern. Wenn jemand nicht gut Englisch gesprochen hat, war ich teilweise ziemlich aufgeschmissen.\n Und dann war da noch die Sache mit dem Studium. Ich hatte erwartet, dass ich fachlich stärker gefordert werde. Als ich gemerkt habe, dass manche Kurse für mich eher einfach sind, war ich zuerst etwas enttäuscht. Irgendwann habe ich versucht, das nicht mehr als großes Problem zu sehen und einfach das mitzunehmen, was für mich interessant ist.",
+      "matched_chunk": "Am schwierigsten war für mich wahrscheinlich die Kombination aus dem begrenzten Budget und den hohen Kosten in Paris. Die Miete hat schon einen großen Teil meines Geldes verbraucht. Gleichzeitig wollte ich natürlich nicht nur studieren und in der Wohnung sitzen. Ich wollte Paris auch wirklich erleben.\n Französisch war ebenfalls manchmal ein Problem, besonders bei Behörden oder mit Vermietern. Wenn jemand nicht gut Englisch gesprochen hat, war ich teilweise ziemlich aufgeschmissen.\n Und dann war da",
+      "chunk_id": "p12_q8_0"
+    }
+  ]
+}

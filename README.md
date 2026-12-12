@@ -99,6 +99,14 @@ python scripts/generate_semantic_results.py
 
 Both generators use the same chunk size, overlap, and run directory. For example, run each with `--chunk-size 80 --overlap 20 --run-id chunks80` to compare them without overwriting another configuration. Chunk hits are grouped by their original document ID before evaluation.
 
+Compare the embeddings of two text chunks with the same model used by semantic search:
+
+```bash
+python scripts/compare_embeddings.py "Erster Chunk" "Zweiter Chunk"
+```
+
+The script reports cosine similarity. Add `--show-vectors` to print both full embedding vectors, or omit both text arguments to enter the chunks when prompted.
+
 ## Evaluation
 
 The relevance judgments use scores from 0 to 5. Scores of 3 or higher count as relevant for Precision, Recall, and MRR. nDCG uses the graded scores.

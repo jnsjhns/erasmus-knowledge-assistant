@@ -1,0 +1,212 @@
+{
+  "query_id": "Q06",
+  "query": "Welche Schwierigkeiten gibt es bei der Wohnungssuche und was hilft dabei?",
+  "information_need": "Welche Schwierigkeiten gibt es bei der Wohnungssuche und was hilft dabei?",
+  "retriever": "bm25",
+  "run_id": "chunk100_overlap20",
+  "chunk_size_tokens": 100,
+  "overlap_tokens": 20,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 6.0502,
+      "document_id": "p04_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde mich sehr früh um die Unterkunft und die wichtigsten Dokumente kümmern. Gerade bei der Unterkunft würde ich nicht darauf warten, dass sich kurz vor der Abreise noch etwas ergibt. Wenn das Budget begrenzt ist, würde ich CROUS auf jeden Fall als Möglichkeit prüfen.\n Bei der Kurswahl würde ich nicht nur darauf achten, ob ein Kurs interessant klingt, sondern vorher klären, ob er wirklich zur eigenen Studienrichtung passt und anerkannt wird. Dabei würde ich mir wichtige Informationen schriftlich bestätigen lassen.\n Für das Studium würde ich außerdem von Anfang an zusätzliche Zeit für die sprachliche Vorbereitung einplanen. Auch wenn man auf Englisch grundsätzlich gut zurechtkommt, sind technische Fachbegriffe noch einmal etwas anderes.\n Und beim sozialen Teil würde ich nicht darauf warten, dass man automatisch Anschluss findet. Gerade wenn man eher zurückhaltend ist, hilft es, regelmäßig an Aktivitäten teilzunehmen und Kontakte aktiv weiterzuführen. Nach ein paar Wochen wird vieles deutlich einfacher.",
+      "matched_chunk": "Studienrichtung passt und anerkannt wird. Dabei würde ich mir wichtige Informationen schriftlich bestätigen lassen.\n Für das Studium würde ich außerdem von Anfang an zusätzliche Zeit für die sprachliche Vorbereitung einplanen. Auch wenn man auf Englisch grundsätzlich gut zurechtkommt, sind technische Fachbegriffe noch einmal etwas anderes.\n Und beim sozialen Teil würde ich nicht darauf warten, dass man automatisch Anschluss findet. Gerade wenn man eher zurückhaltend ist, hilft es, regelmäßig an Aktivitäten teilzunehmen und Kontakte aktiv weiterzuführen. Nach ein",
+      "chunk_id": "p04_q10_1"
+    },
+    {
+      "rank": 2,
+      "score": 5.6602,
+      "document_id": "p14_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe Distributed Systems, Cloud Architecture, Machine Learning und den französischsprachigen Kurs „Sécurité des Réseaux et Cryptographie“ gewählt. Besonders beim Sicherheitskurs habe ich vorher genau auf die Inhalte geschaut, nicht nur auf den Titel. Die geplanten 30 ECTS habe ich mit der zuständigen Person an der KTH im Learning Agreement abgestimmt. Die Einschreibung ging bei mir ohne größere Schwierigkeiten. Die endgültige Anerkennung kann ich noch nicht beurteilen, das Semester läuft ja noch. Für mich war wichtig, die Zustimmung vorher schriftlich zu haben und die Modulbeschreibungen aufzubewahren. Ich möchte nachher nicht darüber diskutieren müssen, ob ein Kurs plötzlich doch nicht fachlich genug war.",
+      "matched_chunk": "bei mir ohne größere Schwierigkeiten. Die endgültige Anerkennung kann ich noch nicht beurteilen, das Semester läuft ja noch. Für mich war wichtig, die Zustimmung vorher schriftlich zu haben und die Modulbeschreibungen aufzubewahren. Ich möchte nachher nicht darüber diskutieren müssen, ob ein Kurs plötzlich doch nicht fachlich genug war.",
+      "chunk_id": "p14_q4_1"
+    },
+    {
+      "rank": 3,
+      "score": 4.9857,
+      "document_id": "p03_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bis jetzt eindeutig die Kollision von Vorlesungszeiten mit meinen Arbeitszeiten. Zwei meiner gewählten Vorlesungen lagen exakt zur selben Zeit wie mein wöchentliches Sprint-Meeting bei der Agentur, und das kann ich nicht einfach schwänzen, weil das mein fester Job ist. Dazu kam der ganze Stress mit der Wohnungssuche davor, der hat mich echt Nerven gekostet. Und generell das Gefühl, dass das International Office bei Verwaltungskram nicht so richtig hilft, das hat mich ehrlich aufgeregt.",
+      "matched_chunk": "mich echt Nerven gekostet. Und generell das Gefühl, dass das International Office bei Verwaltungskram nicht so richtig hilft, das hat mich ehrlich aufgeregt.",
+      "chunk_id": "p03_q8_1"
+    },
+    {
+      "rank": 4,
+      "score": 4.4691,
+      "document_id": "p04_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "matched_chunk": ", weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "chunk_id": "p04_q1_1"
+    },
+    {
+      "rank": 5,
+      "score": 4.4114,
+      "document_id": "p09_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Klar die Wohnungssuche. Das Airbnb war ja nur als Puffer gedacht, aber eine langfristige Unterkunft zu finden, war schwieriger als gedacht. Das Pariser Wohnungsmarkt-System ist für Neulinge sehr zäh: Viele Inserate sind unseriös, die Nachfrage ist riesig, und als ausländischer Student ohne französisches Einkommen oder französische Bürgen sind viele Vermieter skeptisch. Ich hatte zwei oder drei Besichtigungen, bei denen nach den ersten fünf Minuten klar war, dass es nicht klappt, weil ich die üblichen Nachweise nicht vorlegen konnte.\n Dazu kam, dass ich vom International Office der ISEP bei diesem Thema leider keine wesentliche Unterstützung erfahren habe. Es gab Hinweise auf Plattformen und allgemeine Links, aber keine konkrete Hilfe. Das war ehrlich gesagt enttäuschend, gerade weil Wohnungssuche für Internationale die zentrale Hürde ist.",
+      "matched_chunk": "war ehrlich gesagt enttäuschend, gerade weil Wohnungssuche für Internationale die zentrale Hürde ist.",
+      "chunk_id": "p09_q8_2"
+    },
+    {
+      "rank": 6,
+      "score": 4.2208,
+      "document_id": "p05_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Das Studium an der ISEP ist schon intensiv, aber fair. Die Kurse sind eher praxisorientiert, es gibt viele Projekte und Gruppenarbeiten. Der Unterricht ist auf Englisch, was für mich kein Problem war, aber für manche andere schon eine Umstellung.\n Der Arbeitsaufwand ist höher als an meiner Heimatuni, würde ich sagen. Es gibt regelmäßig Deadlines für Projekte, und man muss schon selbstständig arbeiten. Aber ich fand das gut, weil man dadurch wirklich was lernt und nicht nur Vorlesungen hört.",
+      "matched_chunk": "Das Studium an der ISEP ist schon intensiv, aber fair. Die Kurse sind eher praxisorientiert, es gibt viele Projekte und Gruppenarbeiten. Der Unterricht ist auf Englisch, was für mich kein Problem war, aber für manche andere schon eine Umstellung.\n Der Arbeitsaufwand ist höher als an meiner Heimatuni, würde ich sagen. Es gibt regelmäßig Deadlines für Projekte, und man muss schon selbstständig arbeiten. Aber ich fand das gut, weil man dadurch wirklich was lernt und nicht nur",
+      "chunk_id": "p05_q5_0"
+    },
+    {
+      "rank": 7,
+      "score": 4.1219,
+      "document_id": "p01_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei den Gruppenarbeiten hilft mir, möglichst früh konkret zu werden. Nicht nur: „Wir sollten bald anfangen“, sondern: Wer übernimmt welchen Teil, und wann schauen wir gemeinsam darauf?\n Ich habe dafür zum Beispiel das Repository eingerichtet und eine Struktur für die Dokumentation vorbereitet. So etwas liegt mir durch meine frühere Arbeit. Ich versuche aber, die Aufgaben nicht einfach für alle festzulegen, sondern gemeinsam abzustimmen.\n Das klappt nicht immer sofort. Ich muss manchmal auch akzeptieren, dass jemand anders arbeitet als ich und trotzdem rechtzeitig ein gutes Ergebnis liefert.\n Bei der Kursüberschneidung hat mir das International Office geholfen. Für die Organisation innerhalb unserer Projektgruppen mussten wir bisher eher selbst eine Lösung finden.\n Bei der CAF habe ich irgendwann alle Unterlagen ausgedruckt und bin persönlich zu einer Außenstelle gegangen. Vorher hatte ich mir die wichtigsten Sätze auf Französisch aufgeschrieben.\n Im Gespräch stellte sich heraus, dass es ein Missverständnis bei einer Angabe in der Vermieterbescheinigung gab. Das konnte ich dort klären. Die Auszahlung ist damit aber nicht automatisch erledigt; darauf warte ich weiterhin. Immerhin wusste ich danach besser, woran der Antrag gehangen hatte.\n Und ganz praktisch hilft mir die Wohnung. Dort kann ich mich zurückziehen und die Sachen in Ruhe sortieren. Außerdem hatte ich mein Budget ohne CAF-Auszahlung geplant. Dadurch ist die Verzögerung ärgerlich, aber nicht sofort ein finanzieller Notfall.",
+      "matched_chunk": "woran der Antrag gehangen hatte.\n Und ganz praktisch hilft mir die Wohnung. Dort kann ich mich zurückziehen und die Sachen in Ruhe sortieren. Außerdem hatte ich mein Budget ohne CAF-Auszahlung geplant. Dadurch ist die Verzögerung ärgerlich, aber nicht sofort ein finanzieller Notfall.",
+      "chunk_id": "p01_q9_3"
+    },
+    {
+      "rank": 8,
+      "score": 3.9893,
+      "document_id": "p10_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Erasmus-Bewerbung lief über meine Heimathochschule. Ich musste die üblichen Unterlagen einreichen und mich frühzeitig um das Learning Agreement kümmern. Bei der Unterkunft habe ich mich bewusst gegen eine klassische Wohnung oder WG entschieden und nach einer Au-pair-Stelle gesucht. Dadurch konnte ich die Wohnungssuche vermeiden und gleichzeitig stärker in den französischen Alltag eintauchen. Ich habe über eine Au-pair-Plattform eine Gastfamilie gefunden und mich bereits vor meiner Anreise mit der Familie ausgetauscht. Dabei haben wir vorab besprochen, welche Aufgaben ich übernehmen soll, wie viele Stunden ich arbeite und wann ich freie Zeit für mein Studium habe.",
+      "matched_chunk": "über eine Au-pair-Plattform eine Gastfamilie gefunden und mich bereits vor meiner Anreise mit der Familie ausgetauscht. Dabei haben wir vorab besprochen, welche Aufgaben ich übernehmen soll, wie viele Stunden ich arbeite und wann ich freie Zeit für mein Studium habe.",
+      "chunk_id": "p10_q2_1"
+    },
+    {
+      "rank": 9,
+      "score": 3.9893,
+      "document_id": "p14_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Kontakte kamen bei mir eher über gemeinsame Aufgaben und Gespräche nach dem Unterricht zustande. Im französischen Kurs war das angenehm, weil ich dadurch auch mit lokalen Studierenden ins Gespräch gekommen bin und nicht nur im englischsprachigen Austauschkreis blieb. Ich bin mit 27 und meiner Arbeitserfahrung manchmal an einem anderen Punkt als jüngere Kommilitonen. Das ist kein Drama, aber ich brauche nicht jede Woche drei Partys. Mir passen gemeinsame Mittagessen, eine Ausstellung oder ein kleiner Konzertabend besser. Französisch zu sprechen macht dabei viel aus. Man ist dann nicht immer die Person, für die alle erst die Sprache wechseln müssen.",
+      "matched_chunk": ", aber ich brauche nicht jede Woche drei Partys. Mir passen gemeinsame Mittagessen, eine Ausstellung oder ein kleiner Konzertabend besser. Französisch zu sprechen macht dabei viel aus. Man ist dann nicht immer die Person, für die alle erst die Sprache wechseln müssen.",
+      "chunk_id": "p14_q7_1"
+    },
+    {
+      "rank": 10,
+      "score": 3.9586,
+      "document_id": "OFF_04",
+      "source_type": "official",
+      "topic": "housing",
+      "text": "Die ISEP unterstützt Austauschstudierende bei der Wohnungssuche. Möglich sind unter anderem ein Wohnheim, ein privates Zimmer oder eine Wohnung. Das genaue Verfahren wird nach der Zulassung mitgeteilt.",
+      "matched_chunk": "Die ISEP unterstützt Austauschstudierende bei der Wohnungssuche. Möglich sind unter anderem ein Wohnheim, ein privates Zimmer oder eine Wohnung. Das genaue Verfahren wird nach der Zulassung mitgeteilt.",
+      "chunk_id": "OFF_04_0"
+    },
+    {
+      "rank": 11,
+      "score": 3.7889,
+      "document_id": "p08_q3",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die ersten Tage waren... überwältigend. Positiv gemeint, aber trotzdem. Ich kannte niemanden, und ich bin ja nicht unbedingt die Person, die einfach auf Fremde zugeht und sich vorstellt. Ich habe viel alleine gemacht – Metrolinien auswendig gelernt, die Umgebung gelaufen, mich in die Residenz und auf den Campus eingeschlichen sozusagen. In den ersten Wochen war ich abends oft richtig müde, einfach weil alles neu war und ich ständig aufpassen musste, dass ich nichts falsch mache. Es gab ein paar Einführungsveranstaltungen für internationale Studierende, da war ich auch immer so halb dabei – hingegangen, aber eher am Rand gestanden.",
+      "matched_chunk": ". In den ersten Wochen war ich abends oft richtig müde, einfach weil alles neu war und ich ständig aufpassen musste, dass ich nichts falsch mache. Es gab ein paar Einführungsveranstaltungen für internationale Studierende, da war ich auch immer so halb dabei – hingegangen, aber eher am Rand gestanden.",
+      "chunk_id": "p08_q3_1"
+    },
+    {
+      "rank": 12,
+      "score": 3.6523,
+      "document_id": "OFF_02",
+      "source_type": "official",
+      "topic": "courses",
+      "text": "Austauschstudierende können Module und Laborveranstaltungen aus dem Curriculum des dritten, vierten oder fünften Jahres besuchen. Es gibt Kurse, die auf Englisch unterrichtet werden. Je nach Programm kann auch ein Projekt oder Praktikum im Labor möglich sein.",
+      "matched_chunk": "Austauschstudierende können Module und Laborveranstaltungen aus dem Curriculum des dritten, vierten oder fünften Jahres besuchen. Es gibt Kurse, die auf Englisch unterrichtet werden. Je nach Programm kann auch ein Projekt oder Praktikum im Labor möglich sein.",
+      "chunk_id": "OFF_02_0"
+    },
+    {
+      "rank": 13,
+      "score": 3.5235,
+      "document_id": "p03_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin am zweiten Tag nach Semesterbeginn direkt persönlich ins International Office gegangen, ziemlich aufgebracht, das gebe ich zu. Ich hab erklärt, dass ich zwei Termine nicht wahrnehmen kann und eine Lösung brauche. Hilfreich war das Büro dabei eher begrenzt, ehrlich gesagt. Also hab ich den Dozenten direkt angesprochen und mit ihm ausgehandelt, dass ich die Projektabgabe asynchron machen darf. Das hat dann geklappt, er war da zum Glück flexibel. Ob das für das ganze Semester so durchgeht oder ob es nochmal Ärger gibt, weiß ich nicht sicher, ich hoffe es einfach. Bei der Wohnung hab ich mir komplett selbst geholfen, über private WG-Gruppen.",
+      "matched_chunk": "asynchron machen darf. Das hat dann geklappt, er war da zum Glück flexibel. Ob das für das ganze Semester so durchgeht oder ob es nochmal Ärger gibt, weiß ich nicht sicher, ich hoffe es einfach. Bei der Wohnung hab ich mir komplett selbst geholfen, über private WG-Gruppen.",
+      "chunk_id": "p03_q9_1"
+    },
+    {
+      "rank": 14,
+      "score": 3.462,
+      "document_id": "p01_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne allein in einem kleinen möblierten Studio im 14. Arrondissement. Es gibt eine Küchenzeile, ein Bad und einen Schreibtisch. Nichts besonders Luxuriöses, aber für mich passt es.\n Die eigene Wohnung ist mir wichtiger geworden, als ich vorher gedacht hätte. Wenn ich einen langen Tag an der Hochschule hatte, bin ich froh, abends nicht noch abstimmen zu müssen, wer gerade die Küche braucht oder ob Besuch da ist. Ich kann arbeiten oder einfach meine Ruhe haben.\n Natürlich bezahle ich dafür auch entsprechend. Die Miete liegt bei 950 Euro warm. Insgesamt habe ich ungefähr 1.950 Euro im Monat eingeplant, aus dem Weiterbildungsgeld und dem Erasmus-Zuschuss.\n Damit komme ich zurecht, aber ich kann nicht ständig essen gehen. Ich koche viel selbst und schaue beim Einkaufen auf die Preise. Gerade bei frischen Lebensmitteln merke ich Unterschiede zu Wien.\n CAF-Wohngeld habe ich beantragt, aber bisher noch keine Auszahlung bekommen. Deshalb rechne ich im laufenden Budget nicht damit. Wenn es kommt, hilft es natürlich. Ich wollte aber vermeiden, dass ich die nächste Miete nur bezahlen kann, wenn der Antrag rechtzeitig bearbeitet wird.\n Für die Wege nutze ich das Fahrrad und die Métro. Mit dem Vélib’ fahre ich gern, auch weil ich nach einem Tag am Rechner noch etwas Bewegung bekomme. Je nach Strecke und Wetter nehme ich aber genauso die Bahn.",
+      "matched_chunk": ". Ich koche viel selbst und schaue beim Einkaufen auf die Preise. Gerade bei frischen Lebensmitteln merke ich Unterschiede zu Wien.\n CAF-Wohngeld habe ich beantragt, aber bisher noch keine Auszahlung bekommen. Deshalb rechne ich im laufenden Budget nicht damit. Wenn es kommt, hilft es natürlich. Ich wollte aber vermeiden, dass ich die nächste Miete nur bezahlen kann, wenn der Antrag rechtzeitig bearbeitet wird.\n Für die Wege nutze",
+      "chunk_id": "p01_q6_2"
+    },
+    {
+      "rank": 15,
+      "score": 3.3913,
+      "document_id": "p03_q9_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin nach dem Büro vom International Office direkt zu ihm gegangen, also nicht erst per Mail, weil ich keine Lust hatte, tagelang auf eine Antwort zu warten. Ich hab ihn nach der Vorlesung abgefangen, als die meisten schon raus waren, und hab ziemlich direkt gesagt: \"Ich hab ein Problem, weil dein Kurs genau mit meinem festen Arbeitsmeeting kollidiert, ich kann das nicht verschieben, ich arbeite nebenbei remote.\" Dann hab ich gleich einen Vorschlag hinterhergeschoben, damit es nicht nur nach Jammern klingt: dass ich die Projektabgabe asynchron machen könnte, also die Inhalte selbst nachhole und meine Ergebnisse digital einreiche, statt immer live dabei zu sein. Ich hab da bestimmt ein bisschen schnell und mit viel Energie geredet, mein Englisch ist ja kein Problem, und wenn mir mal ein Wort gefehlt hat, kam halt ein französisches rein.\n Er war erst kurz skeptisch und hat gefragt, wie ich mir das konkret vorstelle und ob ich die Gruppenarbeit dann nicht blockiere. Ich hab ihm erklärt, dass ich meinen Teil flexibel liefern kann, ich bin ja Entwicklerin, ich organisiere mich da selbst. Dann hat er ziemlich pragmatisch gesagt, okay, solange das Ergebnis passt und ich erreichbar bin, geht das. Ich glaube, es hat geholfen, dass ich nicht einfach gefordert, sondern was vorgeschlagen hab. Ob das schriftlich irgendwo festgehalten ist, weiß ich ehrlich gesagt nicht genau. Ich hab ihm danach noch eine kurze Mail geschickt, zur Sicherheit, aber ich bin nicht sicher, ob das offiziell zählt.",
+      "matched_chunk": "kann das nicht verschieben, ich arbeite nebenbei remote.\" Dann hab ich gleich einen Vorschlag hinterhergeschoben, damit es nicht nur nach Jammern klingt: dass ich die Projektabgabe asynchron machen könnte, also die Inhalte selbst nachhole und meine Ergebnisse digital einreiche, statt immer live dabei zu sein. Ich hab da bestimmt ein bisschen schnell und mit viel Energie geredet, mein Englisch ist ja kein Problem, und wenn mir mal ein Wort gefeh",
+      "chunk_id": "p03_q9_1_1"
+    },
+    {
+      "rank": 16,
+      "score": 3.3913,
+      "document_id": "p09_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe es letztlich über den klassischen Weg gelöst: täglich Anzeigen durchsuchen, auf seriöse Inserate schreiben, mit einem kurzen, ordentlichen Vorstellungsschreiben – auf Französisch, das hat glaube ich tatsächlich einen Unterschied gemacht. Beim Besuch der WG hatte ich alle Dokumente dabei: Immatrikulationsbescheinigung, Kontoauszüge, Kopie des Ausweises. Und ich habe relativ früh erwähnt, dass ich mit der Erasmus-Zusage und dem Zuschuss finanziell abgesichert bin.\n Was geholfen hätte und wovon ich erst später erfahren habe: Visale, die staatliche Bürgschaft für Studierende unter 30. Das kann man als internationaler Student beantragen und damit das Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative.",
+      "matched_chunk": "Ich habe es letztlich über den klassischen Weg gelöst: täglich Anzeigen durchsuchen, auf seriöse Inserate schreiben, mit einem kurzen, ordentlichen Vorstellungsschreiben – auf Französisch, das hat glaube ich tatsächlich einen Unterschied gemacht. Beim Besuch der WG hatte ich alle Dokumente dabei: Immatrikulationsbescheinigung, Kontoauszüge, Kopie des Ausweises. Und ich habe relativ früh erwähnt, dass ich mit der Erasmus-Zusage und dem Zu",
+      "chunk_id": "p09_q9_0"
+    },
+    {
+      "rank": 17,
+      "score": 3.2926,
+      "document_id": "p01_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "An der Hochschule vor allem über die Gruppenarbeiten. Da verbringt man ohnehin Zeit miteinander, und irgendwann redet man nicht mehr nur über die Aufgabe.\n Mit zwei Kommilitonen gehe ich inzwischen öfter nach dem Unterricht einen Kaffee trinken oder etwas essen. Einer kommt aus Frankreich, der andere ist ein Austauschstudent aus Schweden. Das sind eher kleine Treffen, aber genau das liegt mir.\n Der Altersunterschied ist schon da. Ich merke ihn zum Beispiel daran, wie wir unsere Freizeit planen oder über frühere Arbeitserfahrungen sprechen. Aber er ist auch nicht in jedem Gespräch ein Thema. Wir studieren ähnliche Dinge, und darüber findet man schnell einen Zugang.\n Bei den großen Erasmus-Abenden war ich seltener dabei. Nicht, weil ich die anderen unsympathisch finde. Mir werden solche lauten Runden nur relativ schnell zu viel.\n Außerhalb der Hochschule gehe ich gern in Ausstellungen oder laufe durch die Stadt. Viel mache ich allein, und das finde ich auch angenehm. Gleichzeitig versuche ich im Viertel mein Französisch zu benutzen, beim Bäcker oder auf dem Markt.\n Bei einfachen Alltagssachen bin ich sicherer geworden. Ich würde mich inzwischen ungefähr bei A2 einordnen, wobei das nicht heißt, dass jedes Gespräch klappt. Wenn jemand schnell spricht oder vom erwarteten Thema abweicht, bin ich immer noch ziemlich schnell raus.",
+      "matched_chunk": "Altersunterschied ist schon da. Ich merke ihn zum Beispiel daran, wie wir unsere Freizeit planen oder über frühere Arbeitserfahrungen sprechen. Aber er ist auch nicht in jedem Gespräch ein Thema. Wir studieren ähnliche Dinge, und darüber findet man schnell einen Zugang.\n Bei den großen Erasmus-Abenden war ich seltener dabei. Nicht, weil ich die anderen unsympathisch finde. Mir werden solche lauten Runden nur relativ schnell zu viel.\n Außerhalb der Hochschule gehe ich",
+      "chunk_id": "p01_q7_1"
+    },
+    {
+      "rank": 18,
+      "score": 3.2926,
+      "document_id": "p12_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war grundsätzlich gut organisiert, aber es gab ein paar Überschneidungen und später auch Änderungen bei den Stundenplänen. Ich hatte Software Engineering, Web Development, Datenbanken, Projektmanagement und einen Französischkurs ausgewählt.\n Ich habe die Kurse zuerst mit dem Angebot der ISEP und danach mit meiner Universität in Zagreb verglichen. Bei manchen Kursen musste ich dann noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen.\n Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst ziemlich genau aufpassen. Ich habe irgendwann gemerkt, dass man sich nicht darauf verlassen sollte, dass automatisch alles passt, nur weil ein Kurs im Learning Agreement steht. Ich wollte 30 ECTS machen und hatte deshalb schon etwas Angst, dass am Ende ein Kurs nicht anerkannt wird.",
+      "matched_chunk": "noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen.\n Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst ziemlich genau aufpassen. Ich habe irgendwann gemerkt, dass man sich nicht darauf verlassen sollte, dass automatisch alles passt, nur weil ein Kurs im Learning Agreement steht. Ich wollte 30 ECTS machen und hatte deshalb schon etwas Angst, dass am Ende ein Kurs nicht anerkannt wird.",
+      "chunk_id": "p12_q4_1"
+    },
+    {
+      "rank": 19,
+      "score": 3.2716,
+      "document_id": "p14_q3",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am Anfang war ich vor allem damit beschäftigt, meinen Alltag aufzubauen: Wohnung übernehmen, einkaufen, Wege zur Hochschule ausprobieren, das Rad wieder zusammenbauen. Ich bin relativ schnell allein durch mein Viertel gelaufen und gefahren. Das hilft mir mehr beim Ankommen als zehn organisierte Kennenlernspiele. Paris hat mir sofort gefallen, aber beim Radfahren musste ich mich umstellen. Meine Vorstellung war etwas entspannter als die tatsächliche Erfahrung an manchen Kreuzungen. An der ISEP war der Empfang freundlich. Überrascht hat mich eher, wie eng der Studienalltag organisiert ist.",
+      "matched_chunk": "Am Anfang war ich vor allem damit beschäftigt, meinen Alltag aufzubauen: Wohnung übernehmen, einkaufen, Wege zur Hochschule ausprobieren, das Rad wieder zusammenbauen. Ich bin relativ schnell allein durch mein Viertel gelaufen und gefahren. Das hilft mir mehr beim Ankommen als zehn organisierte Kennenlernspiele. Paris hat mir sofort gefallen, aber beim Radfahren musste ich mich umstellen. Meine Vorstellung war etwas entspannter als die tatsächliche Erfahrung an manchen Kreuzungen. An der IS",
+      "chunk_id": "p14_q3_0"
+    },
+    {
+      "rank": 20,
+      "score": 3.2454,
+      "document_id": "p04_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war für mich komplizierter als erwartet. Ich musste zuerst herausfinden, welche ISEP-Kurse fachlich zu meinem Studium in Sevilla passen und wie viele ECTS ich jeweils bekomme. Die Kursbeschreibungen haben mir dabei geholfen, aber teilweise waren sie nicht detailliert genug, um sicher zu sagen, ob ein Kurs später anerkannt wird.\n Deshalb habe ich die Kurse mit den Anforderungen meiner Heimatuniversität verglichen und bei meiner Erasmus-Koordinatorin nachgefragt. Bei einigen Kursen musste ich die Inhalte genauer erklären oder zusätzliche Informationen zur ISEP weitergeben. Am Ende habe ich lieber einen Kurs gewählt, bei dem die Anerkennung vorher relativ klar war, statt einen interessanteren Kurs zu nehmen, bei dem ich ein Risiko gesehen habe.",
+      "matched_chunk": "Die Kurswahl war für mich komplizierter als erwartet. Ich musste zuerst herausfinden, welche ISEP-Kurse fachlich zu meinem Studium in Sevilla passen und wie viele ECTS ich jeweils bekomme. Die Kursbeschreibungen haben mir dabei geholfen, aber teilweise waren sie nicht detailliert genug, um sicher zu sagen, ob ein Kurs später anerkannt wird.\n Deshalb habe ich die Kurse mit den Anforderungen meiner Heimatuniversität verglichen und bei meiner Erasmus-Koordinatorin nachgefragt. Bei",
+      "chunk_id": "p04_q4_0"
+    }
+  ]
+}
