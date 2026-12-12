@@ -5,23 +5,34 @@ from pathlib import Path
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
+from chunking import (
+    DEFAULT_CHUNK_SIZE,
+    DEFAULT_OVERLAP,
+    MODEL_ID,
+    aggregate_chunk_scores,
+    chunk_documents,
+    validate_chunk_settings,
+)
 from search_data import load_documents
 
 
-MODEL_ID = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-
-
-def build_index(documents):
+def build_index(documents, chunk_size=DEFAULT_CHUNK_SIZE, overlap=DEFAULT_OVERLAP):
     model = SentenceTransformer(MODEL_ID)
+    chunks = chunk_documents(
+        documents,
+        model.tokenizer,
+        chunk_size=chunk_size,
+        overlap=overlap,
+    )
     embeddings = model.encode(
-        [document["text"] for document in documents],
+        [chunk["chunk_text"] for chunk in chunks],
         convert_to_numpy=True,
         normalize_embeddings=True,
     )
-    return model, embeddings
+    return model, chunks, embeddings
 
 
-def search(query, documents, model, document_embeddings, top_k=20):
+def search(query, chunks, model, document_embeddings, top_k=20):
     if not query.strip():
         raise ValueError("Die Suchanfrage darf nicht leer sein.")
     if top_k < 1:
@@ -33,19 +44,7 @@ def search(query, documents, model, document_embeddings, top_k=20):
         normalize_embeddings=True,
     )[0]
     scores = document_embeddings @ query_embedding
-    top_indices = np.argsort(scores)[::-1][:top_k]
-
-    return [
-        {
-            "rank": rank,
-            "score": round(float(scores[index]), 4),
-            "document_id": documents[index]["document_id"],
-            "source_type": documents[index]["source_type"],
-            "topic": documents[index].get("topic", ""),
-            "text": documents[index]["text"],
-        }
-        for rank, index in enumerate(top_indices, start=1)
-    ]
+    return aggregate_chunk_scores(zip(chunks, scores), top_k)
 
 
 def main():
@@ -54,18 +53,28 @@ def main():
     )
     parser.add_argument("query", help="Suchfrage")
     parser.add_argument("--top-k", type=int, default=20)
+    parser.add_argument("--chunk-size", type=int, default=DEFAULT_CHUNK_SIZE)
+    parser.add_argument("--overlap", type=int, default=DEFAULT_OVERLAP)
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
 
     if args.top_k < 1:
         parser.error("--top-k muss mindestens 1 sein.")
+    try:
+        validate_chunk_settings(args.chunk_size, args.overlap)
+    except ValueError as error:
+        parser.error(str(error))
 
     documents = load_documents()
-    model, document_embeddings = build_index(documents)
+    model, chunks, document_embeddings = build_index(
+        documents,
+        chunk_size=args.chunk_size,
+        overlap=args.overlap,
+    )
     results = search(
         args.query,
-        documents,
+        chunks,
         model,
         document_embeddings,
         top_k=args.top_k,
@@ -76,6 +85,8 @@ def main():
             "query": args.query,
             "top_k": args.top_k,
             "model": MODEL_ID,
+            "chunk_size_tokens": args.chunk_size,
+            "overlap_tokens": args.overlap,
             "results": results,
         }
         if args.output:

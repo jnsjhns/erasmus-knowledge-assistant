@@ -1,0 +1,212 @@
+{
+  "query_id": "Q04",
+  "query": "Welche Erasmus-Förderung gibt es und wie hoch kann sie sein?",
+  "information_need": "Welche Erasmus-Förderung gibt es und wie hoch kann sie sein?",
+  "retriever": "bm25",
+  "run_id": "unchunked_v1",
+  "chunk_size_tokens": 0,
+  "overlap_tokens": 0,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 7.2297,
+      "document_id": "p07_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Krishna und komme aus Italien. Ich studiere an der Universität Bologna im Master Informatik mit Schwerpunkt Cybersecurity, und meine Wurzeln sind indisch. Ich habe die ISEP ausgewählt, weil ich mir vorstellen kann, später für einen Master dorthin zu wechseln. Die Studiengebühren sind ziemlich hoch, deshalb wollte ich die Hochschule erst über Erasmus kennenlernen, bevor ich Geld investiere. Dass Paris ein internationaler Ort ist, war auch ein Pluspunkt.",
+      "matched_chunk": "Ich bin Krishna und komme aus Italien. Ich studiere an der Universität Bologna im Master Informatik mit Schwerpunkt Cybersecurity, und meine Wurzeln sind indisch. Ich habe die ISEP ausgewählt, weil ich mir vorstellen kann, später für einen Master dorthin zu wechseln. Die Studiengebühren sind ziemlich hoch, deshalb wollte ich die Hochschule erst über Erasmus kennenlernen, bevor ich Geld investiere. Dass Paris ein internationaler Ort ist, war auch ein Pluspunkt.",
+      "chunk_id": "p07_q1_0"
+    },
+    {
+      "rank": 2,
+      "score": 6.6657,
+      "document_id": "p15_q9_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde das vor der Abreise getrennt für Anerkennung und Förderung klären. Bei der Erasmus-Koordination in Groningen würde ich konkret nachfragen: Wie viele ECTS muss ich anmelden, wie viele muss ich tatsächlich bestehen und was passiert mit der Förderung, wenn ich darunter bleibe? Zusätzlich würde ich klären, welche ISEP-Kurse mir tatsächlich für meinen Studiengang angerechnet werden.\n Die Antworten würde ich mir schriftlich geben lassen und zusammen mit dem Learning Agreement speichern. Ich hatte diese beiden Themen vorher ziemlich durcheinandergeworfen und außerdem eine Zahl von 15 bis 20 ECTS aus einer Erasmus-Gruppe übernommen, ohne zu prüfen, ob sie für meinen Fall überhaupt stimmt. Das würde ich heute nicht mehr machen.",
+      "matched_chunk": "Ich würde das vor der Abreise getrennt für Anerkennung und Förderung klären. Bei der Erasmus-Koordination in Groningen würde ich konkret nachfragen: Wie viele ECTS muss ich anmelden, wie viele muss ich tatsächlich bestehen und was passiert mit der Förderung, wenn ich darunter bleibe? Zusätzlich würde ich klären, welche ISEP-Kurse mir tatsächlich für meinen Studiengang angerechnet werden.\n Die Antworten würde ich mir schriftlich geben lassen und zusammen mit dem Learning Agreement speichern. Ich hatte diese beiden Themen vorher ziemlich durcheinandergeworfen und außerdem eine Zahl von 15 bis 20 ECTS aus einer Erasmus-Gruppe übernommen, ohne zu prüfen, ob sie für meinen Fall überhaupt stimmt. Das würde ich heute nicht mehr machen.",
+      "chunk_id": "p15_q9_1_0"
+    },
+    {
+      "rank": 3,
+      "score": 5.8107,
+      "document_id": "p13_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Vorbereitung war bei mir eher kurzfristig und etwas chaotisch. Mit Erasmus hatte ich vorher kaum Erfahrung, und vor allem das Learning Agreement und die Versicherungsunterlagen haben mich ziemlich überfordert.\n Die Unterkunft habe ich über den Housing-Service der ISEP gesucht. Die Zusage für ein Zimmer im Studentenwohnheim kam aber erst kurz vor der Abreise, was ziemlich stressig war. Finanziert habe ich den Aufenthalt durch die Erasmus-Förderung und Unterstützung von meinen Eltern. Französisch habe ich vorher nur ein paar Wochen mit einer App gelernt.",
+      "matched_chunk": "Die Vorbereitung war bei mir eher kurzfristig und etwas chaotisch. Mit Erasmus hatte ich vorher kaum Erfahrung, und vor allem das Learning Agreement und die Versicherungsunterlagen haben mich ziemlich überfordert.\n Die Unterkunft habe ich über den Housing-Service der ISEP gesucht. Die Zusage für ein Zimmer im Studentenwohnheim kam aber erst kurz vor der Abreise, was ziemlich stressig war. Finanziert habe ich den Aufenthalt durch die Erasmus-Förderung und Unterstützung von meinen Eltern. Französisch habe ich vorher nur ein paar Wochen mit einer App gelernt.",
+      "chunk_id": "p13_q2_0"
+    },
+    {
+      "rank": 4,
+      "score": 5.8107,
+      "document_id": "OFF_08",
+      "source_type": "official",
+      "topic": "erasmus_funding",
+      "text": "Die Erasmus+-Förderung ist ein Zuschuss zu den zusätzlichen Lebenshaltungskosten während eines Studien- oder Praktikumsaufenthalts im Ausland. Für Mobilität zwischen EU-Mitgliedstaaten unterscheidet der Erasmus+ Programme Guide 2026 Ländergruppen nach Lebenshaltungskosten. Für ein Zielland mit höheren Lebenshaltungskosten, etwa Frankreich, liegt der höhere Förderbereich bei etwa 348 bis 674 Euro pro Monat. Der konkrete Betrag wird von der nationalen Agentur und der entsendenden Hochschule festgelegt.",
+      "matched_chunk": "Die Erasmus+-Förderung ist ein Zuschuss zu den zusätzlichen Lebenshaltungskosten während eines Studien- oder Praktikumsaufenthalts im Ausland. Für Mobilität zwischen EU-Mitgliedstaaten unterscheidet der Erasmus+ Programme Guide 2026 Ländergruppen nach Lebenshaltungskosten. Für ein Zielland mit höheren Lebenshaltungskosten, etwa Frankreich, liegt der höhere Förderbereich bei etwa 348 bis 674 Euro pro Monat. Der konkrete Betrag wird von der nationalen Agentur und der entsendenden Hochschule festgelegt.",
+      "chunk_id": "OFF_08_0"
+    },
+    {
+      "rank": 5,
+      "score": 5.2555,
+      "document_id": "p15_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hatte ein kleines Zimmer zur Zwischenmiete im 11. Arrondissement, in der Gegend Bastille/Oberkampf. Für mich eine gute Lage, für ungefähr 850 Euro allerdings kein Schnäppchen. Insgesamt hatte ich etwa 1.450 Euro im Monat, aus DUO, Erasmus-Förderung und etwas Erspartem. Das ging, aber mit Ausgehen und nächtlichen Uber- oder Bolt-Fahrten wurde es eng. Ich habe dann eher beim Essen gespart als beim Feiern. Nicht unbedingt clever.",
+      "matched_chunk": "Ich hatte ein kleines Zimmer zur Zwischenmiete im 11. Arrondissement, in der Gegend Bastille/Oberkampf. Für mich eine gute Lage, für ungefähr 850 Euro allerdings kein Schnäppchen. Insgesamt hatte ich etwa 1.450 Euro im Monat, aus DUO, Erasmus-Förderung und etwas Erspartem. Das ging, aber mit Ausgehen und nächtlichen Uber- oder Bolt-Fahrten wurde es eng. Ich habe dann eher beim Essen gespart als beim Feiern. Nicht unbedingt clever.",
+      "chunk_id": "p15_q6_0"
+    },
+    {
+      "rank": 6,
+      "score": 4.824,
+      "document_id": "p15_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement.\n Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen, wie viele laufende Abgaben, Gruppenarbeiten und Anwesenheitspflichten ein Kurs hat. Und plant neben dem Studium bewusst Zeit für Paris ein, aber nicht so, als gäbe es am nächsten Morgen keine Uni. Ich hätte mir einiges erspart, wenn ich früher verstanden hätte, dass ein Erasmus-Semester gleichzeitig Studium und Aufenthalt ist.",
+      "matched_chunk": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement.\n Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen, wie viele laufende Abgaben, Gruppenarbeiten und Anwesenheitspflichten ein Kurs hat. Und plant neben dem Studium bewusst Zeit für Paris ein, aber nicht so, als gäbe es am nächsten Morgen keine Uni. Ich hätte mir einiges erspart, wenn ich früher verstanden hätte, dass ein Erasmus-Semester gleichzeitig Studium und Aufenthalt ist.",
+      "chunk_id": "p15_q10_0"
+    },
+    {
+      "rank": 7,
+      "score": 3.7937,
+      "document_id": "p05_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Das Studium an der ISEP ist schon intensiv, aber fair. Die Kurse sind eher praxisorientiert, es gibt viele Projekte und Gruppenarbeiten. Der Unterricht ist auf Englisch, was für mich kein Problem war, aber für manche andere schon eine Umstellung.\n Der Arbeitsaufwand ist höher als an meiner Heimatuni, würde ich sagen. Es gibt regelmäßig Deadlines für Projekte, und man muss schon selbstständig arbeiten. Aber ich fand das gut, weil man dadurch wirklich was lernt und nicht nur Vorlesungen hört.",
+      "matched_chunk": "Das Studium an der ISEP ist schon intensiv, aber fair. Die Kurse sind eher praxisorientiert, es gibt viele Projekte und Gruppenarbeiten. Der Unterricht ist auf Englisch, was für mich kein Problem war, aber für manche andere schon eine Umstellung.\n Der Arbeitsaufwand ist höher als an meiner Heimatuni, würde ich sagen. Es gibt regelmäßig Deadlines für Projekte, und man muss schon selbstständig arbeiten. Aber ich fand das gut, weil man dadurch wirklich was lernt und nicht nur Vorlesungen hört.",
+      "chunk_id": "p05_q5_0"
+    },
+    {
+      "rank": 8,
+      "score": 3.3224,
+      "document_id": "OFF_02",
+      "source_type": "official",
+      "topic": "courses",
+      "text": "Austauschstudierende können Module und Laborveranstaltungen aus dem Curriculum des dritten, vierten oder fünften Jahres besuchen. Es gibt Kurse, die auf Englisch unterrichtet werden. Je nach Programm kann auch ein Projekt oder Praktikum im Labor möglich sein.",
+      "matched_chunk": "Austauschstudierende können Module und Laborveranstaltungen aus dem Curriculum des dritten, vierten oder fünften Jahres besuchen. Es gibt Kurse, die auf Englisch unterrichtet werden. Je nach Programm kann auch ein Projekt oder Praktikum im Labor möglich sein.",
+      "chunk_id": "OFF_02_0"
+    },
+    {
+      "rank": 9,
+      "score": 2.8744,
+      "document_id": "p10_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die größte Herausforderung ist für mich die Kombination aus Studium und Au-pair. Es gibt Wochen, in denen mehrere Aufgaben oder Projekte an der ISEP gleichzeitig anstehen und ich trotzdem meine Au-pair-Zeiten einhalten muss. Dann habe ich weniger freie Zeit und muss genauer planen. Zusätzlich ist die Sprache manchmal eine Herausforderung, vor allem wenn im Alltag schnell Französisch gesprochen wird.",
+      "matched_chunk": "Die größte Herausforderung ist für mich die Kombination aus Studium und Au-pair. Es gibt Wochen, in denen mehrere Aufgaben oder Projekte an der ISEP gleichzeitig anstehen und ich trotzdem meine Au-pair-Zeiten einhalten muss. Dann habe ich weniger freie Zeit und muss genauer planen. Zusätzlich ist die Sprache manchmal eine Herausforderung, vor allem wenn im Alltag schnell Französisch gesprochen wird.",
+      "chunk_id": "p10_q8_0"
+    },
+    {
+      "rank": 10,
+      "score": 2.7173,
+      "document_id": "p10_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Das Studium ist für mich anspruchsvoll, aber grundsätzlich gut machbar. Besonders Machine Learning finde ich fachlich interessant. Neben dem Unterricht gibt es regelmäßig Aufgaben, Übungen und Projekte, sodass man kontinuierlich arbeiten muss. Gerade mit dem Au-pair kann ich deshalb nicht einfach jeden Nachmittag mehrere Stunden in der Bibliothek verbringen. Ich versuche, Aufgaben möglichst früh zu erledigen und nicht bis kurz vor den Abgabeterminen zu warten.",
+      "matched_chunk": "Das Studium ist für mich anspruchsvoll, aber grundsätzlich gut machbar. Besonders Machine Learning finde ich fachlich interessant. Neben dem Unterricht gibt es regelmäßig Aufgaben, Übungen und Projekte, sodass man kontinuierlich arbeiten muss. Gerade mit dem Au-pair kann ich deshalb nicht einfach jeden Nachmittag mehrere Stunden in der Bibliothek verbringen. Ich versuche, Aufgaben möglichst früh zu erledigen und nicht bis kurz vor den Abgabeterminen zu warten.",
+      "chunk_id": "p10_q5_0"
+    },
+    {
+      "rank": 11,
+      "score": 2.6687,
+      "document_id": "p04_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "matched_chunk": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "chunk_id": "p04_q1_0"
+    },
+    {
+      "rank": 12,
+      "score": 2.6218,
+      "document_id": "p08_q2_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Also, ich hab's einfach selbst gefunden, weil ich statt jemanden zu fragen lieber alle Info-Seiten der ISEP für Austauschstudierende durchgelesen habe. Dort stand, dass es begrenzte Zimmer in Partnerresidenzen gibt, für die man sich per Formular bewerben kann.\n Empfehlen würde ich es ja – jedenfalls Leuten wie mir, die ungern mit Privatvermietern verhandeln. Man hat ein Zimmer und wohnt unter Studierenden, und man muss sich nicht durch dubiose Kleinanzeigen kämpfen. Nur eben: Plätze sind begrenzt, die Lage wählt man nicht selbst, und wirklich billig ist es auch nicht. Und früh bewerben, das ist wichtig.",
+      "matched_chunk": "Also, ich hab's einfach selbst gefunden, weil ich statt jemanden zu fragen lieber alle Info-Seiten der ISEP für Austauschstudierende durchgelesen habe. Dort stand, dass es begrenzte Zimmer in Partnerresidenzen gibt, für die man sich per Formular bewerben kann.\n Empfehlen würde ich es ja – jedenfalls Leuten wie mir, die ungern mit Privatvermietern verhandeln. Man hat ein Zimmer und wohnt unter Studierenden, und man muss sich nicht durch dubiose Kleinanzeigen kämpfen. Nur eben: Plätze sind begrenzt, die Lage wählt man nicht selbst, und wirklich billig ist es auch nicht. Und früh bewerben, das ist wichtig.",
+      "chunk_id": "p08_q2_1_0"
+    },
+    {
+      "rank": 13,
+      "score": 2.6218,
+      "document_id": "p11_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Das Studium an der ISEP gefällt mir wirklich sehr. Es ist technisch und teilweise anspruchsvoll, aber genau das wollte ich ja. Besonders bei Deep Learning habe ich das Gefühl, dass ich viel mitnehme und nicht nur oberflächlich Inhalte abarbeite.\n Es gibt natürlich Phasen mit ziemlich viel Arbeit, vor allem wenn mehrere Abgaben oder Prüfungen näher zusammenliegen. Ich würde nicht sagen, dass es immer entspannt ist, aber ich habe bisher enorm viel gelernt. Manchmal sitze ich länger an einer Aufgabe, als ich ursprünglich geplant hatte – das ist wahrscheinlich der weniger schöne Teil.",
+      "matched_chunk": "Das Studium an der ISEP gefällt mir wirklich sehr. Es ist technisch und teilweise anspruchsvoll, aber genau das wollte ich ja. Besonders bei Deep Learning habe ich das Gefühl, dass ich viel mitnehme und nicht nur oberflächlich Inhalte abarbeite.\n Es gibt natürlich Phasen mit ziemlich viel Arbeit, vor allem wenn mehrere Abgaben oder Prüfungen näher zusammenliegen. Ich würde nicht sagen, dass es immer entspannt ist, aber ich habe bisher enorm viel gelernt. Manchmal sitze ich länger an einer Aufgabe, als ich ursprünglich geplant hatte – das ist wahrscheinlich der weniger schöne Teil.",
+      "chunk_id": "p11_q5_0"
+    },
+    {
+      "rank": 14,
+      "score": 2.4699,
+      "document_id": "p03_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin am zweiten Tag nach Semesterbeginn direkt persönlich ins International Office gegangen, ziemlich aufgebracht, das gebe ich zu. Ich hab erklärt, dass ich zwei Termine nicht wahrnehmen kann und eine Lösung brauche. Hilfreich war das Büro dabei eher begrenzt, ehrlich gesagt. Also hab ich den Dozenten direkt angesprochen und mit ihm ausgehandelt, dass ich die Projektabgabe asynchron machen darf. Das hat dann geklappt, er war da zum Glück flexibel. Ob das für das ganze Semester so durchgeht oder ob es nochmal Ärger gibt, weiß ich nicht sicher, ich hoffe es einfach. Bei der Wohnung hab ich mir komplett selbst geholfen, über private WG-Gruppen.",
+      "matched_chunk": "Ich bin am zweiten Tag nach Semesterbeginn direkt persönlich ins International Office gegangen, ziemlich aufgebracht, das gebe ich zu. Ich hab erklärt, dass ich zwei Termine nicht wahrnehmen kann und eine Lösung brauche. Hilfreich war das Büro dabei eher begrenzt, ehrlich gesagt. Also hab ich den Dozenten direkt angesprochen und mit ihm ausgehandelt, dass ich die Projektabgabe asynchron machen darf. Das hat dann geklappt, er war da zum Glück flexibel. Ob das für das ganze Semester so durchgeht oder ob es nochmal Ärger gibt, weiß ich nicht sicher, ich hoffe es einfach. Bei der Wohnung hab ich mir komplett selbst geholfen, über private WG-Gruppen.",
+      "chunk_id": "p03_q9_0"
+    },
+    {
+      "rank": 15,
+      "score": 2.4224,
+      "document_id": "p01_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne allein in einem kleinen möblierten Studio im 14. Arrondissement. Es gibt eine Küchenzeile, ein Bad und einen Schreibtisch. Nichts besonders Luxuriöses, aber für mich passt es.\n Die eigene Wohnung ist mir wichtiger geworden, als ich vorher gedacht hätte. Wenn ich einen langen Tag an der Hochschule hatte, bin ich froh, abends nicht noch abstimmen zu müssen, wer gerade die Küche braucht oder ob Besuch da ist. Ich kann arbeiten oder einfach meine Ruhe haben.\n Natürlich bezahle ich dafür auch entsprechend. Die Miete liegt bei 950 Euro warm. Insgesamt habe ich ungefähr 1.950 Euro im Monat eingeplant, aus dem Weiterbildungsgeld und dem Erasmus-Zuschuss.\n Damit komme ich zurecht, aber ich kann nicht ständig essen gehen. Ich koche viel selbst und schaue beim Einkaufen auf die Preise. Gerade bei frischen Lebensmitteln merke ich Unterschiede zu Wien.\n CAF-Wohngeld habe ich beantragt, aber bisher noch keine Auszahlung bekommen. Deshalb rechne ich im laufenden Budget nicht damit. Wenn es kommt, hilft es natürlich. Ich wollte aber vermeiden, dass ich die nächste Miete nur bezahlen kann, wenn der Antrag rechtzeitig bearbeitet wird.\n Für die Wege nutze ich das Fahrrad und die Métro. Mit dem Vélib’ fahre ich gern, auch weil ich nach einem Tag am Rechner noch etwas Bewegung bekomme. Je nach Strecke und Wetter nehme ich aber genauso die Bahn.",
+      "matched_chunk": "Ich wohne allein in einem kleinen möblierten Studio im 14. Arrondissement. Es gibt eine Küchenzeile, ein Bad und einen Schreibtisch. Nichts besonders Luxuriöses, aber für mich passt es.\n Die eigene Wohnung ist mir wichtiger geworden, als ich vorher gedacht hätte. Wenn ich einen langen Tag an der Hochschule hatte, bin ich froh, abends nicht noch abstimmen zu müssen, wer gerade die Küche braucht oder ob Besuch da ist. Ich kann arbeiten oder einfach meine Ruhe haben.\n Natürlich bezahle ich dafür auch entsprechend. Die Miete liegt bei 950 Euro warm. Insgesamt habe ich ungefähr 1.950 Euro im Monat eingeplant, aus dem Weiterbildungsgeld und dem Erasmus-Zuschuss.\n Damit komme ich zurecht, aber ich kann nicht ständig essen gehen. Ich koche viel selbst und schaue beim Einkaufen auf die Preise. Gerade bei frischen Lebensmitteln merke ich Unterschiede zu Wien.\n CAF-Wohngeld habe ich beantragt, aber bisher noch keine Auszahlung bekommen. Deshalb rechne ich im laufenden Budget nicht damit. Wenn es kommt, hilft es natürlich. Ich wollte aber vermeiden, dass ich die nächste Miete nur bezahlen kann, wenn der Antrag rechtzeitig bearbeitet wird.\n Für die Wege nutze ich das Fahrrad und die Métro. Mit dem Vélib’ fahre ich gern, auch weil ich nach einem Tag am Rechner noch etwas Bewegung bekomme. Je nach Strecke und Wetter nehme ich aber genauso die Bahn.",
+      "chunk_id": "p01_q6_0"
+    },
+    {
+      "rank": 16,
+      "score": 2.3908,
+      "document_id": "p14_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Inhaltlich finde ich gerade die Systems- und Sicherheitsthemen interessant. Was mich stört, ist weniger das Niveau als die Organisation. Ich hatte ein freieres, stärker forschungsorientiertes Studium erwartet, wie ich es von der KTH kenne. Stattdessen gibt es ziemlich feste Tagespläne, Anwesenheitskontrollen, kleinere Hausaufgaben und immer wieder kurze Abfragen. Man ist dadurch ständig beschäftigt, aber beschäftigt sein und etwas vertieft verstehen sind für mich nicht automatisch dasselbe. Der französische Sicherheitskurs fordert mich trotzdem: Ich kann gut mitdiskutieren, muss bei präzisen Fachbegriffen aber manchmal kurz überlegen. Mein Französisch war bei der Ankunft ungefähr B2; inzwischen werde ich vor allem fachlich deutlich sicherer.",
+      "matched_chunk": "Inhaltlich finde ich gerade die Systems- und Sicherheitsthemen interessant. Was mich stört, ist weniger das Niveau als die Organisation. Ich hatte ein freieres, stärker forschungsorientiertes Studium erwartet, wie ich es von der KTH kenne. Stattdessen gibt es ziemlich feste Tagespläne, Anwesenheitskontrollen, kleinere Hausaufgaben und immer wieder kurze Abfragen. Man ist dadurch ständig beschäftigt, aber beschäftigt sein und etwas vertieft verstehen sind für mich nicht automatisch dasselbe. Der französische Sicherheitskurs fordert mich trotzdem: Ich kann gut mitdiskutieren, muss bei präzisen Fachbegriffen aber manchmal kurz überlegen. Mein Französisch war bei der Ankunft ungefähr B2; inzwischen werde ich vor allem fachlich deutlich sicherer.",
+      "chunk_id": "p14_q5_0"
+    },
+    {
+      "rank": 17,
+      "score": 2.3347,
+      "document_id": "p11_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe versucht, Probleme möglichst direkt anzusprechen, bevor sie sich über längere Zeit aufstauen. Zum Beispiel haben wir über die Reinigung und gemeinsame Regeln gesprochen. Das funktioniert manchmal ganz gut, aber natürlich kann man nicht erwarten, dass sich alle plötzlich gleich verhalten.\n Ich glaube, ich musste auch lernen, nicht jede Kleinigkeit persönlich zu nehmen. Wenn man mit mehreren Menschen zusammenlebt, gibt es einfach unterschiedliche Gewohnheiten. Bei größeren Problemen würde ich allerdings schon versuchen, klar zu sagen, was mich stört, statt einfach immer nachzugeben.\n Die ISEP war für mich vor allem bei Fragen zum Studium und zur Organisation eine Anlaufstelle. Bei einem WG-Konflikt würde ich jetzt nicht erwarten, dass die Universität das für mich löst.",
+      "matched_chunk": "Ich habe versucht, Probleme möglichst direkt anzusprechen, bevor sie sich über längere Zeit aufstauen. Zum Beispiel haben wir über die Reinigung und gemeinsame Regeln gesprochen. Das funktioniert manchmal ganz gut, aber natürlich kann man nicht erwarten, dass sich alle plötzlich gleich verhalten.\n Ich glaube, ich musste auch lernen, nicht jede Kleinigkeit persönlich zu nehmen. Wenn man mit mehreren Menschen zusammenlebt, gibt es einfach unterschiedliche Gewohnheiten. Bei größeren Problemen würde ich allerdings schon versuchen, klar zu sagen, was mich stört, statt einfach immer nachzugeben.\n Die ISEP war für mich vor allem bei Fragen zum Studium und zur Organisation eine Anlaufstelle. Bei einem WG-Konflikt würde ich jetzt nicht erwarten, dass die Universität das für mich löst.",
+      "chunk_id": "p11_q9_0"
+    },
+    {
+      "rank": 18,
+      "score": 2.0465,
+      "document_id": "p15_q9_2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Kurswahl würde ich nicht nur auf den Titel und die Inhalte schauen, sondern auch auf die Prüfungsform und den tatsächlichen Arbeitsrhythmus: Gibt es wöchentliche Aufgaben? Ein Gruppenprojekt? Anwesenheitspflicht? Mehrere kleine Abgaben? Die englischen Informatikkurse haben fachlich gut zu mir gepasst, aber ich hatte unterschätzt, dass ich dadurch während des gesamten Semesters kontinuierlich arbeiten musste.\n Bei Gruppenarbeiten würde ich direkt am Anfang einen klar abgegrenzten Teil übernehmen und einen konkreten Termin dafür vereinbaren. Bei mir war das Problem weniger, dass ich die Aufgaben nicht konnte, sondern dass ich zu spät angefangen habe. Außerdem würde ich feste Zeitblöcke für Abgaben einplanen, zum Beispiel zwei Nachmittage pro Woche.\n Und ich würde Ausgehen nicht komplett streichen, aber realistischer planen. Mein Fehler war, Paris so zu planen, als wäre die Uni die freiwillige Nebenveranstaltung. Zwei gute Abende sind besser als vier Abende und danach Panik wegen einer Abgabe.",
+      "matched_chunk": "Bei der Kurswahl würde ich nicht nur auf den Titel und die Inhalte schauen, sondern auch auf die Prüfungsform und den tatsächlichen Arbeitsrhythmus: Gibt es wöchentliche Aufgaben? Ein Gruppenprojekt? Anwesenheitspflicht? Mehrere kleine Abgaben? Die englischen Informatikkurse haben fachlich gut zu mir gepasst, aber ich hatte unterschätzt, dass ich dadurch während des gesamten Semesters kontinuierlich arbeiten musste.\n Bei Gruppenarbeiten würde ich direkt am Anfang einen klar abgegrenzten Teil übernehmen und einen konkreten Termin dafür vereinbaren. Bei mir war das Problem weniger, dass ich die Aufgaben nicht konnte, sondern dass ich zu spät angefangen habe. Außerdem würde ich feste Zeitblöcke für Abgaben einplanen, zum Beispiel zwei Nachmittage pro Woche.\n Und ich würde Ausgehen nicht komplett streichen, aber realistischer planen. Mein Fehler war, Paris so zu planen, als wäre die Uni die freiwillige Nebenveranstaltung. Zwei gute Abende sind besser als vier Abende und danach Panik wegen einer Abgabe.",
+      "chunk_id": "p15_q9_2_0"
+    },
+    {
+      "rank": 19,
+      "score": 1.9315,
+      "document_id": "p11_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Kontakte habe ich vor allem über die ISEP und andere Erasmus-Studierende gefunden. Ich bin ziemlich offen und spreche Leute einfach an, deshalb war das für mich nicht so schwierig.\n Wir haben gemeinsam Paris erkundet, waren etwas trinken oder haben uns auch einfach zwischen den Kursen getroffen. Ich mag, dass dort Leute aus verschiedenen Ländern zusammenkommen.\n Gleichzeitig wollte ich nicht nur in einer internationalen Erasmus-Blase bleiben, sondern auch den normalen Alltag in Paris erleben. Deshalb bin ich auch öfter allein unterwegs gewesen oder habe versucht, Dinge außerhalb der typischen Erasmus-Aktivitäten zu machen.",
+      "matched_chunk": "Kontakte habe ich vor allem über die ISEP und andere Erasmus-Studierende gefunden. Ich bin ziemlich offen und spreche Leute einfach an, deshalb war das für mich nicht so schwierig.\n Wir haben gemeinsam Paris erkundet, waren etwas trinken oder haben uns auch einfach zwischen den Kursen getroffen. Ich mag, dass dort Leute aus verschiedenen Ländern zusammenkommen.\n Gleichzeitig wollte ich nicht nur in einer internationalen Erasmus-Blase bleiben, sondern auch den normalen Alltag in Paris erleben. Deshalb bin ich auch öfter allein unterwegs gewesen oder habe versucht, Dinge außerhalb der typischen Erasmus-Aktivitäten zu machen.",
+      "chunk_id": "p11_q7_0"
+    },
+    {
+      "rank": 20,
+      "score": 1.879,
+      "document_id": "p14_q9_2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ja, ich würde heute deutlich konkreter nach dem Ablauf fragen. Ich hatte vor allem geprüft, was unterrichtet wird und ob es in meinen Master passt. Das war nicht falsch, aber eben nur die halbe Information. Ein interessanter Kurstitel sagt mir noch nicht, ob ich selbstständig an einem größeren Projekt arbeite oder jede Woche mehrere kleine Pflichtaufgaben abgeben muss.\n Ich würde mir möglichst einen tatsächlichen Wochenplan und die Bewertungsregeln geben lassen. Und ich würde jemanden fragen, der den Kurs schon besucht hat: Wie oft musstest du da sein? Was passiert bei einer Fehlzeit? Wie viele laufende Abgaben gibt es wirklich? Vor allem würde ich zwischen offizieller Beschreibung und gelebtem Unterricht unterscheiden. „Eigenständiges Arbeiten“ kann offenbar auch heißen, dass man eigenständig bis morgen ein Arbeitsblatt fertig macht.\n Den französischen Sicherheitskurs würde ich deswegen wahrscheinlich nicht streichen. Die fachliche und sprachliche Herausforderung wollte ich ja bewusst. Ich würde eher darauf achten, dass nicht alle gewählten Kurse gleichzeitig meinen Kalender so eng festlegen. Mein Fehler war nicht, einen anspruchsvollen Kurs zu wählen, sondern anzunehmen, dass anspruchsvoll automatisch auch viel Freiheit bedeutet.",
+      "matched_chunk": "Ja, ich würde heute deutlich konkreter nach dem Ablauf fragen. Ich hatte vor allem geprüft, was unterrichtet wird und ob es in meinen Master passt. Das war nicht falsch, aber eben nur die halbe Information. Ein interessanter Kurstitel sagt mir noch nicht, ob ich selbstständig an einem größeren Projekt arbeite oder jede Woche mehrere kleine Pflichtaufgaben abgeben muss.\n Ich würde mir möglichst einen tatsächlichen Wochenplan und die Bewertungsregeln geben lassen. Und ich würde jemanden fragen, der den Kurs schon besucht hat: Wie oft musstest du da sein? Was passiert bei einer Fehlzeit? Wie viele laufende Abgaben gibt es wirklich? Vor allem würde ich zwischen offizieller Beschreibung und gelebtem Unterricht unterscheiden. „Eigenständiges Arbeiten“ kann offenbar auch heißen, dass man eigenständig bis morgen ein Arbeitsblatt fertig macht.\n Den französischen Sicherheitskurs würde ich deswegen wahrscheinlich nicht streichen. Die fachliche und sprachliche Herausforderung wollte ich ja bewusst. Ich würde eher darauf achten, dass nicht alle gewählten Kurse gleichzeitig meinen Kalender so eng festlegen. Mein Fehler war nicht, einen anspruchsvollen Kurs zu wählen, sondern anzunehmen, dass anspruchsvoll automatisch auch viel Freiheit bedeutet.",
+      "chunk_id": "p14_q9_2_0"
+    }
+  ]
+}

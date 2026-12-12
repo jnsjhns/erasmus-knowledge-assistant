@@ -1,0 +1,212 @@
+{
+  "query_id": "Q01",
+  "query": "Wie viel kostet das Wohnen und Leben in Paris für Austauschstudierende?",
+  "information_need": "Wie viel kostet das Wohnen und Leben in Paris für Austauschstudierende?",
+  "retriever": "bm25",
+  "run_id": "unchunked_v1",
+  "chunk_size_tokens": 0,
+  "overlap_tokens": 0,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 8.2584,
+      "document_id": "p10_q3",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die ersten Tage waren aufregend, weil gleichzeitig die neue Stadt, die ISEP und das Leben bei der Gastfamilie neu waren. Durch das Wohnen bei einer französischen Familie hatte ich von Anfang an mehr Kontakt mit der französischen Sprache und dem Alltag. Gleichzeitig hatte ich dadurch etwas weniger Privatsphäre als in einer eigenen Wohnung. Für die Orientierung in Paris habe ich hauptsächlich Metro und Bus genutzt und mich am Anfang auch an anderen Erasmus-Studierenden orientiert.",
+      "matched_chunk": "Die ersten Tage waren aufregend, weil gleichzeitig die neue Stadt, die ISEP und das Leben bei der Gastfamilie neu waren. Durch das Wohnen bei einer französischen Familie hatte ich von Anfang an mehr Kontakt mit der französischen Sprache und dem Alltag. Gleichzeitig hatte ich dadurch etwas weniger Privatsphäre als in einer eigenen Wohnung. Für die Orientierung in Paris habe ich hauptsächlich Metro und Bus genutzt und mich am Anfang auch an anderen Erasmus-Studierenden orientiert.",
+      "chunk_id": "p10_q3_0"
+    },
+    {
+      "rank": 2,
+      "score": 6.6949,
+      "document_id": "p03_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne in einer 3er-WG in Belleville, im 20. Arrondissement, mit einer Französin und einem Spanier. Das ist echt nett, lebendig, viel los abends. Mein Zimmer kostet 1.050 Euro warm, das ist schon happig, aber für Paris wohl nicht ungewöhnlich. Insgesamt habe ich ca. 2.100 Euro im Monat zur Verfügung, durch das Werkstudentengehalt und den Erasmus-Zuschuss. Dadurch ist es bei mir komfortabel, ich muss nicht jeden Euro umdrehen. Wenn ich nur vom Zuschuss leben müsste, wäre es dagegen ziemlich eng, das sieht man bei anderen hier. Ich fahre viel Rad und Métro, Essen und Cafés gehen schnell ins Geld, aber das ist mir egal. Meine Sorge ist eher der Winter, die Altbauwohnung ist bestimmt schlecht isoliert, mal sehen, wie kalt es wird.",
+      "matched_chunk": "Ich wohne in einer 3er-WG in Belleville, im 20. Arrondissement, mit einer Französin und einem Spanier. Das ist echt nett, lebendig, viel los abends. Mein Zimmer kostet 1.050 Euro warm, das ist schon happig, aber für Paris wohl nicht ungewöhnlich. Insgesamt habe ich ca. 2.100 Euro im Monat zur Verfügung, durch das Werkstudentengehalt und den Erasmus-Zuschuss. Dadurch ist es bei mir komfortabel, ich muss nicht jeden Euro umdrehen. Wenn ich nur vom Zuschuss leben müsste, wäre es dagegen ziemlich eng, das sieht man bei anderen hier. Ich fahre viel Rad und Métro, Essen und Cafés gehen schnell ins Geld, aber das ist mir egal. Meine Sorge ist eher der Winter, die Altbauwohnung ist bestimmt schlecht isoliert, mal sehen, wie kalt es wird.",
+      "chunk_id": "p03_q6_0"
+    },
+    {
+      "rank": 3,
+      "score": 4.813,
+      "document_id": "OFF_10",
+      "source_type": "official",
+      "topic": "campus_location",
+      "text": "Die ISEP hat in der Region Paris zwei Campus: den Campus Notre-Dame-des-Champs im 6. Arrondissement von Paris und den Campus Notre-Dame-de-Lorette in Issy-les-Moulineaux. Austauschstudierende sollten vor der Ankunft prüfen, an welchem Campus ihre Kurse stattfinden.",
+      "matched_chunk": "Die ISEP hat in der Region Paris zwei Campus: den Campus Notre-Dame-des-Champs im 6. Arrondissement von Paris und den Campus Notre-Dame-de-Lorette in Issy-les-Moulineaux. Austauschstudierende sollten vor der Ankunft prüfen, an welchem Campus ihre Kurse stattfinden.",
+      "chunk_id": "OFF_10_0"
+    },
+    {
+      "rank": 4,
+      "score": 4.8076,
+      "document_id": "p11_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Also, ich bin Pierre, 22 Jahre alt, komme aus Belgien und studiere Informatik an der Université de Liège. Ich bin jetzt im fünften Semester. Ich wollte schon ziemlich lange einmal in Paris wohnen, nicht nur für ein verlängertes Wochenende, und die ISEP hat mich wegen der technischen Ausrichtung besonders interessiert. Ich hatte den Eindruck, dass ich dort fachlich wirklich viel lernen kann – und bisher hat sich das auch bestätigt.",
+      "matched_chunk": "Also, ich bin Pierre, 22 Jahre alt, komme aus Belgien und studiere Informatik an der Université de Liège. Ich bin jetzt im fünften Semester. Ich wollte schon ziemlich lange einmal in Paris wohnen, nicht nur für ein verlängertes Wochenende, und die ISEP hat mich wegen der technischen Ausrichtung besonders interessiert. Ich hatte den Eindruck, dass ich dort fachlich wirklich viel lernen kann – und bisher hat sich das auch bestätigt.",
+      "chunk_id": "p11_q1_0"
+    },
+    {
+      "rank": 5,
+      "score": 4.6293,
+      "document_id": "p07_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am meisten über das Wohnheim, weil dort viele internationale Leute wohnen. Man kommt in der Küche, im Garten oder bei Veranstaltungen ins Gespräch. An der ISEP lernt man andere Erasmus-Leute in den Kursen kennen. Ich habe auch ErasmusPlace entdeckt. Die organisieren Events und Reisen für Erasmus-Studierende. Das finde ich eine gute Idee, um neue Leute zu treffen und nicht nur in Paris zu hängen. Ich würde das jedem empfehlen, der Anschluss sucht und auch mal raus will.",
+      "matched_chunk": "Am meisten über das Wohnheim, weil dort viele internationale Leute wohnen. Man kommt in der Küche, im Garten oder bei Veranstaltungen ins Gespräch. An der ISEP lernt man andere Erasmus-Leute in den Kursen kennen. Ich habe auch ErasmusPlace entdeckt. Die organisieren Events und Reisen für Erasmus-Studierende. Das finde ich eine gute Idee, um neue Leute zu treffen und nicht nur in Paris zu hängen. Ich würde das jedem empfehlen, der Anschluss sucht und auch mal raus will.",
+      "chunk_id": "p07_q7_0"
+    },
+    {
+      "rank": 6,
+      "score": 4.4712,
+      "document_id": "OFF_04",
+      "source_type": "official",
+      "topic": "housing",
+      "text": "Die ISEP unterstützt Austauschstudierende bei der Wohnungssuche. Möglich sind unter anderem ein Wohnheim, ein privates Zimmer oder eine Wohnung. Das genaue Verfahren wird nach der Zulassung mitgeteilt.",
+      "matched_chunk": "Die ISEP unterstützt Austauschstudierende bei der Wohnungssuche. Möglich sind unter anderem ein Wohnheim, ein privates Zimmer oder eine Wohnung. Das genaue Verfahren wird nach der Zulassung mitgeteilt.",
+      "chunk_id": "OFF_04_0"
+    },
+    {
+      "rank": 7,
+      "score": 4.4712,
+      "document_id": "OFF_11",
+      "source_type": "official",
+      "topic": "ects",
+      "text": "Austauschstudierende an der ISEP müssen pro Semester mindestens 15 ECTS belegen. Das entspricht dem Mindestumfang für einen Austausch an der ISEP.",
+      "matched_chunk": "Austauschstudierende an der ISEP müssen pro Semester mindestens 15 ECTS belegen. Das entspricht dem Mindestumfang für einen Austausch an der ISEP.",
+      "chunk_id": "OFF_11_0"
+    },
+    {
+      "rank": 8,
+      "score": 4.3218,
+      "document_id": "p10_q2_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde empfehlen, die Aufgaben und Arbeitszeiten wirklich vor dem Einzug genau zu besprechen. Erasmus und Au-pair lassen sich gut kombinieren, aber beides kostet Zeit und Energie. Für mich ist vor allem die zeitliche Organisation eine Herausforderung, weil ISEP-Aufgaben, Prüfungen und Au-pair-Zeiten zusammenpassen müssen. Deshalb sollte man vorher klären, wie viele Stunden man arbeitet und ob genügend freie Zeit für das Studium bleibt.",
+      "matched_chunk": "Ich würde empfehlen, die Aufgaben und Arbeitszeiten wirklich vor dem Einzug genau zu besprechen. Erasmus und Au-pair lassen sich gut kombinieren, aber beides kostet Zeit und Energie. Für mich ist vor allem die zeitliche Organisation eine Herausforderung, weil ISEP-Aufgaben, Prüfungen und Au-pair-Zeiten zusammenpassen müssen. Deshalb sollte man vorher klären, wie viele Stunden man arbeitet und ob genügend freie Zeit für das Studium bleibt.",
+      "chunk_id": "p10_q2_1_0"
+    },
+    {
+      "rank": 9,
+      "score": 4.2747,
+      "document_id": "p06_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Florentin, 22, und studiere Informatik im Bachelor an einer Uni in Schweden. Ich war im fünften Semester, als ich nach Paris gegangen bin. Ich bin in Frankreich geboren und mit zwölf nach Schweden gezogen. Französisch ist also meine Muttersprache, aber Frankreich kannte ich eigentlich nur aus meiner Kindheit und aus Ferien. Ich wollte wieder länger dort leben und gleichzeitig technisch was lernen. Die ISEP hatte genau die Kurse, die mich interessiert haben, vor allem Machine Learning.",
+      "matched_chunk": "Ich bin Florentin, 22, und studiere Informatik im Bachelor an einer Uni in Schweden. Ich war im fünften Semester, als ich nach Paris gegangen bin. Ich bin in Frankreich geboren und mit zwölf nach Schweden gezogen. Französisch ist also meine Muttersprache, aber Frankreich kannte ich eigentlich nur aus meiner Kindheit und aus Ferien. Ich wollte wieder länger dort leben und gleichzeitig technisch was lernen. Die ISEP hatte genau die Kurse, die mich interessiert haben, vor allem Machine Learning.",
+      "chunk_id": "p06_q1_0"
+    },
+    {
+      "rank": 10,
+      "score": 4.2491,
+      "document_id": "p04_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "matched_chunk": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "chunk_id": "p04_q1_0"
+    },
+    {
+      "rank": 11,
+      "score": 4.1726,
+      "document_id": "OFF_02",
+      "source_type": "official",
+      "topic": "courses",
+      "text": "Austauschstudierende können Module und Laborveranstaltungen aus dem Curriculum des dritten, vierten oder fünften Jahres besuchen. Es gibt Kurse, die auf Englisch unterrichtet werden. Je nach Programm kann auch ein Projekt oder Praktikum im Labor möglich sein.",
+      "matched_chunk": "Austauschstudierende können Module und Laborveranstaltungen aus dem Curriculum des dritten, vierten oder fünften Jahres besuchen. Es gibt Kurse, die auf Englisch unterrichtet werden. Je nach Programm kann auch ein Projekt oder Praktikum im Labor möglich sein.",
+      "chunk_id": "OFF_02_0"
+    },
+    {
+      "rank": 12,
+      "score": 4.0639,
+      "document_id": "p05_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Bewerbung lief eigentlich ganz smooth. An meiner Heimatuni in Turin gab es ein Erasmus-Büro, das hat die meisten Formalitäten übernommen. Ich musste Motivationsschreiben, Notenspiegel und so Zeug einreichen, dann kam relativ schnell die Zusage.\n Bei der Unterkunftssuche war’s schon stressiger. Ich wollte nicht zu viel Miete zahlen, aber gleichzeitig auch nicht total am Rand wohnen. Hab dann über verschiedene Facebook-Gruppen und WG-Gesuche gesucht und am Ende ein Zimmer in einer WG im 13. Arrondissement gefunden. Die Anreise war dann relativ unkompliziert – Flug von Turin nach Paris, dann mit der RER direkt in die Stadt.",
+      "matched_chunk": "Die Bewerbung lief eigentlich ganz smooth. An meiner Heimatuni in Turin gab es ein Erasmus-Büro, das hat die meisten Formalitäten übernommen. Ich musste Motivationsschreiben, Notenspiegel und so Zeug einreichen, dann kam relativ schnell die Zusage.\n Bei der Unterkunftssuche war’s schon stressiger. Ich wollte nicht zu viel Miete zahlen, aber gleichzeitig auch nicht total am Rand wohnen. Hab dann über verschiedene Facebook-Gruppen und WG-Gesuche gesucht und am Ende ein Zimmer in einer WG im 13. Arrondissement gefunden. Die Anreise war dann relativ unkompliziert – Flug von Turin nach Paris, dann mit der RER direkt in die Stadt.",
+      "chunk_id": "p05_q2_0"
+    },
+    {
+      "rank": 13,
+      "score": 4.0311,
+      "document_id": "p04_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Bewerbung lief über meine Heimatuniversität und das Erasmus-Programm. Ich musste mich relativ früh um das Learning Agreement, Versicherungen und weitere Dokumente kümmern. Die Unterkunft war für mich zunächst die größte Unsicherheit. Eine private Wohnung in Paris war mir zu teuer und die Wohnungssuche aus Spanien heraus erschien mir kompliziert. Deshalb habe ich mich für ein CROUS-Wohnheim beworben.\n Die Bewerbung dafür habe ich möglichst früh gemacht, weil ich gehört hatte, dass die Plätze begrenzt sind. Als die Zusage kam, war ich erleichtert, weil ich dadurch schon vor der Anreise wusste, wo ich wohnen würde. Für die Anreise selbst habe ich nicht viel organisiert, aber ich war trotzdem nervös, weil ich nur wenig Französisch konnte.",
+      "matched_chunk": "Die Bewerbung lief über meine Heimatuniversität und das Erasmus-Programm. Ich musste mich relativ früh um das Learning Agreement, Versicherungen und weitere Dokumente kümmern. Die Unterkunft war für mich zunächst die größte Unsicherheit. Eine private Wohnung in Paris war mir zu teuer und die Wohnungssuche aus Spanien heraus erschien mir kompliziert. Deshalb habe ich mich für ein CROUS-Wohnheim beworben.\n Die Bewerbung dafür habe ich möglichst früh gemacht, weil ich gehört hatte, dass die Plätze begrenzt sind. Als die Zusage kam, war ich erleichtert, weil ich dadurch schon vor der Anreise wusste, wo ich wohnen würde. Für die Anreise selbst habe ich nicht viel organisiert, aber ich war trotzdem nervös, weil ich nur wenig Französisch konnte.",
+      "chunk_id": "p04_q2_0"
+    },
+    {
+      "rank": 14,
+      "score": 4.0148,
+      "document_id": "p05_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Kontakte zu anderen Studierenden waren eigentlich kein Problem. Über die ISEP gab es Welcome-Events, und dann haben sich schnell WhatsApp-Gruppen gebildet. Ich bin auch relativ aktiv, was angeht – hab mich bei ein paar studentischen Initiativen gemeldet und bin öfter mit Leuten was trinken oder essen gegangen.\n Was das Leben in Paris angeht: Ich nutze die Stadt ziemlich viel. Metro und Fahrrad sind meine Hauptverkehrsmittel. Am Wochenende sind wir oft in verschiedene Viertel gefahren, haben Märkte besucht oder sind einfach durch die Stadt gelaufen. So lernt man Paris am besten kennen, finde ich.",
+      "matched_chunk": "Kontakte zu anderen Studierenden waren eigentlich kein Problem. Über die ISEP gab es Welcome-Events, und dann haben sich schnell WhatsApp-Gruppen gebildet. Ich bin auch relativ aktiv, was angeht – hab mich bei ein paar studentischen Initiativen gemeldet und bin öfter mit Leuten was trinken oder essen gegangen.\n Was das Leben in Paris angeht: Ich nutze die Stadt ziemlich viel. Metro und Fahrrad sind meine Hauptverkehrsmittel. Am Wochenende sind wir oft in verschiedene Viertel gefahren, haben Märkte besucht oder sind einfach durch die Stadt gelaufen. So lernt man Paris am besten kennen, finde ich.",
+      "chunk_id": "p05_q7_0"
+    },
+    {
+      "rank": 15,
+      "score": 3.8313,
+      "document_id": "OFF_01",
+      "source_type": "official",
+      "topic": "application",
+      "text": "Bewerbungsfristen für Austauschstudierende an der ISEP sind der 31. Mai für das erste Semester (Anfang September bis Ende Januar) und der 31. Oktober für das zweite Semester (Anfang Februar bis Ende Juni). Interessierte Studierende müssen zunächst über das International Office ihrer Heimatuniversität nominiert werden.",
+      "matched_chunk": "Bewerbungsfristen für Austauschstudierende an der ISEP sind der 31. Mai für das erste Semester (Anfang September bis Ende Januar) und der 31. Oktober für das zweite Semester (Anfang Februar bis Ende Juni). Interessierte Studierende müssen zunächst über das International Office ihrer Heimatuniversität nominiert werden.",
+      "chunk_id": "OFF_01_0"
+    },
+    {
+      "rank": 16,
+      "score": 3.6099,
+      "document_id": "p07_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich recherchiere viel selbst und nutze Übersetzungs-Apps. Bei wichtigen Sachen frage ich lieber direkt nach, bevor ich etwas falsch verstehe. Ich lerne jetzt auch langsam ein paar Basics, zum Beispiel für Bestellungen und Begrüßungen. Von der ISEP kam Unterstützung vor allem über die Ansprechpersonen für Austauschstudierende, die auf Fragen geantwortet haben. Hilfe gab es auch von anderen Leuten im Wohnheim, die schon länger Französisch können.",
+      "matched_chunk": "Ich recherchiere viel selbst und nutze Übersetzungs-Apps. Bei wichtigen Sachen frage ich lieber direkt nach, bevor ich etwas falsch verstehe. Ich lerne jetzt auch langsam ein paar Basics, zum Beispiel für Bestellungen und Begrüßungen. Von der ISEP kam Unterstützung vor allem über die Ansprechpersonen für Austauschstudierende, die auf Fragen geantwortet haben. Hilfe gab es auch von anderen Leuten im Wohnheim, die schon länger Französisch können.",
+      "chunk_id": "p07_q9_0"
+    },
+    {
+      "rank": 17,
+      "score": 3.5331,
+      "document_id": "p12_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ja, gerne. Ich heiße Luis, bin 22 Jahre alt und komme aus Kroatien. Ich studiere im fünften Bachelorsemester Software Engineering an der Algebra Bernays University in Zagreb. Ich wollte schon länger einmal für längere Zeit ins Ausland und nicht nur für ein paar Wochen verreisen. Ich wollte auch selbstständiger werden und einmal in einer größeren Stadt leben.\n Paris hat mich natürlich wegen der Stadt selbst interessiert, aber ich wollte auch sehen, wie ein eher praxisorientiertes Informatikstudium in Frankreich im Vergleich zu meinem Studium in Zagreb ist. Außerdem wollte ich mein Französisch verbessern. Ich hatte vor der Anreise allerdings erst ungefähr A1 und wusste schon, dass das wahrscheinlich nicht ganz einfach werden würde.",
+      "matched_chunk": "Ja, gerne. Ich heiße Luis, bin 22 Jahre alt und komme aus Kroatien. Ich studiere im fünften Bachelorsemester Software Engineering an der Algebra Bernays University in Zagreb. Ich wollte schon länger einmal für längere Zeit ins Ausland und nicht nur für ein paar Wochen verreisen. Ich wollte auch selbstständiger werden und einmal in einer größeren Stadt leben.\n Paris hat mich natürlich wegen der Stadt selbst interessiert, aber ich wollte auch sehen, wie ein eher praxisorientiertes Informatikstudium in Frankreich im Vergleich zu meinem Studium in Zagreb ist. Außerdem wollte ich mein Französisch verbessern. Ich hatte vor der Anreise allerdings erst ungefähr A1 und wusste schon, dass das wahrscheinlich nicht ganz einfach werden würde.",
+      "chunk_id": "p12_q1_0"
+    },
+    {
+      "rank": 18,
+      "score": 3.4782,
+      "document_id": "p12_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei mir war die internationale Sportgruppe während der Einführungswoche wahrscheinlich am hilfreichsten. Dort habe ich Studierende aus verschiedenen Ländern kennengelernt und nicht nur Leute von der ISEP. Danach haben wir uns immer wieder getroffen, gemeinsam gekocht oder sind durch verschiedene Viertel von Paris gelaufen.\n An der ISEP selbst gab es natürlich auch Möglichkeiten, andere Austauschstudierende kennenzulernen. Zusätzlich habe ich WhatsApp- und Facebook-Gruppen genutzt. Gerade am Anfang waren die ziemlich praktisch, weil man dort schnell mitbekommen hat, was andere machen.\n Mein Französisch hat sich eher langsam verbessert. Ich habe nicht plötzlich angefangen, fließend zu sprechen. Aber durch alltägliche Situationen konnte ich irgendwann kleine Gespräche führen und mich zum Beispiel in Geschäften oder im öffentlichen Verkehr besser verständigen.",
+      "matched_chunk": "Bei mir war die internationale Sportgruppe während der Einführungswoche wahrscheinlich am hilfreichsten. Dort habe ich Studierende aus verschiedenen Ländern kennengelernt und nicht nur Leute von der ISEP. Danach haben wir uns immer wieder getroffen, gemeinsam gekocht oder sind durch verschiedene Viertel von Paris gelaufen.\n An der ISEP selbst gab es natürlich auch Möglichkeiten, andere Austauschstudierende kennenzulernen. Zusätzlich habe ich WhatsApp- und Facebook-Gruppen genutzt. Gerade am Anfang waren die ziemlich praktisch, weil man dort schnell mitbekommen hat, was andere machen.\n Mein Französisch hat sich eher langsam verbessert. Ich habe nicht plötzlich angefangen, fließend zu sprechen. Aber durch alltägliche Situationen konnte ich irgendwann kleine Gespräche führen und mich zum Beispiel in Geschäften oder im öffentlichen Verkehr besser verständigen.",
+      "chunk_id": "p12_q7_0"
+    },
+    {
+      "rank": 19,
+      "score": 3.3991,
+      "document_id": "p03_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Sophie, 26, komme aus Deutschland und studiere im vierten Semester Informatik im Master an der HAW Hamburg. Ich bin zweisprachig aufgewachsen, also Deutsch und Slowakisch, und arbeite nebenbei remote als Softwareentwicklerin für eine Digitalagentur in Hamburg, 20 Stunden die Woche. Warum Paris? Ehrlich gesagt, ich war privat schon so oft im Urlaub dort und bin einfach komplett verliebt in die Stadt. Die ISEP war für mich sozusagen das organisatorische Ticket, um mal ein halbes Jahr legal, gefördert und ohne schlechtes Gewissen dort zu leben. Fachlich war das nicht der Hauptgrund, das gebe ich offen zu. Ich wollte den Einstieg ins Vollzeitleben noch ein bisschen rausschieben, der Vertrag bei der Agentur ist eh schon unterschrieben.",
+      "matched_chunk": "Ich bin Sophie, 26, komme aus Deutschland und studiere im vierten Semester Informatik im Master an der HAW Hamburg. Ich bin zweisprachig aufgewachsen, also Deutsch und Slowakisch, und arbeite nebenbei remote als Softwareentwicklerin für eine Digitalagentur in Hamburg, 20 Stunden die Woche. Warum Paris? Ehrlich gesagt, ich war privat schon so oft im Urlaub dort und bin einfach komplett verliebt in die Stadt. Die ISEP war für mich sozusagen das organisatorische Ticket, um mal ein halbes Jahr legal, gefördert und ohne schlechtes Gewissen dort zu leben. Fachlich war das nicht der Hauptgrund, das gebe ich offen zu. Ich wollte den Einstieg ins Vollzeitleben noch ein bisschen rausschieben, der Vertrag bei der Agentur ist eh schon unterschrieben.",
+      "chunk_id": "p03_q1_0"
+    },
+    {
+      "rank": 20,
+      "score": 3.3818,
+      "document_id": "p13_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Daria, 19 Jahre alt, komme aus Deutschland und studiere im dritten Semester Informatik an der HTW Berlin. Ich habe mich für das Erasmus-Semester an der ISEP entschieden, weil ich zum ersten Mal längere Zeit im Ausland leben wollte und die ISEP als technische Hochschule gut zu meinem Studium gepasst hat. Besonders interessant fand ich, dass ich dort technische Kurse auf Englisch belegen konnte. Ich wollte außerdem selbstständiger werden und meine Programmiererfahrung erweitern.",
+      "matched_chunk": "Ich bin Daria, 19 Jahre alt, komme aus Deutschland und studiere im dritten Semester Informatik an der HTW Berlin. Ich habe mich für das Erasmus-Semester an der ISEP entschieden, weil ich zum ersten Mal längere Zeit im Ausland leben wollte und die ISEP als technische Hochschule gut zu meinem Studium gepasst hat. Besonders interessant fand ich, dass ich dort technische Kurse auf Englisch belegen konnte. Ich wollte außerdem selbstständiger werden und meine Programmiererfahrung erweitern.",
+      "chunk_id": "p13_q1_0"
+    }
+  ]
+}

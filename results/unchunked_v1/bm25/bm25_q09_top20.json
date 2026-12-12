@@ -1,0 +1,212 @@
+{
+  "query_id": "Q09",
+  "query": "Welche Unterstützung bietet das International Office oder die ISEP bei Problemen, und wo müssen Studierende sich selbst helfen?",
+  "information_need": "Welche Unterstützung bietet das International Office oder die ISEP bei Problemen, und wo müssen Studierende sich selbst helfen?",
+  "retriever": "bm25",
+  "run_id": "unchunked_v1",
+  "chunk_size_tokens": 0,
+  "overlap_tokens": 0,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 16.4609,
+      "document_id": "p10_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich plane meine Woche inzwischen möglichst früh und stimme mich mit der Gastfamilie ab, wenn an der ISEP besonders viel zu tun ist. Für die Sprache versuche ich, möglichst viel Französisch im Alltag zu sprechen, auch wenn ich nicht alles verstehe. Neue Wörter schreibe ich mir auf und versuche, sie später wieder zu verwenden. Bei organisatorischen Fragen zur ISEP kann ich mich an das International Office wenden. Bei fachlichen Problemen helfen mir außerdem die Lehrenden oder andere Studierende.",
+      "matched_chunk": "Ich plane meine Woche inzwischen möglichst früh und stimme mich mit der Gastfamilie ab, wenn an der ISEP besonders viel zu tun ist. Für die Sprache versuche ich, möglichst viel Französisch im Alltag zu sprechen, auch wenn ich nicht alles verstehe. Neue Wörter schreibe ich mir auf und versuche, sie später wieder zu verwenden. Bei organisatorischen Fragen zur ISEP kann ich mich an das International Office wenden. Bei fachlichen Problemen helfen mir außerdem die Lehrenden oder andere Studierende.",
+      "chunk_id": "p10_q9_0"
+    },
+    {
+      "rank": 2,
+      "score": 11.4127,
+      "document_id": "OFF_01",
+      "source_type": "official",
+      "topic": "application",
+      "text": "Bewerbungsfristen für Austauschstudierende an der ISEP sind der 31. Mai für das erste Semester (Anfang September bis Ende Januar) und der 31. Oktober für das zweite Semester (Anfang Februar bis Ende Juni). Interessierte Studierende müssen zunächst über das International Office ihrer Heimatuniversität nominiert werden.",
+      "matched_chunk": "Bewerbungsfristen für Austauschstudierende an der ISEP sind der 31. Mai für das erste Semester (Anfang September bis Ende Januar) und der 31. Oktober für das zweite Semester (Anfang Februar bis Ende Juni). Interessierte Studierende müssen zunächst über das International Office ihrer Heimatuniversität nominiert werden.",
+      "chunk_id": "OFF_01_0"
+    },
+    {
+      "rank": 3,
+      "score": 8.0418,
+      "document_id": "p13_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe zunächst versucht, alles allein zu lösen, wahrscheinlich auch zu lange. Ich habe die Kursunterlagen selbst zusammengesucht und meine Kommilitonin um Hilfe gebeten. Sie hat mir beim Nachholen des Stoffes geholfen und beim International Office noch einmal nachgehakt. Für den Arztbesuch und die Unterlagen musste ich mich größtenteils selbst organisieren. Von der ISEP gab es zwar Informationen über die Website und per E-Mail, aber in meiner konkreten Situation hätte ich mir eine deutlich schnellere und persönlichere Unterstützung gewünscht.",
+      "matched_chunk": "Ich habe zunächst versucht, alles allein zu lösen, wahrscheinlich auch zu lange. Ich habe die Kursunterlagen selbst zusammengesucht und meine Kommilitonin um Hilfe gebeten. Sie hat mir beim Nachholen des Stoffes geholfen und beim International Office noch einmal nachgehakt. Für den Arztbesuch und die Unterlagen musste ich mich größtenteils selbst organisieren. Von der ISEP gab es zwar Informationen über die Website und per E-Mail, aber in meiner konkreten Situation hätte ich mir eine deutlich schnellere und persönlichere Unterstützung gewünscht.",
+      "chunk_id": "p13_q9_0"
+    },
+    {
+      "rank": 4,
+      "score": 6.8745,
+      "document_id": "p04_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei den fachlichen Problemen habe ich zunächst versucht, selbstständig Lösungen zu finden. Ich habe Vorlesungsunterlagen noch einmal durchgearbeitet, zusätzliche Quellen gesucht und KI genutzt, wenn mir ein Konzept oder ein Fachbegriff nicht klar war. Das hat meistens gut funktioniert, solange ich schon ungefähr verstanden hatte, worum es ging.\n Wenn ich organisatorische Fragen hatte, habe ich mich an das International Office der ISEP oder meine Erasmus-Koordinatorin in Sevilla gewandt. Anfangs habe ich manchmal zu allgemein gefragt und dadurch nicht die Antwort bekommen, die ich eigentlich gebraucht hätte. Später habe ich meine Fragen konkreter formuliert und möglichst direkt angegeben, welchen Kurs oder welches Dokument es betrifft.\n Gegen das Heimweh hat mir vor allem geholfen, regelmäßig mit meiner Familie zu telefonieren, aber gleichzeitig meinen Alltag in Paris nicht aufzugeben. Ich habe versucht, mich auch dann mit anderen zu verabreden, wenn ich eigentlich lieber zu Hause geblieben wäre.",
+      "matched_chunk": "Bei den fachlichen Problemen habe ich zunächst versucht, selbstständig Lösungen zu finden. Ich habe Vorlesungsunterlagen noch einmal durchgearbeitet, zusätzliche Quellen gesucht und KI genutzt, wenn mir ein Konzept oder ein Fachbegriff nicht klar war. Das hat meistens gut funktioniert, solange ich schon ungefähr verstanden hatte, worum es ging.\n Wenn ich organisatorische Fragen hatte, habe ich mich an das International Office der ISEP oder meine Erasmus-Koordinatorin in Sevilla gewandt. Anfangs habe ich manchmal zu allgemein gefragt und dadurch nicht die Antwort bekommen, die ich eigentlich gebraucht hätte. Später habe ich meine Fragen konkreter formuliert und möglichst direkt angegeben, welchen Kurs oder welches Dokument es betrifft.\n Gegen das Heimweh hat mir vor allem geholfen, regelmäßig mit meiner Familie zu telefonieren, aber gleichzeitig meinen Alltag in Paris nicht aufzugeben. Ich habe versucht, mich auch dann mit anderen zu verabreden, wenn ich eigentlich lieber zu Hause geblieben wäre.",
+      "chunk_id": "p04_q9_0"
+    },
+    {
+      "rank": 5,
+      "score": 6.8178,
+      "document_id": "p02_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe erst mal versucht, nicht bei jeder kleinen Schwierigkeit sofort auf Englisch umzuschalten. Also beim Bestellen meinen Satz auf Französisch sagen, die Antwort abwarten und, wenn ich nichts verstehe, um Wiederholung bitten. Vorher habe ich oft schon Englisch gesprochen, bevor die andere Person überhaupt etwas sagen konnte. War bequem, aber so lerne ich natürlich nichts.\n Ein Freund hat mir ein paar Sätze aufgeschrieben, die ich tatsächlich brauche. Nicht irgendwelche Beispielsätze über einen Hund im Garten, sondern „Kannst du langsamer sprechen?“ oder „Ich hätte gern …“. Die habe ich auf dem Handy. In der Küche im Wohnheim frage ich auch manchmal nach einzelnen Wörtern. Da ist es mir ziemlich egal, wenn ich etwas falsch ausspreche. Die Leute korrigieren mich, wir lachen kurz, fertig.\n Nach dem Abend in der Bar habe ich meinem Freund auch gesagt, dass ich ziemlich raus war. Er hatte das gar nicht so wahrgenommen, weil er zwischendurch übersetzt hatte. Seitdem achtet er etwas mehr darauf, mich wieder ins Gespräch zu holen. Ich will aber nicht, dass er den ganzen Abend mein Dolmetscher ist. Das wäre für uns beide nervig.\n Bei der ISEP habe ich im International Office persönlich gefragt, welche Möglichkeiten es für Französisch auf Anfängerniveau gibt. Ich habe Hinweise zu einem Sprachkurs bekommen, aber bisher noch nicht regelmäßig daran teilgenommen. Da muss ich schon ehrlich sein: Die Unterstützung war da, nur habe ich am Anfang den Kurs nicht besonders dringend gefunden. Dann waren wieder Projekttermine und Verabredungen wichtiger.\n Am meisten helfen mir bisher also die Leute um mich herum und diese kleinen Alltagssituationen. Für einfache Bestellungen reicht es inzwischen. Um in einer französischen Runde wirklich mitzureden, noch lange nicht. Das ist bisher eher ein Anfang als eine gelöste Sache.",
+      "matched_chunk": "Ich habe erst mal versucht, nicht bei jeder kleinen Schwierigkeit sofort auf Englisch umzuschalten. Also beim Bestellen meinen Satz auf Französisch sagen, die Antwort abwarten und, wenn ich nichts verstehe, um Wiederholung bitten. Vorher habe ich oft schon Englisch gesprochen, bevor die andere Person überhaupt etwas sagen konnte. War bequem, aber so lerne ich natürlich nichts.\n Ein Freund hat mir ein paar Sätze aufgeschrieben, die ich tatsächlich brauche. Nicht irgendwelche Beispielsätze über einen Hund im Garten, sondern „Kannst du langsamer sprechen?“ oder „Ich hätte gern …“. Die habe ich auf dem Handy. In der Küche im Wohnheim frage ich auch manchmal nach einzelnen Wörtern. Da ist es mir ziemlich egal, wenn ich etwas falsch ausspreche. Die Leute korrigieren mich, wir lachen kurz, fertig.\n Nach dem Abend in der Bar habe ich meinem Freund auch gesagt, dass ich ziemlich raus war. Er hatte das gar nicht so wahrgenommen, weil er zwischendurch übersetzt hatte. Seitdem achtet er etwas mehr darauf, mich wieder ins Gespräch zu holen. Ich will aber nicht, dass er den ganzen Abend mein Dolmetscher ist. Das wäre für uns beide nervig.\n Bei der ISEP habe ich im International Office persönlich gefragt, welche Möglichkeiten es für Französisch auf Anfängerniveau gibt. Ich habe Hinweise zu einem Sprachkurs bekommen, aber bisher noch nicht regelmäßig daran teilgenommen. Da muss ich schon ehrlich sein: Die Unterstützung war da, nur habe ich am Anfang den Kurs nicht besonders dringend gefunden. Dann waren wieder Projekttermine und Verabredungen wichtiger.\n Am meisten helfen mir bisher also die Leute um mich herum und diese kleinen Alltagssituationen. Für einfache Bestellungen reicht es inzwischen. Um in einer französischen Runde wirklich mitzureden, noch lange nicht. Das ist bisher eher ein Anfang als eine gelöste Sache.",
+      "chunk_id": "p02_q9_0"
+    },
+    {
+      "rank": 6,
+      "score": 6.3496,
+      "document_id": "p09_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Klar die Wohnungssuche. Das Airbnb war ja nur als Puffer gedacht, aber eine langfristige Unterkunft zu finden, war schwieriger als gedacht. Das Pariser Wohnungsmarkt-System ist für Neulinge sehr zäh: Viele Inserate sind unseriös, die Nachfrage ist riesig, und als ausländischer Student ohne französisches Einkommen oder französische Bürgen sind viele Vermieter skeptisch. Ich hatte zwei oder drei Besichtigungen, bei denen nach den ersten fünf Minuten klar war, dass es nicht klappt, weil ich die üblichen Nachweise nicht vorlegen konnte.\n Dazu kam, dass ich vom International Office der ISEP bei diesem Thema leider keine wesentliche Unterstützung erfahren habe. Es gab Hinweise auf Plattformen und allgemeine Links, aber keine konkrete Hilfe. Das war ehrlich gesagt enttäuschend, gerade weil Wohnungssuche für Internationale die zentrale Hürde ist.",
+      "matched_chunk": "Klar die Wohnungssuche. Das Airbnb war ja nur als Puffer gedacht, aber eine langfristige Unterkunft zu finden, war schwieriger als gedacht. Das Pariser Wohnungsmarkt-System ist für Neulinge sehr zäh: Viele Inserate sind unseriös, die Nachfrage ist riesig, und als ausländischer Student ohne französisches Einkommen oder französische Bürgen sind viele Vermieter skeptisch. Ich hatte zwei oder drei Besichtigungen, bei denen nach den ersten fünf Minuten klar war, dass es nicht klappt, weil ich die üblichen Nachweise nicht vorlegen konnte.\n Dazu kam, dass ich vom International Office der ISEP bei diesem Thema leider keine wesentliche Unterstützung erfahren habe. Es gab Hinweise auf Plattformen und allgemeine Links, aber keine konkrete Hilfe. Das war ehrlich gesagt enttäuschend, gerade weil Wohnungssuche für Internationale die zentrale Hürde ist.",
+      "chunk_id": "p09_q8_0"
+    },
+    {
+      "rank": 7,
+      "score": 6.2973,
+      "document_id": "p12_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Beim Geld habe ich am Anfang ehrlich gesagt ein bisschen zu locker gelebt. Nach dem ersten Monat habe ich dann gemerkt, dass ich so nicht weit komme. Danach habe ich angefangen, meine Ausgaben genauer aufzuschreiben und mir ungefähr festzulegen, wie viel ich pro Woche für Essen und Freizeit ausgeben kann.\n Wir haben auch oft gemeinsam in der WG gekocht. Das war günstiger und gleichzeitig eine gute Möglichkeit, etwas mit den anderen zu machen. Für Freizeit habe ich öfter kostenlose Sachen gemacht, zum Beispiel Spaziergänge oder Sport.\n Bei organisatorischen Problemen habe ich meistens zuerst selbst auf der ISEP-Webseite oder in meinen Unterlagen gesucht. Wenn ich danach noch nicht weiterwusste, habe ich beim International Office nachgefragt. Andere Austauschstudierende waren ebenfalls sehr hilfreich, weil manche Probleme bei ihnen schon einmal aufgetreten waren.\n Beim Französisch habe ich versucht, nicht sofort auf Englisch zu wechseln. Das hat nicht immer funktioniert und manchmal war es auch etwas unangenehm, wenn ich kaum verstanden habe, was die andere Person sagt. Aber wahrscheinlich habe ich dadurch mehr gelernt, als wenn ich immer sofort ins Englische gewechselt hätte.",
+      "matched_chunk": "Beim Geld habe ich am Anfang ehrlich gesagt ein bisschen zu locker gelebt. Nach dem ersten Monat habe ich dann gemerkt, dass ich so nicht weit komme. Danach habe ich angefangen, meine Ausgaben genauer aufzuschreiben und mir ungefähr festzulegen, wie viel ich pro Woche für Essen und Freizeit ausgeben kann.\n Wir haben auch oft gemeinsam in der WG gekocht. Das war günstiger und gleichzeitig eine gute Möglichkeit, etwas mit den anderen zu machen. Für Freizeit habe ich öfter kostenlose Sachen gemacht, zum Beispiel Spaziergänge oder Sport.\n Bei organisatorischen Problemen habe ich meistens zuerst selbst auf der ISEP-Webseite oder in meinen Unterlagen gesucht. Wenn ich danach noch nicht weiterwusste, habe ich beim International Office nachgefragt. Andere Austauschstudierende waren ebenfalls sehr hilfreich, weil manche Probleme bei ihnen schon einmal aufgetreten waren.\n Beim Französisch habe ich versucht, nicht sofort auf Englisch zu wechseln. Das hat nicht immer funktioniert und manchmal war es auch etwas unangenehm, wenn ich kaum verstanden habe, was die andere Person sagt. Aber wahrscheinlich habe ich dadurch mehr gelernt, als wenn ich immer sofort ins Englische gewechselt hätte.",
+      "chunk_id": "p12_q9_0"
+    },
+    {
+      "rank": 8,
+      "score": 5.024,
+      "document_id": "p05_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein wichtigster Rat: Nutzt die Zeit nicht nur für die Uni, sondern auch für euch selbst. Paris bietet so viel, und ihr seid nur ein Semester hier. Geht auf Events, lernt Leute kennen, probiert Dinge aus, auch wenn sie nicht direkt mit dem Studium zu tun haben.\n Wenn ihr überlegt, in Frankreich zu arbeiten: Fangt früh an, euch zu informieren. Spricht mit Leuten, die schon hier arbeiten, und seid realistisch, was Sprachkenntnisse und Anforderungen angeht. Und last euch nicht entmutigen, wenn es am Anfang schwierig ist – das gehört dazu.",
+      "matched_chunk": "Mein wichtigster Rat: Nutzt die Zeit nicht nur für die Uni, sondern auch für euch selbst. Paris bietet so viel, und ihr seid nur ein Semester hier. Geht auf Events, lernt Leute kennen, probiert Dinge aus, auch wenn sie nicht direkt mit dem Studium zu tun haben.\n Wenn ihr überlegt, in Frankreich zu arbeiten: Fangt früh an, euch zu informieren. Spricht mit Leuten, die schon hier arbeiten, und seid realistisch, was Sprachkenntnisse und Anforderungen angeht. Und last euch nicht entmutigen, wenn es am Anfang schwierig ist – das gehört dazu.",
+      "chunk_id": "p05_q10_0"
+    },
+    {
+      "rank": 9,
+      "score": 4.6307,
+      "document_id": "p09_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe es letztlich über den klassischen Weg gelöst: täglich Anzeigen durchsuchen, auf seriöse Inserate schreiben, mit einem kurzen, ordentlichen Vorstellungsschreiben – auf Französisch, das hat glaube ich tatsächlich einen Unterschied gemacht. Beim Besuch der WG hatte ich alle Dokumente dabei: Immatrikulationsbescheinigung, Kontoauszüge, Kopie des Ausweises. Und ich habe relativ früh erwähnt, dass ich mit der Erasmus-Zusage und dem Zuschuss finanziell abgesichert bin.\n Was geholfen hätte und wovon ich erst später erfahren habe: Visale, die staatliche Bürgschaft für Studierende unter 30. Das kann man als internationaler Student beantragen und damit das Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative.",
+      "matched_chunk": "Ich habe es letztlich über den klassischen Weg gelöst: täglich Anzeigen durchsuchen, auf seriöse Inserate schreiben, mit einem kurzen, ordentlichen Vorstellungsschreiben – auf Französisch, das hat glaube ich tatsächlich einen Unterschied gemacht. Beim Besuch der WG hatte ich alle Dokumente dabei: Immatrikulationsbescheinigung, Kontoauszüge, Kopie des Ausweises. Und ich habe relativ früh erwähnt, dass ich mit der Erasmus-Zusage und dem Zuschuss finanziell abgesichert bin.\n Was geholfen hätte und wovon ich erst später erfahren habe: Visale, die staatliche Bürgschaft für Studierende unter 30. Das kann man als internationaler Student beantragen und damit das Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative.",
+      "chunk_id": "p09_q9_0"
+    },
+    {
+      "rank": 10,
+      "score": 4.5127,
+      "document_id": "OFF_11",
+      "source_type": "official",
+      "topic": "ects",
+      "text": "Austauschstudierende an der ISEP müssen pro Semester mindestens 15 ECTS belegen. Das entspricht dem Mindestumfang für einen Austausch an der ISEP.",
+      "matched_chunk": "Austauschstudierende an der ISEP müssen pro Semester mindestens 15 ECTS belegen. Das entspricht dem Mindestumfang für einen Austausch an der ISEP.",
+      "chunk_id": "OFF_11_0"
+    },
+    {
+      "rank": 11,
+      "score": 4.5027,
+      "document_id": "p13_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein größtes Problem war eigentlich die Erkrankung direkt zu Beginn. Dadurch habe ich nicht nur Unterricht verpasst, sondern auch den sozialen Einstieg und wichtige organisatorische Informationen.\n Danach hatte ich ständig das Gefühl, hinterherzulaufen. Zusätzlich war es schwierig, vom International Office rechtzeitig Antworten zu bekommen. Einige E-Mails wurden spät oder gar nicht beantwortet, und ich wusste manchmal nicht, an wen ich mich sonst wenden sollte.",
+      "matched_chunk": "Mein größtes Problem war eigentlich die Erkrankung direkt zu Beginn. Dadurch habe ich nicht nur Unterricht verpasst, sondern auch den sozialen Einstieg und wichtige organisatorische Informationen.\n Danach hatte ich ständig das Gefühl, hinterherzulaufen. Zusätzlich war es schwierig, vom International Office rechtzeitig Antworten zu bekommen. Einige E-Mails wurden spät oder gar nicht beantwortet, und ich wusste manchmal nicht, an wen ich mich sonst wenden sollte.",
+      "chunk_id": "p13_q8_0"
+    },
+    {
+      "rank": 12,
+      "score": 4.4605,
+      "document_id": "p03_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bis jetzt eindeutig die Kollision von Vorlesungszeiten mit meinen Arbeitszeiten. Zwei meiner gewählten Vorlesungen lagen exakt zur selben Zeit wie mein wöchentliches Sprint-Meeting bei der Agentur, und das kann ich nicht einfach schwänzen, weil das mein fester Job ist. Dazu kam der ganze Stress mit der Wohnungssuche davor, der hat mich echt Nerven gekostet. Und generell das Gefühl, dass das International Office bei Verwaltungskram nicht so richtig hilft, das hat mich ehrlich aufgeregt.",
+      "matched_chunk": "Bis jetzt eindeutig die Kollision von Vorlesungszeiten mit meinen Arbeitszeiten. Zwei meiner gewählten Vorlesungen lagen exakt zur selben Zeit wie mein wöchentliches Sprint-Meeting bei der Agentur, und das kann ich nicht einfach schwänzen, weil das mein fester Job ist. Dazu kam der ganze Stress mit der Wohnungssuche davor, der hat mich echt Nerven gekostet. Und generell das Gefühl, dass das International Office bei Verwaltungskram nicht so richtig hilft, das hat mich ehrlich aufgeregt.",
+      "chunk_id": "p03_q8_0"
+    },
+    {
+      "rank": 13,
+      "score": 4.4202,
+      "document_id": "p10_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde zuerst überlegen, welche Art von Aufenthalt man eigentlich möchte. Eine eigene Wohnung oder WG bietet mehr Freiheit und Privatsphäre, während Au-pair finanziell günstiger sein kann und viel Kontakt zum französischen Alltag ermöglicht. Wenn man Au-pair mit Studium verbindet, sollte man die Aufgaben, Arbeitszeiten und freie Zeit unbedingt vorher klären. Für das Studium würde ich eher etwas weniger Kurse wählen und dafür genug Zeit für laufende Aufgaben und Projekte einplanen. Wenn man über eine Verlängerung des Erasmus-Aufenthalts nachdenkt, würde ich mich außerdem möglichst früh über die organisatorischen Voraussetzungen informieren.",
+      "matched_chunk": "Ich würde zuerst überlegen, welche Art von Aufenthalt man eigentlich möchte. Eine eigene Wohnung oder WG bietet mehr Freiheit und Privatsphäre, während Au-pair finanziell günstiger sein kann und viel Kontakt zum französischen Alltag ermöglicht. Wenn man Au-pair mit Studium verbindet, sollte man die Aufgaben, Arbeitszeiten und freie Zeit unbedingt vorher klären. Für das Studium würde ich eher etwas weniger Kurse wählen und dafür genug Zeit für laufende Aufgaben und Projekte einplanen. Wenn man über eine Verlängerung des Erasmus-Aufenthalts nachdenkt, würde ich mich außerdem möglichst früh über die organisatorischen Voraussetzungen informieren.",
+      "chunk_id": "p10_q10_0"
+    },
+    {
+      "rank": 14,
+      "score": 4.0787,
+      "document_id": "p03_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Fangt mit der Wohnungssuche viel früher an und verlasst euch nicht auf die Links vom International Office, die waren bei mir veraltet. Private WG-Gruppen sind meiner Erfahrung nach der bessere Weg, aber rechnet mit Stress. Schaut euch eure Stundenpläne genau an, bevor ihr das Learning Agreement abgebt, vor allem wenn ihr nebenbei arbeitet, und sprecht direkt mit den Dozenten, wenn was kollidiert. Die waren bei mir offener als gedacht. Und kauft euch ein gebrauchtes Rad, zum Beispiel über Leboncoin, das hat mir in Paris richtig viel gebracht. Ein bisschen Französisch vorher mehr als nur Duolingo-Vokabeln wäre auch nicht schlecht gewesen.",
+      "matched_chunk": "Fangt mit der Wohnungssuche viel früher an und verlasst euch nicht auf die Links vom International Office, die waren bei mir veraltet. Private WG-Gruppen sind meiner Erfahrung nach der bessere Weg, aber rechnet mit Stress. Schaut euch eure Stundenpläne genau an, bevor ihr das Learning Agreement abgebt, vor allem wenn ihr nebenbei arbeitet, und sprecht direkt mit den Dozenten, wenn was kollidiert. Die waren bei mir offener als gedacht. Und kauft euch ein gebrauchtes Rad, zum Beispiel über Leboncoin, das hat mir in Paris richtig viel gebracht. Ein bisschen Französisch vorher mehr als nur Duolingo-Vokabeln wäre auch nicht schlecht gewesen.",
+      "chunk_id": "p03_q10_0"
+    },
+    {
+      "rank": 15,
+      "score": 4.0075,
+      "document_id": "p04_q4_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am schwierigsten war für mich die Kombination aus Kurswahl, Einschreibung und Anerkennung. Ich hatte teilweise Informationen von der ISEP und von meiner Universität in Sevilla, und nicht immer war sofort klar, welche Information für mich gerade entscheidend war.\n Ich habe deshalb gelernt, nicht nur allgemein zu fragen, ob alles passt, sondern sehr konkrete Fragen zu stellen. Zum Beispiel habe ich meiner Koordinatorin genau geschrieben, welchen ISEP-Kurs ich belegen möchte und für welches Modul in Sevilla ich ihn anerkennen lassen will. So konnte sie mir viel einfacher sagen, ob das funktioniert.\n Wenn es um die Einschreibung an der ISEP ging, habe ich mich an das International Office gewandt. Wenn es um die spätere Anerkennung ging, war meine Universität in Sevilla zuständig. Das war manchmal etwas mühsam, weil ich zwischen beiden Seiten Informationen abstimmen musste.",
+      "matched_chunk": "Am schwierigsten war für mich die Kombination aus Kurswahl, Einschreibung und Anerkennung. Ich hatte teilweise Informationen von der ISEP und von meiner Universität in Sevilla, und nicht immer war sofort klar, welche Information für mich gerade entscheidend war.\n Ich habe deshalb gelernt, nicht nur allgemein zu fragen, ob alles passt, sondern sehr konkrete Fragen zu stellen. Zum Beispiel habe ich meiner Koordinatorin genau geschrieben, welchen ISEP-Kurs ich belegen möchte und für welches Modul in Sevilla ich ihn anerkennen lassen will. So konnte sie mir viel einfacher sagen, ob das funktioniert.\n Wenn es um die Einschreibung an der ISEP ging, habe ich mich an das International Office gewandt. Wenn es um die spätere Anerkennung ging, war meine Universität in Sevilla zuständig. Das war manchmal etwas mühsam, weil ich zwischen beiden Seiten Informationen abstimmen musste.",
+      "chunk_id": "p04_q4_1_0"
+    },
+    {
+      "rank": 16,
+      "score": 3.9436,
+      "document_id": "p03_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin am zweiten Tag nach Semesterbeginn direkt persönlich ins International Office gegangen, ziemlich aufgebracht, das gebe ich zu. Ich hab erklärt, dass ich zwei Termine nicht wahrnehmen kann und eine Lösung brauche. Hilfreich war das Büro dabei eher begrenzt, ehrlich gesagt. Also hab ich den Dozenten direkt angesprochen und mit ihm ausgehandelt, dass ich die Projektabgabe asynchron machen darf. Das hat dann geklappt, er war da zum Glück flexibel. Ob das für das ganze Semester so durchgeht oder ob es nochmal Ärger gibt, weiß ich nicht sicher, ich hoffe es einfach. Bei der Wohnung hab ich mir komplett selbst geholfen, über private WG-Gruppen.",
+      "matched_chunk": "Ich bin am zweiten Tag nach Semesterbeginn direkt persönlich ins International Office gegangen, ziemlich aufgebracht, das gebe ich zu. Ich hab erklärt, dass ich zwei Termine nicht wahrnehmen kann und eine Lösung brauche. Hilfreich war das Büro dabei eher begrenzt, ehrlich gesagt. Also hab ich den Dozenten direkt angesprochen und mit ihm ausgehandelt, dass ich die Projektabgabe asynchron machen darf. Das hat dann geklappt, er war da zum Glück flexibel. Ob das für das ganze Semester so durchgeht oder ob es nochmal Ärger gibt, weiß ich nicht sicher, ich hoffe es einfach. Bei der Wohnung hab ich mir komplett selbst geholfen, über private WG-Gruppen.",
+      "chunk_id": "p03_q9_0"
+    },
+    {
+      "rank": 17,
+      "score": 3.9039,
+      "document_id": "p12_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war grundsätzlich gut organisiert, aber es gab ein paar Überschneidungen und später auch Änderungen bei den Stundenplänen. Ich hatte Software Engineering, Web Development, Datenbanken, Projektmanagement und einen Französischkurs ausgewählt.\n Ich habe die Kurse zuerst mit dem Angebot der ISEP und danach mit meiner Universität in Zagreb verglichen. Bei manchen Kursen musste ich dann noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen.\n Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst ziemlich genau aufpassen. Ich habe irgendwann gemerkt, dass man sich nicht darauf verlassen sollte, dass automatisch alles passt, nur weil ein Kurs im Learning Agreement steht. Ich wollte 30 ECTS machen und hatte deshalb schon etwas Angst, dass am Ende ein Kurs nicht anerkannt wird.",
+      "matched_chunk": "Die Kurswahl war grundsätzlich gut organisiert, aber es gab ein paar Überschneidungen und später auch Änderungen bei den Stundenplänen. Ich hatte Software Engineering, Web Development, Datenbanken, Projektmanagement und einen Französischkurs ausgewählt.\n Ich habe die Kurse zuerst mit dem Angebot der ISEP und danach mit meiner Universität in Zagreb verglichen. Bei manchen Kursen musste ich dann noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen.\n Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst ziemlich genau aufpassen. Ich habe irgendwann gemerkt, dass man sich nicht darauf verlassen sollte, dass automatisch alles passt, nur weil ein Kurs im Learning Agreement steht. Ich wollte 30 ECTS machen und hatte deshalb schon etwas Angst, dass am Ende ein Kurs nicht anerkannt wird.",
+      "chunk_id": "p12_q4_0"
+    },
+    {
+      "rank": 18,
+      "score": 3.8999,
+      "document_id": "p11_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe versucht, Probleme möglichst direkt anzusprechen, bevor sie sich über längere Zeit aufstauen. Zum Beispiel haben wir über die Reinigung und gemeinsame Regeln gesprochen. Das funktioniert manchmal ganz gut, aber natürlich kann man nicht erwarten, dass sich alle plötzlich gleich verhalten.\n Ich glaube, ich musste auch lernen, nicht jede Kleinigkeit persönlich zu nehmen. Wenn man mit mehreren Menschen zusammenlebt, gibt es einfach unterschiedliche Gewohnheiten. Bei größeren Problemen würde ich allerdings schon versuchen, klar zu sagen, was mich stört, statt einfach immer nachzugeben.\n Die ISEP war für mich vor allem bei Fragen zum Studium und zur Organisation eine Anlaufstelle. Bei einem WG-Konflikt würde ich jetzt nicht erwarten, dass die Universität das für mich löst.",
+      "matched_chunk": "Ich habe versucht, Probleme möglichst direkt anzusprechen, bevor sie sich über längere Zeit aufstauen. Zum Beispiel haben wir über die Reinigung und gemeinsame Regeln gesprochen. Das funktioniert manchmal ganz gut, aber natürlich kann man nicht erwarten, dass sich alle plötzlich gleich verhalten.\n Ich glaube, ich musste auch lernen, nicht jede Kleinigkeit persönlich zu nehmen. Wenn man mit mehreren Menschen zusammenlebt, gibt es einfach unterschiedliche Gewohnheiten. Bei größeren Problemen würde ich allerdings schon versuchen, klar zu sagen, was mich stört, statt einfach immer nachzugeben.\n Die ISEP war für mich vor allem bei Fragen zum Studium und zur Organisation eine Anlaufstelle. Bei einem WG-Konflikt würde ich jetzt nicht erwarten, dass die Universität das für mich löst.",
+      "chunk_id": "p11_q9_0"
+    },
+    {
+      "rank": 19,
+      "score": 3.8397,
+      "document_id": "p07_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich recherchiere viel selbst und nutze Übersetzungs-Apps. Bei wichtigen Sachen frage ich lieber direkt nach, bevor ich etwas falsch verstehe. Ich lerne jetzt auch langsam ein paar Basics, zum Beispiel für Bestellungen und Begrüßungen. Von der ISEP kam Unterstützung vor allem über die Ansprechpersonen für Austauschstudierende, die auf Fragen geantwortet haben. Hilfe gab es auch von anderen Leuten im Wohnheim, die schon länger Französisch können.",
+      "matched_chunk": "Ich recherchiere viel selbst und nutze Übersetzungs-Apps. Bei wichtigen Sachen frage ich lieber direkt nach, bevor ich etwas falsch verstehe. Ich lerne jetzt auch langsam ein paar Basics, zum Beispiel für Bestellungen und Begrüßungen. Von der ISEP kam Unterstützung vor allem über die Ansprechpersonen für Austauschstudierende, die auf Fragen geantwortet haben. Hilfe gab es auch von anderen Leuten im Wohnheim, die schon länger Französisch können.",
+      "chunk_id": "p07_q9_0"
+    },
+    {
+      "rank": 20,
+      "score": 3.6299,
+      "document_id": "p13_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Vorbereitung war bei mir eher kurzfristig und etwas chaotisch. Mit Erasmus hatte ich vorher kaum Erfahrung, und vor allem das Learning Agreement und die Versicherungsunterlagen haben mich ziemlich überfordert.\n Die Unterkunft habe ich über den Housing-Service der ISEP gesucht. Die Zusage für ein Zimmer im Studentenwohnheim kam aber erst kurz vor der Abreise, was ziemlich stressig war. Finanziert habe ich den Aufenthalt durch die Erasmus-Förderung und Unterstützung von meinen Eltern. Französisch habe ich vorher nur ein paar Wochen mit einer App gelernt.",
+      "matched_chunk": "Die Vorbereitung war bei mir eher kurzfristig und etwas chaotisch. Mit Erasmus hatte ich vorher kaum Erfahrung, und vor allem das Learning Agreement und die Versicherungsunterlagen haben mich ziemlich überfordert.\n Die Unterkunft habe ich über den Housing-Service der ISEP gesucht. Die Zusage für ein Zimmer im Studentenwohnheim kam aber erst kurz vor der Abreise, was ziemlich stressig war. Finanziert habe ich den Aufenthalt durch die Erasmus-Förderung und Unterstützung von meinen Eltern. Französisch habe ich vorher nur ein paar Wochen mit einer App gelernt.",
+      "chunk_id": "p13_q2_0"
+    }
+  ]
+}

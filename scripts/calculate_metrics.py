@@ -3,15 +3,13 @@ import json
 import math
 from pathlib import Path
 
+from chunking import validate_run_id
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
 REFERENCE_STANDARD_DIR = ROOT / "data" / "evaluation" / "reference_standard"
-RESULTS_DIRS = {
-    "bm25": ROOT / "results" / "bm25",
-    "semantic": ROOT / "results" / "semantic",
-}
-METRICS_DIR = ROOT / "results" / "metrics"
+RESULTS_DIR = ROOT / "results"
 
 K = 10
 RELEVANT_THRESHOLD = 3
@@ -63,7 +61,7 @@ def calculate_metrics(reference_standard: dict, search_result: dict) -> dict:
         for document_id in retrieved_document_ids
     ]
 
-    # For true @10 metrics, treat missing BM25 results as non-relevant
+    # For true @10 metrics, treat missing search results as non-relevant
     # and assign them a relevance score of 0.
     retrieved_relevance_scores.extend(
         [0] * (K - len(retrieved_relevance_scores))
@@ -173,14 +171,23 @@ def main():
     )
     parser.add_argument(
         "--retriever",
-        choices=sorted(RESULTS_DIRS),
+        choices=["bm25", "semantic"],
         default="bm25",
         help="Search results to evaluate (default: bm25).",
     )
+    parser.add_argument(
+        "--run-id",
+        required=True,
+        help="Run folder under results/<run-id>/.",
+    )
     args = parser.parse_args()
 
-    results_dir = RESULTS_DIRS[args.retriever]
-    metrics_file = METRICS_DIR / f"{args.retriever}_metrics.json"
+    try:
+        validate_run_id(args.run_id)
+    except ValueError as error:
+        parser.error(str(error))
+    results_dir = RESULTS_DIR / args.run_id / args.retriever
+    metrics_file = RESULTS_DIR / args.run_id / "metrics" / f"{args.retriever}_metrics.json"
 
     if not REFERENCE_STANDARD_DIR.exists():
         raise FileNotFoundError(
@@ -275,6 +282,7 @@ def main():
 
     summary = {
         "retriever": args.retriever,
+        "run_id": args.run_id,
         "k": K,
         "relevant_threshold": RELEVANT_THRESHOLD,
         "relevance_scale": "0-5",

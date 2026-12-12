@@ -1,0 +1,213 @@
+{
+  "query_id": "Q10",
+  "query": "Wie funktioniert die Benotung an der ISEP?",
+  "information_need": "Wie funktioniert die Benotung an der ISEP?",
+  "retriever": "semantic",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "run_id": "chunk100_overlap20",
+  "chunk_size_tokens": 100,
+  "overlap_tokens": 20,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.6526,
+      "document_id": "p09_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die ISEP ist eine kleine, sehr spezialisierte Ingenieursschule – das merkt man überall. Klassen sind klein, die Dozenten sind ansprechbar, vieles ist praxisnah organisiert. Der Unterricht war stärker strukturiert und termingetaktet, als ich es von meiner Hochschule kenne: klare Deadlines, Gruppenprojekte, Präsentationen.\n Der Arbeitsaufwand war meiner Einschätzung nach moderat bis ordentlich. Risk Management und Governance waren leselastig mit Fallstudien, Management Training war eher praktisch mit Übungen und Präsentationen, und das Learning Track Project war der größte Brocken, weil da ein ganzes Projekt über das Semester läuft. Insgesamt: machbar, aber man sollte die Projekte nicht vor sich herschieben. Und man muss sich darauf einstellen, dass die Schule technisch geprägt ist – die wirtschaftliche Tiefe, die ich mir erhofft hatte, war vorhanden, aber halt im Rahmen einer Ingenieursschule.",
+      "matched_chunk": "Die ISEP ist eine kleine, sehr spezialisierte Ingenieursschule – das merkt man überall. Klassen sind klein, die Dozenten sind ansprechbar, vieles ist praxisnah organisiert. Der Unterricht war stärker strukturiert und termingetaktet, als ich es von meiner Hochschule kenne: klare Deadlines, Gruppenprojekte, Präsentationen.\n Der Arbeitsaufwand war meiner Einschätzung nach moderat bis ordentlich. Risk Management und Governance waren leselastig mit Fallstudien, Management",
+      "chunk_id": "p09_q5_0"
+    },
+    {
+      "rank": 2,
+      "score": 0.6276,
+      "document_id": "OFF_04",
+      "source_type": "official",
+      "topic": "housing",
+      "text": "Die ISEP unterstützt Austauschstudierende bei der Wohnungssuche. Möglich sind unter anderem ein Wohnheim, ein privates Zimmer oder eine Wohnung. Das genaue Verfahren wird nach der Zulassung mitgeteilt.",
+      "matched_chunk": "Die ISEP unterstützt Austauschstudierende bei der Wohnungssuche. Möglich sind unter anderem ein Wohnheim, ein privates Zimmer oder eine Wohnung. Das genaue Verfahren wird nach der Zulassung mitgeteilt.",
+      "chunk_id": "OFF_04_0"
+    },
+    {
+      "rank": 3,
+      "score": 0.5571,
+      "document_id": "p04_q4_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am schwierigsten war für mich die Kombination aus Kurswahl, Einschreibung und Anerkennung. Ich hatte teilweise Informationen von der ISEP und von meiner Universität in Sevilla, und nicht immer war sofort klar, welche Information für mich gerade entscheidend war.\n Ich habe deshalb gelernt, nicht nur allgemein zu fragen, ob alles passt, sondern sehr konkrete Fragen zu stellen. Zum Beispiel habe ich meiner Koordinatorin genau geschrieben, welchen ISEP-Kurs ich belegen möchte und für welches Modul in Sevilla ich ihn anerkennen lassen will. So konnte sie mir viel einfacher sagen, ob das funktioniert.\n Wenn es um die Einschreibung an der ISEP ging, habe ich mich an das International Office gewandt. Wenn es um die spätere Anerkennung ging, war meine Universität in Sevilla zuständig. Das war manchmal etwas mühsam, weil ich zwischen beiden Seiten Informationen abstimmen musste.",
+      "matched_chunk": ", welchen ISEP-Kurs ich belegen möchte und für welches Modul in Sevilla ich ihn anerkennen lassen will. So konnte sie mir viel einfacher sagen, ob das funktioniert.\n Wenn es um die Einschreibung an der ISEP ging, habe ich mich an das International Office gewandt. Wenn es um die spätere Anerkennung ging, war meine Universität in Sevilla zuständig. Das war manchmal etwas mühsam, weil ich zwischen beiden Seiten Informationen abstimmen musste.",
+      "chunk_id": "p04_q4_1_1"
+    },
+    {
+      "rank": 4,
+      "score": 0.5385,
+      "document_id": "p05_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl an der ISEP war eigentlich gut organisiert. Es gab eine Liste mit Kursen, die für Exchange-Students offen sind, und ich konnte relativ frei wählen. Wichtig war nur, dass ich genug ECTS bekomme, die dann in Turin anerkannt werden.\n Ich hab mich für Kurse entschieden, die sowohl technisch als auch management-lastig sind – so eine Mischung aus Ingenieursthemen und ein bisschen Business. Die Einschreibung lief online über das ISEP-Portal, und die ECTS-Anerkennung hab ich vorher mit meinem Koordinator in Turin abgeklärt. Am Ende sollten es so um die 25–30 ECTS werden, die dann problemlos anerkannt wurden.",
+      "matched_chunk": "Die Kurswahl an der ISEP war eigentlich gut organisiert. Es gab eine Liste mit Kursen, die für Exchange-Students offen sind, und ich konnte relativ frei wählen. Wichtig war nur, dass ich genug ECTS bekomme, die dann in Turin anerkannt werden.\n Ich hab mich für Kurse entschieden, die sowohl technisch als auch management-lastig sind – so eine Mischung aus Ingenieursthemen und ein bisschen Business. Die Einschreibung lief online über das ISEP-Portal,",
+      "chunk_id": "p05_q4_0"
+    },
+    {
+      "rank": 5,
+      "score": 0.52,
+      "document_id": "p02_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl hatte ich größtenteils schon vor der Anreise gemacht, wegen des Learning Agreements. Ich hatte Virtualized Architectures, Smart Cities, Risk Management and Audit und das Web Development Project ausgewählt. Architektur und das Webprojekt waren für mich die klarsten Entscheidungen. Bei Risk Management war ich erst nicht so überzeugt – ich wollte eigentlich lieber noch etwas Technisches. Aber ich fand es dann ganz sinnvoll, auch mal die andere Seite kennenzulernen, nicht immer nur implementieren.\n Ich habe die Auswahl mit dem zuständigen Ansprechpartner in Bologna abgestimmt. Bei einem Kurs musste ich noch die genauere Beschreibung nachreichen, weil aus dem Titel nicht wirklich hervorging, was wir dort machen würden. Das war die Korrektur, die ich vorhin meinte. Ich habe also nicht einfach vier Namen eingetragen und gehofft, dass es hinterher passt.\n Die Einschreibung an der ISEP war dann relativ unspektakulär. Am Anfang war ich nur unsicher, ob meine bestätigte Kurswahl auch schon bedeutete, dass ich überall richtig registriert war. Ich habe im International Office persönlich nachgefragt. Mir ist das lieber, als eine Mail zu schreiben und dann ständig zu schauen, ob schon eine Antwort da ist. Danach musste ich noch kontrollieren, ob ich Zugriff auf die jeweiligen Kursunterlagen hatte.\n Geplant waren insgesamt 30 ECTS. Die Anerkennung war vorher über das Learning Agreement abgestimmt, aber endgültig abgeschlossen ist sie noch nicht – das Semester läuft ja noch. Dafür muss am Ende erst die Leistungsübersicht vorliegen. Ich rechne damit, dass die vereinbarten Kurse anerkannt werden, wenn ich sie bestehe. Aber „alles erledigt“ würde ich erst sagen, wenn die Punkte wirklich in Bologna eingetragen sind.",
+      "matched_chunk": "vier Namen eingetragen und gehofft, dass es hinterher passt.\n Die Einschreibung an der ISEP war dann relativ unspektakulär. Am Anfang war ich nur unsicher, ob meine bestätigte Kurswahl auch schon bedeutete, dass ich überall richtig registriert war. Ich habe im International Office persönlich nachgefragt. Mir ist das lieber, als eine Mail zu schreiben und dann ständig zu schauen, ob schon eine Antwort da ist. Danach musste ich noch kontrollieren, ob ich",
+      "chunk_id": "p02_q4_2"
+    },
+    {
+      "rank": 6,
+      "score": 0.5188,
+      "document_id": "p09_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Kevin, bin 23 Jahre alt und komme aus den Niederlanden. An der HZ University of Applied Sciences in Vlissingen mache ich meinen Bachelor in Information and Communication Technology, das Erasmus-Semester war mein fünftes Semester. Die Entscheidung für die ISEP war für mich recht pragmatisch: Ich wollte ohnehin ein Semester in Paris verbringen, das stand für mich relativ früh fest. Die ISEP kam dazu, weil ich meine technischen Kenntnisse gerne um wirtschaftliche und organisatorische Themen ergänzen wollte – also nicht nochmal reine Programmierkurse, sondern eher Governance, Risikomanagement, sowas. Das passte zu meinem Plan, weil ich in meinem bisherigen Studium genau diese Management-Perspektive teilweise vermisst habe. Und ehrlich gesagt: Eine große Stadt für ein paar Monate richtig kennenlernen, das war auch ein Grund.",
+      "matched_chunk": "relativ früh fest. Die ISEP kam dazu, weil ich meine technischen Kenntnisse gerne um wirtschaftliche und organisatorische Themen ergänzen wollte – also nicht nochmal reine Programmierkurse, sondern eher Governance, Risikomanagement, sowas. Das passte zu meinem Plan, weil ich in meinem bisherigen Studium genau diese Management-Perspektive teilweise vermisst habe. Und ehrlich gesagt: Eine große Stadt für ein paar Monate richtig kennenlernen, das war auch ein Grund.",
+      "chunk_id": "p09_q1_1"
+    },
+    {
+      "rank": 7,
+      "score": 0.5142,
+      "document_id": "OFF_11",
+      "source_type": "official",
+      "topic": "ects",
+      "text": "Austauschstudierende an der ISEP müssen pro Semester mindestens 15 ECTS belegen. Das entspricht dem Mindestumfang für einen Austausch an der ISEP.",
+      "matched_chunk": "Austauschstudierende an der ISEP müssen pro Semester mindestens 15 ECTS belegen. Das entspricht dem Mindestumfang für einen Austausch an der ISEP.",
+      "chunk_id": "OFF_11_0"
+    },
+    {
+      "rank": 8,
+      "score": 0.5034,
+      "document_id": "OFF_03",
+      "source_type": "official",
+      "topic": "grading_system",
+      "text": "Die ISEP verwendet das europäische ECTS-Notensystem. Die Notenskala reicht von 0 bis 20; die Bestehensgrenze liegt bei 10 Punkten. Die ECTS-Noten werden statistisch verteilt: A für die besten 10 Prozent, B für die nächsten 25 Prozent, C für die nächsten 30 Prozent, D für die nächsten 25 Prozent und E für die nächsten 10 Prozent.",
+      "matched_chunk": "Die ISEP verwendet das europäische ECTS-Notensystem. Die Notenskala reicht von 0 bis 20; die Bestehensgrenze liegt bei 10 Punkten. Die ECTS-Noten werden statistisch verteilt: A für die besten 10 Prozent, B für die nächsten 25 Prozent, C für die nächsten 30 Prozent, D für die nächsten 25 Prozent und E für die nächsten 10 Prozent.",
+      "chunk_id": "OFF_03_0"
+    },
+    {
+      "rank": 9,
+      "score": 0.4978,
+      "document_id": "p05_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Das Studium an der ISEP ist schon intensiv, aber fair. Die Kurse sind eher praxisorientiert, es gibt viele Projekte und Gruppenarbeiten. Der Unterricht ist auf Englisch, was für mich kein Problem war, aber für manche andere schon eine Umstellung.\n Der Arbeitsaufwand ist höher als an meiner Heimatuni, würde ich sagen. Es gibt regelmäßig Deadlines für Projekte, und man muss schon selbstständig arbeiten. Aber ich fand das gut, weil man dadurch wirklich was lernt und nicht nur Vorlesungen hört.",
+      "matched_chunk": "Das Studium an der ISEP ist schon intensiv, aber fair. Die Kurse sind eher praxisorientiert, es gibt viele Projekte und Gruppenarbeiten. Der Unterricht ist auf Englisch, was für mich kein Problem war, aber für manche andere schon eine Umstellung.\n Der Arbeitsaufwand ist höher als an meiner Heimatuni, würde ich sagen. Es gibt regelmäßig Deadlines für Projekte, und man muss schon selbstständig arbeiten. Aber ich fand das gut, weil man dadurch wirklich was lernt und nicht nur",
+      "chunk_id": "p05_q5_0"
+    },
+    {
+      "rank": 10,
+      "score": 0.478,
+      "document_id": "p11_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe versucht, Probleme möglichst direkt anzusprechen, bevor sie sich über längere Zeit aufstauen. Zum Beispiel haben wir über die Reinigung und gemeinsame Regeln gesprochen. Das funktioniert manchmal ganz gut, aber natürlich kann man nicht erwarten, dass sich alle plötzlich gleich verhalten.\n Ich glaube, ich musste auch lernen, nicht jede Kleinigkeit persönlich zu nehmen. Wenn man mit mehreren Menschen zusammenlebt, gibt es einfach unterschiedliche Gewohnheiten. Bei größeren Problemen würde ich allerdings schon versuchen, klar zu sagen, was mich stört, statt einfach immer nachzugeben.\n Die ISEP war für mich vor allem bei Fragen zum Studium und zur Organisation eine Anlaufstelle. Bei einem WG-Konflikt würde ich jetzt nicht erwarten, dass die Universität das für mich löst.",
+      "matched_chunk": ", gibt es einfach unterschiedliche Gewohnheiten. Bei größeren Problemen würde ich allerdings schon versuchen, klar zu sagen, was mich stört, statt einfach immer nachzugeben.\n Die ISEP war für mich vor allem bei Fragen zum Studium und zur Organisation eine Anlaufstelle. Bei einem WG-Konflikt würde ich jetzt nicht erwarten, dass die Universität das für mich löst.",
+      "chunk_id": "p11_q9_1"
+    },
+    {
+      "rank": 11,
+      "score": 0.4717,
+      "document_id": "p01_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl stand größtenteils schon vor der Anreise fest. Ich habe Advanced Deep Learning, Software Security, Distributed Programming, Management Training und Französisch gewählt. Zusammen waren das 29 ECTS.\n Für die Anerkennung hatte ich die Inhalte vorher mit meinem Studiengang in Wien abgestimmt. Das war mir wichtiger als nur die Frage, ob ein Kurstitel interessant klingt. Ich wollte wissen, ob die Lehrveranstaltung auch tatsächlich in mein Studium passt.\n Die Einschreibung über das Portal der ISEP war insgesamt okay. Unsicher wurde es noch einmal beim Stundenplan: Zwei Labortermine haben sich anfangs überschnitten. Da musste ich direkt vor Ort nachfragen, weil ich nicht einfach regelmäßig bei einem davon fehlen konnte.\n Über das International Office und die Modulverantwortlichen konnte ich schließlich in eine andere Laborgruppe wechseln. Es hat etwas Abstimmung gebraucht, aber es ließ sich lösen.\n Die Anerkennung in Wien ist damit vorbereitet, aber noch nicht abgeschlossen. Dafür brauche ich am Ende die Leistungsübersicht. Mein Ziel ist, alle vereinbarten Kurse im ersten Anlauf zu bestehen und die Nachweise rechtzeitig einzureichen. Bei einem späteren Prüfungstermin müsste ich klären, was das für meine Bildungskarenz bedeutet. Genau diese Unsicherheit möchte ich vermeiden.",
+      "matched_chunk": "Lehrveranstaltung auch tatsächlich in mein Studium passt.\n Die Einschreibung über das Portal der ISEP war insgesamt okay. Unsicher wurde es noch einmal beim Stundenplan: Zwei Labortermine haben sich anfangs überschnitten. Da musste ich direkt vor Ort nachfragen, weil ich nicht einfach regelmäßig bei einem davon fehlen konnte.\n Über das International Office und die Modulverantwortlichen konnte ich schließlich in eine andere Laborgruppe wechseln. Es hat etwas Abstimmung gebraucht, aber es ließ sich lösen.\n Die",
+      "chunk_id": "p01_q4_1"
+    },
+    {
+      "rank": 12,
+      "score": 0.4619,
+      "document_id": "p02_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein erster Rat wäre: Macht vor der Abreise wenigstens ein bisschen Französisch. Nicht gleich einen riesigen Intensivkurs, aber genug, um etwas zu bestellen, nachzufragen und zu sagen, dass ihr etwas nicht versteht. Ich habe mich auf die englischen Kurse verlassen. Für die Uni funktioniert das, aber beim Abend mit französischen Leuten hilft dir dein gutes Englisch halt nichts, wenn gerade keiner Englisch spricht. Das hätte ich vorher ernster nehmen sollen.\n Und fragt früh beim International Office nach einer Unterkunft. Mein Zimmer in der Cité habe ich über die ISEP bekommen, das hat mir wirklich viel Sucherei erspart. Ich würde mich aber nicht darauf verlassen, dass es automatisch klappt, nur weil es bei mir einfach war. Fragt konkret, welche Möglichkeiten es gibt und bis wann ihr zusagen müsst.\n Für die Projekte: Sprecht am Anfang darüber, was jeder erreichen will und wer bis wann was macht. Klingt etwas langweilig, ich weiß. Aber lieber zehn Minuten ein unangenehmes Gespräch als später drei Abende allein den Code retten. Und falls ihr so tickt wie ich: Nicht sofort alles selbst übernehmen. Sonst beschwert ihr euch über eine Situation, die ihr auch selbst mit aufgebaut habt.\n Was ich genauso machen würde: am Anfang auf Leute zugehen und bei ein paar Sachen mitgehen, auch wenn ich noch niemanden kenne. Gerade die Küche im Wohnheim war dafür super. Nur nicht jeden Abend zusagen. Ich habe ziemlich schnell gemerkt, dass mein Geld und meine Energie nicht ganz so unbegrenzt sind wie meine Lust, unterwegs zu sein.",
+      "matched_chunk": "gerade keiner Englisch spricht. Das hätte ich vorher ernster nehmen sollen.\n Und fragt früh beim International Office nach einer Unterkunft. Mein Zimmer in der Cité habe ich über die ISEP bekommen, das hat mir wirklich viel Sucherei erspart. Ich würde mich aber nicht darauf verlassen, dass es automatisch klappt, nur weil es bei mir einfach war. Fragt konkret, welche Möglichkeiten es gibt und bis wann ihr zusagen müsst.\n Für die Projekte: Sprecht am Anfang darüber, was jeder erreichen",
+      "chunk_id": "p02_q10_1"
+    },
+    {
+      "rank": 13,
+      "score": 0.4593,
+      "document_id": "p11_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Das Studium an der ISEP gefällt mir wirklich sehr. Es ist technisch und teilweise anspruchsvoll, aber genau das wollte ich ja. Besonders bei Deep Learning habe ich das Gefühl, dass ich viel mitnehme und nicht nur oberflächlich Inhalte abarbeite.\n Es gibt natürlich Phasen mit ziemlich viel Arbeit, vor allem wenn mehrere Abgaben oder Prüfungen näher zusammenliegen. Ich würde nicht sagen, dass es immer entspannt ist, aber ich habe bisher enorm viel gelernt. Manchmal sitze ich länger an einer Aufgabe, als ich ursprünglich geplant hatte – das ist wahrscheinlich der weniger schöne Teil.",
+      "matched_chunk": "Das Studium an der ISEP gefällt mir wirklich sehr. Es ist technisch und teilweise anspruchsvoll, aber genau das wollte ich ja. Besonders bei Deep Learning habe ich das Gefühl, dass ich viel mitnehme und nicht nur oberflächlich Inhalte abarbeite.\n Es gibt natürlich Phasen mit ziemlich viel Arbeit, vor allem wenn mehrere Abgaben oder Prüfungen näher zusammenliegen. Ich würde nicht sagen, dass es immer entspannt ist, aber ich habe bisher enorm viel gelernt. Manchmal sitze ich",
+      "chunk_id": "p11_q5_0"
+    },
+    {
+      "rank": 14,
+      "score": 0.4556,
+      "document_id": "OFF_01",
+      "source_type": "official",
+      "topic": "application",
+      "text": "Bewerbungsfristen für Austauschstudierende an der ISEP sind der 31. Mai für das erste Semester (Anfang September bis Ende Januar) und der 31. Oktober für das zweite Semester (Anfang Februar bis Ende Juni). Interessierte Studierende müssen zunächst über das International Office ihrer Heimatuniversität nominiert werden.",
+      "matched_chunk": "Bewerbungsfristen für Austauschstudierende an der ISEP sind der 31. Mai für das erste Semester (Anfang September bis Ende Januar) und der 31. Oktober für das zweite Semester (Anfang Februar bis Ende Juni). Interessierte Studierende müssen zunächst über das International Office ihrer Heimatuniversität nominiert werden.",
+      "chunk_id": "OFF_01_0"
+    },
+    {
+      "rank": 15,
+      "score": 0.4506,
+      "document_id": "p13_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Das Studium an der ISEP war technisch interessant, aber der Einstieg war für mich schwierig, weil ich durch meine Krankheit verspätet angefangen habe. Besonders bei Gruppenarbeiten war es unangenehm, neu dazuzukommen, wenn die anderen schon Aufgaben verteilt hatten.\n Der Arbeitsaufwand war machbar, aber man musste regelmäßig dranbleiben. Ich habe viel allein gearbeitet, zum Beispiel an Aufgaben für Webentwicklung und Datenbanken. Bei Grundlagen der KI fand ich die Inhalte spannend, aber teilweise musste ich einiges nacharbeiten, weil ich am Anfang gefehlt hatte.",
+      "matched_chunk": "Das Studium an der ISEP war technisch interessant, aber der Einstieg war für mich schwierig, weil ich durch meine Krankheit verspätet angefangen habe. Besonders bei Gruppenarbeiten war es unangenehm, neu dazuzukommen, wenn die anderen schon Aufgaben verteilt hatten.\n Der Arbeitsaufwand war machbar, aber man musste regelmäßig dranbleiben. Ich habe viel allein gearbeitet, zum Beispiel an Aufgaben für Webentwicklung und Datenbanken. Bei Grundlagen der KI fand ich die Inhalte spannend, aber",
+      "chunk_id": "p13_q5_0"
+    },
+    {
+      "rank": 16,
+      "score": 0.4413,
+      "document_id": "p14_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Vorbereitung lief ziemlich strukturiert. Ich habe zuerst die Austauschinformationen der KTH, die Kursbeschreibungen der ISEP und Erfahrungsberichte durchgesehen und dann abgeglichen, was in meinen Master passt. Bewerbung, Learning Agreement und Immatrikulation waren eigentlich schnell erledigt. Mehr Zeit ging für die Wohnung drauf: Ich habe über französische Mietportale und Studapart gesucht und meine Unterlagen gesammelt, damit ich bei einem passenden Angebot direkt reagieren konnte. Am Ende wurde es ein Studio im 14. Arrondissement. Für die Anreise habe ich einen Flug gebucht und mein Rennrad als Sportgepäck mitgenommen. Sprachlich habe ich vorher viel französische Podcasts gehört und Fachtexte gelesen. Alltagsfranzösisch und eine Diskussion über Kryptographie sind eben doch zwei verschiedene Dinge.",
+      "matched_chunk": "Die Vorbereitung lief ziemlich strukturiert. Ich habe zuerst die Austauschinformationen der KTH, die Kursbeschreibungen der ISEP und Erfahrungsberichte durchgesehen und dann abgeglichen, was in meinen Master passt. Bewerbung, Learning Agreement und Immatrikulation waren eigentlich schnell erledigt. Mehr Zeit ging für die Wohnung drauf: Ich habe über französische Mietportale und Studapart gesucht und meine Unterlagen gesammelt, damit ich bei einem passenden Angebot direkt reagieren konnte. Am",
+      "chunk_id": "p14_q2_0"
+    },
+    {
+      "rank": 17,
+      "score": 0.4411,
+      "document_id": "p03_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Sophie, 26, komme aus Deutschland und studiere im vierten Semester Informatik im Master an der HAW Hamburg. Ich bin zweisprachig aufgewachsen, also Deutsch und Slowakisch, und arbeite nebenbei remote als Softwareentwicklerin für eine Digitalagentur in Hamburg, 20 Stunden die Woche. Warum Paris? Ehrlich gesagt, ich war privat schon so oft im Urlaub dort und bin einfach komplett verliebt in die Stadt. Die ISEP war für mich sozusagen das organisatorische Ticket, um mal ein halbes Jahr legal, gefördert und ohne schlechtes Gewissen dort zu leben. Fachlich war das nicht der Hauptgrund, das gebe ich offen zu. Ich wollte den Einstieg ins Vollzeitleben noch ein bisschen rausschieben, der Vertrag bei der Agentur ist eh schon unterschrieben.",
+      "matched_chunk": "Urlaub dort und bin einfach komplett verliebt in die Stadt. Die ISEP war für mich sozusagen das organisatorische Ticket, um mal ein halbes Jahr legal, gefördert und ohne schlechtes Gewissen dort zu leben. Fachlich war das nicht der Hauptgrund, das gebe ich offen zu. Ich wollte den Einstieg ins Vollzeitleben noch ein bisschen rausschieben, der Vertrag bei der Agentur ist eh schon unterschrieben.",
+      "chunk_id": "p03_q1_1"
+    },
+    {
+      "rank": 18,
+      "score": 0.4393,
+      "document_id": "p05_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hab verschiedene Dinge probiert. Erstens hab ich mein CV und Anschreiben auf Französisch überarbeiten lassen – von Freunden und auch vom Career-Service der ISEP. Zweitens bin ich auf ein paar Career-Events und Networking-Abende gegangen, die die ISEP organisiert hat.\n Außerdem hab ich versucht, über LinkedIn Kontakte zu Alumni der ISEP zu knüpfen, die in französischen Firmen arbeiten. Ein paar Gespräche waren echt hilfreich, um zu verstehen, wie der französische Arbeitsmarkt funktioniert. Die ISEP selbst hat mir vor allem bei der Vernetzung geholfen, aber konkrete Jobangebote konnten sie mir nicht vermitteln.",
+      "matched_chunk": "Ich hab verschiedene Dinge probiert. Erstens hab ich mein CV und Anschreiben auf Französisch überarbeiten lassen – von Freunden und auch vom Career-Service der ISEP. Zweitens bin ich auf ein paar Career-Events und Networking-Abende gegangen, die die ISEP organisiert hat.\n Außerdem hab ich versucht, über LinkedIn Kontakte zu Alumni der ISEP zu knüpfen, die in französischen Firmen arbeiten. Ein paar Gespräche waren echt hilfreich",
+      "chunk_id": "p05_q9_0"
+    },
+    {
+      "rank": 19,
+      "score": 0.439,
+      "document_id": "p06_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Florentin, 22, und studiere Informatik im Bachelor an einer Uni in Schweden. Ich war im fünften Semester, als ich nach Paris gegangen bin. Ich bin in Frankreich geboren und mit zwölf nach Schweden gezogen. Französisch ist also meine Muttersprache, aber Frankreich kannte ich eigentlich nur aus meiner Kindheit und aus Ferien. Ich wollte wieder länger dort leben und gleichzeitig technisch was lernen. Die ISEP hatte genau die Kurse, die mich interessiert haben, vor allem Machine Learning.",
+      "matched_chunk": "was lernen. Die ISEP hatte genau die Kurse, die mich interessiert haben, vor allem Machine Learning.",
+      "chunk_id": "p06_q1_1"
+    },
+    {
+      "rank": 20,
+      "score": 0.4328,
+      "document_id": "p11_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Meine größte Herausforderung war wahrscheinlich tatsächlich die WG, nicht das Studium. Das Studium ist anstrengend, aber auf eine gute Art. In der WG führen Kleinigkeiten dagegen immer wieder zu Frust, weil man unterschiedliche Vorstellungen von Sauberkeit, Ruhe oder Verantwortlichkeiten hat.\n Ich habe versucht, Dinge direkt anzusprechen und nicht alles einfach herunterzuschlucken. Vieles löst sich dadurch, aber nicht alles. Von der ISEP habe ich bei akademischen oder organisatorischen Fragen Unterstützung bekommen; bei privaten WG-Konflikten musste ich eher selbstständig eine Lösung finden.",
+      "matched_chunk": "s löst sich dadurch, aber nicht alles. Von der ISEP habe ich bei akademischen oder organisatorischen Fragen Unterstützung bekommen; bei privaten WG-Konflikten musste ich eher selbstständig eine Lösung finden.",
+      "chunk_id": "p11_q8_1"
+    }
+  ]
+}

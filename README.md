@@ -81,8 +81,7 @@ Generate BM25 results for all evaluation queries:
 python scripts/generate_bm25_results.py
 ```
 
-This writes up to 20 positive-scoring results per query to `results/bm25/` as `bm25_q01_top20.json`, `bm25_q02_top20.json`, and so on.
-BM25 uses each query's full `information_need` question and NLTK's standard German stopword list on questions and documents; no source boost is applied.
+This writes results to `results/chunk100_overlap20/bm25/` by default. Change the shared chunk settings with `--chunk-size` and `--overlap`; use `--chunk-size 0 --overlap 0` for unchunked documents. BM25 uses each query's full `information_need` question and NLTK's standard German stopword list on questions and chunks; no source boost is applied.
 
 ## Semantic Search
 
@@ -92,13 +91,13 @@ Run a single full-text search:
 python scripts/semantic_search.py "Wie viel kostet das Wohnen und Leben in Paris für Austauschstudierende?" --json
 ```
 
-Generate semantic results for all evaluation questions:
+Generate semantic results for all evaluation questions using the same chunks:
 
 ```bash
 python scripts/generate_semantic_results.py
 ```
 
-Semantic search embeds each full document as-is (without chunking) and ranks results by cosine similarity. The multilingual model is loaded and document embeddings are rebuilt on each run.
+Both generators use the same chunk size, overlap, and run directory. For example, run each with `--chunk-size 80 --overlap 20 --run-id chunks80` to compare them without overwriting another configuration. Chunk hits are grouped by their original document ID before evaluation.
 
 ## Evaluation
 
@@ -107,16 +106,23 @@ The relevance judgments use scores from 0 to 5. Scores of 3 or higher count as r
 Evaluate BM25 results:
 
 ```bash
-python scripts/calculate_metrics.py
+python scripts/calculate_metrics.py --retriever bm25 --run-id chunk100_overlap20
 ```
 
 Evaluate semantic-search results with the same Reference Standard:
 
 ```bash
-python scripts/calculate_metrics.py --retriever semantic
+python scripts/calculate_metrics.py --retriever semantic --run-id chunk100_overlap20
 ```
 
-The metric script reads the Top-20 files for the selected retriever, evaluates their first 10 results, and writes the report to `results/metrics/<retriever>_metrics.json`.
+The metric script reads the Top-20 files for the selected retriever and evaluates their first 10 results. Versioned results can be evaluated with the same run ID used by both generators:
+
+```bash
+python scripts/calculate_metrics.py --retriever bm25 --run-id chunks80
+python scripts/calculate_metrics.py --retriever semantic --run-id chunks80
+```
+
+Versioned results and metrics are saved under `results/<run-id>/`.
 
 Queries with no relevant Reference Standard judgments have undefined Recall. Their per-query Recall is stored as `null` and excluded from the mean Recall.
 
@@ -133,14 +139,20 @@ Queries with no relevant Reference Standard judgments have undefined Recall. The
 │       └── test_queries.json
 │
 ├── results/
-│   ├── bm25/                 # Top-20 BM25 result files
-│   └── metrics/              # Aggregated evaluation metrics
+│   └── <run-id>/
+│       ├── bm25/
+│       ├── semantic/
+│       └── metrics/
 │
 └── scripts/
-	├── bm25_search.py
-	├── build_interviews.py
-	├── calculate_metrics.py
-	├── check_interviews.py
-	└── generate_bm25_results.py
+    ├── chunking.py
+    ├── bm25_search.py
+    ├── build_interviews.py
+    ├── calculate_metrics.py
+    ├── check_interviews.py
+    ├── generate_bm25_results.py
+    ├── generate_semantic_results.py
+    ├── search_data.py
+    └── semantic_search.py
 ```
 

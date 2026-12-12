@@ -6,6 +6,14 @@ from pathlib import Path
 from nltk.corpus import stopwords
 from rank_bm25 import BM25Okapi
 
+from chunking import (
+    DEFAULT_CHUNK_SIZE,
+    DEFAULT_OVERLAP,
+    aggregate_chunk_scores,
+    chunk_documents,
+    load_tokenizer,
+    validate_chunk_settings,
+)
 from search_data import load_documents
 
 STOPWORDS = set(stopwords.words("german"))
@@ -19,10 +27,31 @@ def tokenize(text):
     ]
 
 
-def search(query, documents, top_k=20):
+def search(
+    query,
+    documents,
+    top_k=20,
+    chunk_size=DEFAULT_CHUNK_SIZE,
+    overlap=DEFAULT_OVERLAP,
+    tokenizer=None,
+):
+    if top_k < 1:
+        raise ValueError("top_k muss mindestens 1 sein.")
+
+    validate_chunk_settings(chunk_size, overlap)
+
+    if tokenizer is None and chunk_size > 0:
+        tokenizer = load_tokenizer()
+
+    chunks = chunk_documents(
+        documents,
+        tokenizer,
+        chunk_size=chunk_size,
+        overlap=overlap,
+    )
     tokenized_corpus = [
-        tokenize(document["text"])
-        for document in documents
+        tokenize(chunk["chunk_text"])
+        for chunk in chunks
     ]
 
     bm25 = BM25Okapi(tokenized_corpus)
@@ -34,27 +63,12 @@ def search(query, documents, top_k=20):
 
     scores = bm25.get_scores(tokenized_query)
 
-    ranked = sorted(
-        (
-            (float(score), document)
-            for score, document in zip(scores, documents)
-            if score > 0
-        ),
-        key=lambda item: item[0],
-        reverse=True,
-    )
-
-    return [
-        {
-            "rank": rank,
-            "score": round(score, 4),
-            "document_id": document["document_id"],
-            "source_type": document["source_type"],
-            "topic": document.get("topic", ""),
-            "text": document["text"]
-        }
-        for rank, (score, document) in enumerate(ranked[:top_k], start=1)
+    chunk_scores = [
+        (chunk, float(score))
+        for chunk, score in zip(chunks, scores)
+        if score > 0
     ]
+    return aggregate_chunk_scores(chunk_scores, top_k)
 
 
 def print_human_results(query, results):
@@ -91,6 +105,18 @@ def main():
         help="Anzahl der zurückgegebenen Treffer"
     )
     parser.add_argument(
+        "--chunk-size",
+        type=int,
+        default=DEFAULT_CHUNK_SIZE,
+        help="Chunkgröße in Modell-Tokens; 0 deaktiviert Chunking.",
+    )
+    parser.add_argument(
+        "--overlap",
+        type=int,
+        default=DEFAULT_OVERLAP,
+        help="Überlappung in Modell-Tokens.",
+    )
+    parser.add_argument(
         "--json",
         action="store_true",
         help="Ergebnis als JSON ausgeben"
@@ -102,18 +128,28 @@ def main():
     )
 
     args = parser.parse_args()
+    if args.top_k < 1:
+        parser.error("--top-k muss mindestens 1 sein.")
+    try:
+        validate_chunk_settings(args.chunk_size, args.overlap)
+    except ValueError as error:
+        parser.error(str(error))
 
     documents = load_documents()
     results = search(
         args.query,
         documents,
         top_k=args.top_k,
+        chunk_size=args.chunk_size,
+        overlap=args.overlap,
     )
 
     if args.json or args.output:
         result = {
             "query": args.query,
             "top_k": args.top_k,
+            "chunk_size_tokens": args.chunk_size,
+            "overlap_tokens": args.overlap,
             "results": results
         }
 

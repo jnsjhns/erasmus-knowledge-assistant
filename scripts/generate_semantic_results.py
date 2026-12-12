@@ -1,19 +1,49 @@
+import argparse
 import json
 
+from chunking import (
+    DEFAULT_CHUNK_SIZE,
+    DEFAULT_OVERLAP,
+    default_run_id,
+    validate_chunk_settings,
+    validate_run_id,
+)
 from search_data import ROOT, load_documents, load_test_queries
 from semantic_search import MODEL_ID, build_index, search
 
 
-RESULTS_DIR = ROOT / "results" / "semantic"
 TOP_K = 20
 RETRIEVER = "semantic"
 
 
 def main():
+    parser = argparse.ArgumentParser(
+        description="Generate semantic results for all evaluation questions."
+    )
+    parser.add_argument("--chunk-size", type=int, default=DEFAULT_CHUNK_SIZE)
+    parser.add_argument("--overlap", type=int, default=DEFAULT_OVERLAP)
+    parser.add_argument(
+        "--run-id",
+        help="Optional run label; by default the chunk settings are used.",
+    )
+    args = parser.parse_args()
+
+    try:
+        validate_chunk_settings(args.chunk_size, args.overlap)
+        run_id = args.run_id or default_run_id(args.chunk_size, args.overlap)
+        validate_run_id(run_id)
+    except ValueError as error:
+        parser.error(str(error))
+
+    results_dir = ROOT / "results" / run_id / RETRIEVER
     test_queries = load_test_queries()
     documents = load_documents()
-    model, document_embeddings = build_index(documents)
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    model, chunks, document_embeddings = build_index(
+        documents,
+        chunk_size=args.chunk_size,
+        overlap=args.overlap,
+    )
+    results_dir.mkdir(parents=True, exist_ok=True)
 
     print(f"Starte semantische Suche für {len(test_queries)} Testfragen.\n")
 
@@ -22,7 +52,7 @@ def main():
         query = test_query["information_need"]
         results = search(
             query,
-            documents,
+            chunks,
             model,
             document_embeddings,
             top_k=TOP_K,
@@ -34,11 +64,14 @@ def main():
             "information_need": test_query.get("information_need"),
             "retriever": RETRIEVER,
             "model": MODEL_ID,
+            "run_id": run_id,
+            "chunk_size_tokens": args.chunk_size,
+            "overlap_tokens": args.overlap,
             "top_k": TOP_K,
             "results": results,
         }
         output_path = (
-            RESULTS_DIR
+            results_dir
             / f"{RETRIEVER}_{query_id.lower()}_top{TOP_K}.json"
         )
         output_path.write_text(
