@@ -1,0 +1,170 @@
+{
+  "query_id": "Q11",
+  "query": "Wie ist man als Austauschstudierende in Paris krankenversichert?",
+  "information_need": "Wie ist man als Austauschstudierende in Paris krankenversichert?",
+  "retriever": "semantic",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.6448,
+      "document_id": "p03_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne in einer 3er-WG in Belleville, im 20. Arrondissement, mit einer Französin und einem Spanier. Das ist echt nett, lebendig, viel los abends. Mein Zimmer kostet 1.050 Euro warm, das ist schon happig, aber für Paris wohl nicht ungewöhnlich. Insgesamt habe ich ca. 2.100 Euro im Monat zur Verfügung, durch das Werkstudentengehalt und den Erasmus-Zuschuss. Dadurch ist es bei mir komfortabel, ich muss nicht jeden Euro umdrehen. Wenn ich nur vom Zuschuss leben müsste, wäre es dagegen ziemlich eng, das sieht man bei anderen hier. Ich fahre viel Rad und Métro, Essen und Cafés gehen schnell ins Geld, aber das ist mir egal. Meine Sorge ist eher der Winter, die Altbauwohnung ist bestimmt schlecht isoliert, mal sehen, wie kalt es wird."
+    },
+    {
+      "rank": 2,
+      "score": 0.6302,
+      "document_id": "p07_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne im Wohnheim Maison de l'Inde, also in einem Zimmer auf dem Campus der Cité. Das ist praktisch, und man trifft ständig andere Studierende. Die genauen Kosten möchte ich nicht aus dem Kopf nennen, weil ich sie nicht sicher habe. Insgesamt ist Paris aber deutlich teurer als Bologna, vor allem Essen gehen und Cafés. Ich bin meistens mit der Métro oder zu Fuß unterwegs. Ich rechne ziemlich genau, was ich ausgebe, sonst läuft es schnell aus dem Ruder."
+    },
+    {
+      "rank": 3,
+      "score": 0.6241,
+      "document_id": "p05_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Ahmed, bin 25 und komme ursprünglich aus Algerien. Momentan mache ich meinen Master an der Universität Turin. Für mein Erasmus-Semester habe ich mich bewusst für die ISEP in Paris entschieden, weil ich Frankreich schon länger kennenlernen wollte – nicht nur als Tourist, sondern richtig im Alltag. Gleichzeitig überlege ich, nach dem Studium vielleicht in Frankreich zu arbeiten. Da dachte ich, ein Semester hier ist die perfekte Gelegenheit, um zu sehen, wie das so läuft, und vielleicht auch schon erste Kontakte zu knüpfen."
+    },
+    {
+      "rank": 4,
+      "score": 0.6124,
+      "document_id": "EXT_01",
+      "source_type": "external",
+      "topic": "living_costs",
+      "text": "Für ein WG-Zimmer in Paris werden etwa 600 bis 900 Euro pro Monat genannt. Für Einkäufe und Mahlzeiten rechnet Erasmus Place mit etwa 200 bis 300 Euro monatlich. Für den studentischen Navigo-Imagine-R-Tarif wird ein zusätzlicher monatlicher Transportposten angegeben."
+    },
+    {
+      "rank": 5,
+      "score": 0.6098,
+      "document_id": "p12_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am schwierigsten war für mich wahrscheinlich die Kombination aus dem begrenzten Budget und den hohen Kosten in Paris. Die Miete hat schon einen großen Teil meines Geldes verbraucht. Gleichzeitig wollte ich natürlich nicht nur studieren und in der Wohnung sitzen. Ich wollte Paris auch wirklich erleben.\n Französisch war ebenfalls manchmal ein Problem, besonders bei Behörden oder mit Vermietern. Wenn jemand nicht gut Englisch gesprochen hat, war ich teilweise ziemlich aufgeschmissen.\n Und dann war da noch die Sache mit dem Studium. Ich hatte erwartet, dass ich fachlich stärker gefordert werde. Als ich gemerkt habe, dass manche Kurse für mich eher einfach sind, war ich zuerst etwas enttäuscht. Irgendwann habe ich versucht, das nicht mehr als großes Problem zu sehen und einfach das mitzunehmen, was für mich interessant ist."
+    },
+    {
+      "rank": 6,
+      "score": 0.6035,
+      "document_id": "p07_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Bewerbung lief über Bologna und danach über die ISEP, mit dem üblichen Papierkram. Das war etwas nervig, aber machbar. Bei der Unterkunft habe ich mich direkt um einen Platz in der Maison de l'Inde in der Cité Internationale Universitaire beworben. Das war mir wichtig, weil der Pariser Wohnungsmarkt als schwierig gilt. Die Zusage kam zum Glück rechtzeitig. Zur Anreise weiß ich nur noch, dass ich Anfang September angekommen bin. Französisch habe ich vorher gar nicht gelernt, das war vielleicht ein Fehler."
+    },
+    {
+      "rank": 7,
+      "score": 0.601,
+      "document_id": "p05_q2_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Wohnungssuche war für mich am schwierigsten, dass es extrem schnell gehen muss in Paris. Du siehst eine Anzeige, schreibst eine Nachricht, und wenn du nicht innerhalb von ein paar Stunden antwortest oder die Unterlagen schickst, ist das Zimmer schon weg. Das war für mich neu – in Turin lief das alles viel entspannter.\n Was mich zusätzlich genervt hat: Viele Vermieter wollen französische Bürgen oder mindestens drei Monatsmieten im Voraus. Als Erasmus-Student ohne französisches Einkommen bist du da natürlich im Nachteil. Ich hab ein paar Absagen bekommen, einfach weil ich keine französischen Garantien vorlegen konnte.\n Was mir letztendlich geholfen hat: Ich hab mich auf WG-Gesuche konzentriert, wo private Untervermieter suchen, nicht große Agenturen. Die sind oft flexibler, was Dokumente angeht. Außerdem hab ich meine Bewerbungsmappe auf Französisch vorbereitet – Anschreiben, Lebenslauf, Scholastic Records, alles kompakt in einer PDF. Das hat professioneller gewirkt.\n Am Ende war es ein Zimmer in einer WG im 13. Arrondissement, das über eine Facebook-Gruppe für internationale Studierende ausgeschrieben war. Der Hauptmieter war selbst Ausländer, hat die Situation verstanden und war bereit, mich ohne französische Bürgschaft zu nehmen. Ich musste nur die erste Miete plus Kaution im Voraus zahlen. War nicht billig, aber besser als nichts.\n Im Nachhinein würde ich sagen: Sei schnell, hab alle Unterlagen bereit, und such eher bei privaten Vermietern oder WGs statt bei großen Agenturen. Das macht es als Ausländer deutlich einfacher."
+    },
+    {
+      "rank": 8,
+      "score": 0.5973,
+      "document_id": "p10_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Über die ISEP habe ich relativ schnell andere internationale Studierende kennengelernt. Dadurch hatte ich Kontakte zu Leuten, die ebenfalls neu in Paris waren. Gleichzeitig habe ich durch meine Gastfamilie einen viel stärkeren Kontakt zum französischen Alltag und zur französischen Sprache. Diese Kombination finde ich eigentlich sehr gut, weil ich über die ISEP internationale Kontakte habe, aber durch die Familie auch regelmäßig Französisch spreche."
+    },
+    {
+      "rank": 9,
+      "score": 0.5951,
+      "document_id": "p04_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte."
+    },
+    {
+      "rank": 10,
+      "score": 0.5912,
+      "document_id": "p09_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe es letztlich über den klassischen Weg gelöst: täglich Anzeigen durchsuchen, auf seriöse Inserate schreiben, mit einem kurzen, ordentlichen Vorstellungsschreiben – auf Französisch, das hat glaube ich tatsächlich einen Unterschied gemacht. Beim Besuch der WG hatte ich alle Dokumente dabei: Immatrikulationsbescheinigung, Kontoauszüge, Kopie des Ausweises. Und ich habe relativ früh erwähnt, dass ich mit der Erasmus-Zusage und dem Zuschuss finanziell abgesichert bin.\n Was geholfen hätte und wovon ich erst später erfahren habe: Visale, die staatliche Bürgschaft für Studierende unter 30. Das kann man als internationaler Student beantragen und damit das Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative."
+    },
+    {
+      "rank": 11,
+      "score": 0.59,
+      "document_id": "p05_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Mein wichtigster Rat: Nutzt die Zeit nicht nur für die Uni, sondern auch für euch selbst. Paris bietet so viel, und ihr seid nur ein Semester hier. Geht auf Events, lernt Leute kennen, probiert Dinge aus, auch wenn sie nicht direkt mit dem Studium zu tun haben.\n Wenn ihr überlegt, in Frankreich zu arbeiten: Fangt früh an, euch zu informieren. Spricht mit Leuten, die schon hier arbeiten, und seid realistisch, was Sprachkenntnisse und Anforderungen angeht. Und last euch nicht entmutigen, wenn es am Anfang schwierig ist – das gehört dazu."
+    },
+    {
+      "rank": 12,
+      "score": 0.5889,
+      "document_id": "p15_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement.\n Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen, wie viele laufende Abgaben, Gruppenarbeiten und Anwesenheitspflichten ein Kurs hat. Und plant neben dem Studium bewusst Zeit für Paris ein, aber nicht so, als gäbe es am nächsten Morgen keine Uni. Ich hätte mir einiges erspart, wenn ich früher verstanden hätte, dass ein Erasmus-Semester gleichzeitig Studium und Aufenthalt ist."
+    },
+    {
+      "rank": 13,
+      "score": 0.588,
+      "document_id": "p04_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Bewerbung lief über meine Heimatuniversität und das Erasmus-Programm. Ich musste mich relativ früh um das Learning Agreement, Versicherungen und weitere Dokumente kümmern. Die Unterkunft war für mich zunächst die größte Unsicherheit. Eine private Wohnung in Paris war mir zu teuer und die Wohnungssuche aus Spanien heraus erschien mir kompliziert. Deshalb habe ich mich für ein CROUS-Wohnheim beworben.\n Die Bewerbung dafür habe ich möglichst früh gemacht, weil ich gehört hatte, dass die Plätze begrenzt sind. Als die Zusage kam, war ich erleichtert, weil ich dadurch schon vor der Anreise wusste, wo ich wohnen würde. Für die Anreise selbst habe ich nicht viel organisiert, aber ich war trotzdem nervös, weil ich nur wenig Französisch konnte."
+    },
+    {
+      "rank": 14,
+      "score": 0.5872,
+      "document_id": "p12_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hatte ein möbliertes Zimmer in einer WG in Issy-les-Moulineaux. Die Lage war für mich wirklich praktisch, weil ich zu Fuß zum Campus gehen konnte. Wenn ich nach Paris hinein wollte, habe ich meistens die Metro oder die Tram genommen.\n Mit meinen Mitbewohnern hat es meistens gut funktioniert. Natürlich gab es manchmal Diskussionen darüber, wer die Küche putzt oder wann das Bad sauber gemacht wird. Aber insgesamt war es okay.\n Mein Budget lag bei ungefähr 1.100 Euro im Monat. Für das Zimmer habe ich etwa 700 Euro inklusive Nebenkosten bezahlt. Damit blieb dann nicht mehr besonders viel für Essen, Transport und Freizeit übrig.\n Ich habe am Anfang unterschätzt, wie schnell sich die kleinen Ausgaben summieren. Wenn man hier und da einen Kaffee trinkt, etwas essen geht oder spontan irgendwo Eintritt bezahlt, ist das Geld ziemlich schnell weg. Nach einer Weile habe ich deshalb genauer auf meine Ausgaben geschaut und wir haben in der WG häufiger gemeinsam gekocht."
+    },
+    {
+      "rank": 15,
+      "score": 0.5868,
+      "document_id": "p10_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe ein eigenes Zimmer bei meiner Gastfamilie. Durch die Au-pair-Vereinbarung zahle ich keine klassische Miete, sondern übernehme bestimmte Aufgaben und die Betreuung der Kinder. Das ist finanziell natürlich ein großer Vorteil gegenüber einer normalen Wohnung in Paris. Gleichzeitig muss man sich bewusst sein, dass man dadurch weniger unabhängig ist und die Aufgaben und Arbeitszeiten mit dem Studium vereinbaren muss. Bei den sonstigen Ausgaben versuche ich eher sparsam zu sein und viel zu Fuß oder mit der Metro zu machen."
+    },
+    {
+      "rank": 16,
+      "score": 0.5832,
+      "document_id": "p11_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Also, ich bin Pierre, 22 Jahre alt, komme aus Belgien und studiere Informatik an der Université de Liège. Ich bin jetzt im fünften Semester. Ich wollte schon ziemlich lange einmal in Paris wohnen, nicht nur für ein verlängertes Wochenende, und die ISEP hat mich wegen der technischen Ausrichtung besonders interessiert. Ich hatte den Eindruck, dass ich dort fachlich wirklich viel lernen kann – und bisher hat sich das auch bestätigt."
+    },
+    {
+      "rank": 17,
+      "score": 0.5813,
+      "document_id": "p10_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde zuerst überlegen, welche Art von Aufenthalt man eigentlich möchte. Eine eigene Wohnung oder WG bietet mehr Freiheit und Privatsphäre, während Au-pair finanziell günstiger sein kann und viel Kontakt zum französischen Alltag ermöglicht. Wenn man Au-pair mit Studium verbindet, sollte man die Aufgaben, Arbeitszeiten und freie Zeit unbedingt vorher klären. Für das Studium würde ich eher etwas weniger Kurse wählen und dafür genug Zeit für laufende Aufgaben und Projekte einplanen. Wenn man über eine Verlängerung des Erasmus-Aufenthalts nachdenkt, würde ich mich außerdem möglichst früh über die organisatorischen Voraussetzungen informieren."
+    },
+    {
+      "rank": 18,
+      "score": 0.5795,
+      "document_id": "p09_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Über drei Kanäle. Erstens die Erasmus-Gruppe an der ISEP selbst – wir waren eine überschaubare Zahl an Austauschstudierenden, da kennt man sich schnell alle. Zweitens über das Learning Track Project, wo ich in einer Gruppe mit französischen Studierenden gearbeitet habe. Und drittens über meine Mitbewohner, die mich mit in ihre Kneipen und zu ihren Freunden genommen haben. Das war für mich der wertvollste Teil, weil man über die WG die Stadt viel unabhängiger vom Studium erlebt.\n Ich bin viel mit dem Fahrrad durch Paris gefahren, das empfehle ich jedem – man lernt die Stadt so in zwei Monaten besser kennen als mit zwei Jahren Métro."
+    },
+    {
+      "rank": 19,
+      "score": 0.5787,
+      "document_id": "p09_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Klar die Wohnungssuche. Das Airbnb war ja nur als Puffer gedacht, aber eine langfristige Unterkunft zu finden, war schwieriger als gedacht. Das Pariser Wohnungsmarkt-System ist für Neulinge sehr zäh: Viele Inserate sind unseriös, die Nachfrage ist riesig, und als ausländischer Student ohne französisches Einkommen oder französische Bürgen sind viele Vermieter skeptisch. Ich hatte zwei oder drei Besichtigungen, bei denen nach den ersten fünf Minuten klar war, dass es nicht klappt, weil ich die üblichen Nachweise nicht vorlegen konnte.\n Dazu kam, dass ich vom International Office der ISEP bei diesem Thema leider keine wesentliche Unterstützung erfahren habe. Es gab Hinweise auf Plattformen und allgemeine Links, aber keine konkrete Hilfe. Das war ehrlich gesagt enttäuschend, gerade weil Wohnungssuche für Internationale die zentrale Hürde ist."
+    },
+    {
+      "rank": 20,
+      "score": 0.5728,
+      "document_id": "p11_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich wohne in einer WG im 15. Arrondissement und zahle ungefähr 700 Euro im Monat. Mein Gesamtbudget liegt bei etwa 1.200 Euro, also muss ich schon ein bisschen aufpassen.\n Paris ist nicht gerade billig, besonders wenn man oft auswärts isst oder spontan irgendwo hingeht. Andererseits kann man einiges zu Fuß oder mit dem Fahrrad machen, und dadurch spare ich zumindest bei den Fahrten.\n Das Zusammenleben in der WG ist nicht immer ganz einfach. Meine Mitbewohner sind teilweise ziemlich kindisch, gerade bei Ordnung und gemeinsamen Regeln. Es ist nichts Dramatisches, aber es nervt, wenn man nach einem langen Studientag nach Hause kommt und sich dann noch über Kleinigkeiten ärgern muss."
+    }
+  ]
+}

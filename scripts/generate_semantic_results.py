@@ -1,51 +1,31 @@
 import json
-from pathlib import Path
 
-from bm25_search import load_documents
-from semantic_search import (
-    CHUNK_OVERLAP_TOKENS,
-    CHUNK_SIZE_TOKENS,
-    MODEL_NAME,
-    SentenceTransformer,
-    build_or_load_embeddings,
-    chunk_documents,
-    search,
-)
+from search_data import ROOT, load_documents, load_test_queries
+from semantic_search import MODEL_ID, build_index, search
 
 
-ROOT = Path(__file__).resolve().parents[1]
-TEST_QUERIES_FILE = ROOT / "data" / "evaluation" / "test_queries.json"
-RESULTS_DIR = ROOT / "results" / "semantic_chunked"
+RESULTS_DIR = ROOT / "results" / "semantic"
 TOP_K = 20
-RETRIEVER = "semantic_chunked"
+RETRIEVER = "semantic"
 
 
 def main():
-    if not TEST_QUERIES_FILE.exists():
-        raise FileNotFoundError(f"Testfragen nicht gefunden: {TEST_QUERIES_FILE}")
-
-    evaluation_data = json.loads(TEST_QUERIES_FILE.read_text(encoding="utf-8"))
-    test_queries = evaluation_data.get("test_queries", [])
-    if not test_queries:
-        raise ValueError("In test_queries.json wurden keine Testfragen gefunden.")
-
+    test_queries = load_test_queries()
     documents = load_documents()
-    model = SentenceTransformer(MODEL_NAME)
-    document_chunks = chunk_documents(documents, model.tokenizer)
-    document_embeddings = build_or_load_embeddings(document_chunks, model)
+    model, document_embeddings = build_index(documents)
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
     print(f"Starte semantische Suche für {len(test_queries)} Testfragen.\n")
 
     for test_query in test_queries:
         query_id = test_query["query_id"]
-        query = test_query["query"]
+        query = test_query["information_need"]
         results = search(
             query,
-            document_chunks,
+            documents,
             model,
+            document_embeddings,
             top_k=TOP_K,
-            document_embeddings=document_embeddings,
         )
 
         output = {
@@ -53,9 +33,7 @@ def main():
             "query": query,
             "information_need": test_query.get("information_need"),
             "retriever": RETRIEVER,
-            "model": MODEL_NAME,
-            "chunk_size_tokens": CHUNK_SIZE_TOKENS,
-            "chunk_overlap_tokens": CHUNK_OVERLAP_TOKENS,
+            "model": MODEL_ID,
             "top_k": TOP_K,
             "results": results,
         }

@@ -1,34 +1,16 @@
 # scripts/generate_bm25_results.py
 
 import json
-from pathlib import Path
 
-from bm25_search import load_documents, search
+from bm25_search import search
+from search_data import ROOT, load_documents, load_test_queries
 
 
-ROOT = Path(__file__).resolve().parents[1]
-
-EVALUATION_DIR = ROOT / "data" / "evaluation"
-TEST_QUERIES_FILE = EVALUATION_DIR / "test_queries.json"
 RESULTS_DIR = ROOT / "results" / "bm25"
 
 
 def main():
-    if not TEST_QUERIES_FILE.exists():
-        raise FileNotFoundError(
-            f"Testfragen nicht gefunden: {TEST_QUERIES_FILE}"
-        )
-
-    with TEST_QUERIES_FILE.open("r", encoding="utf-8") as file:
-        evaluation_data = json.load(file)
-
-    test_queries = evaluation_data.get("test_queries", [])
-
-    if not test_queries:
-        raise ValueError(
-            "In test_queries.json wurden keine Testfragen gefunden."
-        )
-
+    test_queries = load_test_queries()
     documents = load_documents()
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 

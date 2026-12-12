@@ -1,3 +1,4 @@
+import argparse
 import json
 import math
 from pathlib import Path
@@ -6,8 +7,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 REFERENCE_STANDARD_DIR = ROOT / "data" / "evaluation" / "reference_standard"
-BM25_RESULTS_DIR = ROOT / "results" / "bm25"
-METRICS_FILE = ROOT / "results" / "metrics" / "bm25_metrics.json"
+RESULTS_DIRS = {
+    "bm25": ROOT / "results" / "bm25",
+    "semantic": ROOT / "results" / "semantic",
+}
+METRICS_DIR = ROOT / "results" / "metrics"
 
 K = 10
 RELEVANT_THRESHOLD = 3
@@ -32,7 +36,7 @@ def calculate_dcg(relevance_scores: list[int]) -> float:
 
 def get_document_ids(search_result: dict) -> list[str]:
     """
-    Read BM25 document IDs from the 'results' field.
+    Read retrieved document IDs from the 'results' field.
     Use at most the first K results.
     """
     return [
@@ -41,9 +45,9 @@ def get_document_ids(search_result: dict) -> list[str]:
     ]
 
 
-def calculate_metrics(reference_standard: dict, bm25_result: dict) -> dict:
+def calculate_metrics(reference_standard: dict, search_result: dict) -> dict:
     """
-    Compare a BM25 top-K ranking with a query's Reference Standard.
+    Compare a search top-K ranking with a query's Reference Standard.
     Documents not listed in the Reference Standard implicitly receive
     a relevance score of 0.
     """
@@ -52,7 +56,7 @@ def calculate_metrics(reference_standard: dict, bm25_result: dict) -> dict:
         for item in reference_standard.get("results", [])
     }
 
-    retrieved_document_ids = get_document_ids(bm25_result)
+    retrieved_document_ids = get_document_ids(search_result)
 
     retrieved_relevance_scores = [
         judgments.get(document_id, 0)
@@ -164,15 +168,27 @@ def calculate_metrics(reference_standard: dict, bm25_result: dict) -> dict:
 
 
 def main():
+    parser = argparse.ArgumentParser(
+        description="Evaluate search results against the Reference Standard."
+    )
+    parser.add_argument(
+        "--retriever",
+        choices=sorted(RESULTS_DIRS),
+        default="bm25",
+        help="Search results to evaluate (default: bm25).",
+    )
+    args = parser.parse_args()
+
+    results_dir = RESULTS_DIRS[args.retriever]
+    metrics_file = METRICS_DIR / f"{args.retriever}_metrics.json"
+
     if not REFERENCE_STANDARD_DIR.exists():
         raise FileNotFoundError(
             f"Reference Standard directory not found: {REFERENCE_STANDARD_DIR}"
         )
 
-    if not BM25_RESULTS_DIR.exists():
-        raise FileNotFoundError(
-            f"BM25 results directory not found: {BM25_RESULTS_DIR}"
-        )
+    if not results_dir.exists():
+        raise FileNotFoundError(f"Search results directory not found: {results_dir}")
 
     reference_files = sorted(REFERENCE_STANDARD_DIR.glob("Q*.json"))
 
@@ -182,23 +198,22 @@ def main():
         )
 
     all_metrics = []
-    missing_bm25_results = []
+    missing_results = []
 
     for reference_file in reference_files:
         reference_standard = load_json(reference_file)
         query_id = reference_standard["query_id"]
 
-        # Q01 -> bm25_q01_top20.json
-        bm25_file = BM25_RESULTS_DIR / f"bm25_{query_id.lower()}_top20.json"
+        result_file = results_dir / f"{args.retriever}_{query_id.lower()}_top20.json"
 
-        if not bm25_file.exists():
-            print(f"No BM25 result for {query_id}: {bm25_file.name}")
-            missing_bm25_results.append(query_id)
+        if not result_file.exists():
+            print(f"No {args.retriever} result for {query_id}: {result_file.name}")
+            missing_results.append(query_id)
             continue
 
-        bm25_result = load_json(bm25_file)
+        search_result = load_json(result_file)
 
-        metrics = calculate_metrics(reference_standard, bm25_result)
+        metrics = calculate_metrics(reference_standard, search_result)
         all_metrics.append(metrics)
 
         if metrics["evaluation_status"] != "included":
@@ -223,7 +238,7 @@ def main():
 
     if not all_metrics:
         raise ValueError(
-            "No BM25 results could be evaluated against the Reference Standard."
+            f"No {args.retriever} results could be evaluated against the Reference Standard."
         )
 
     evaluated_metrics = [
@@ -259,14 +274,14 @@ def main():
     ]
 
     summary = {
-        "retriever": "bm25",
+        "retriever": args.retriever,
         "k": K,
         "relevant_threshold": RELEVANT_THRESHOLD,
         "relevance_scale": "0-5",
         "num_queries_available": len(all_metrics),
         "num_queries_evaluated": len(evaluated_metrics),
         "excluded_queries": excluded_queries,
-        "missing_bm25_results": missing_bm25_results,
+        "missing_results": missing_results,
         "mean_ndcg_at_10": round(mean_ndcg_at_10, 4),
         "mean_precision_at_10": round(mean_precision_at_10, 4),
         "mean_recall_at_10": round(mean_recall_at_10, 4),
@@ -309,9 +324,9 @@ def main():
         ],
     }
 
-    METRICS_FILE.parent.mkdir(parents=True, exist_ok=True)
+    metrics_file.parent.mkdir(parents=True, exist_ok=True)
 
-    with METRICS_FILE.open("w", encoding="utf-8") as file:
+    with metrics_file.open("w", encoding="utf-8") as file:
         json.dump(summary, file, ensure_ascii=False, indent=2)
 
     print("\nOverall results:")
@@ -321,7 +336,7 @@ def main():
     print(f"Mean Precision@10: {mean_precision_at_10:.4f}")
     print(f"Mean Recall@10:    {mean_recall_at_10:.4f}")
     print(f"Mean MRR@10:       {mean_mrr_at_10:.4f}")
-    print(f"Saved to: {METRICS_FILE.relative_to(ROOT)}")
+    print(f"Saved to: {metrics_file.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

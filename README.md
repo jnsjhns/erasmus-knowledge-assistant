@@ -26,6 +26,7 @@ All people, interviews, and experiences in this project are synthetic. They do n
 - `data/processed/personas.json` — structured persona metadata
 - `data/processed/questions.json` — structured interview guide
 - `data/processed/official_info.json` — official information used by search
+- `scripts/search_data.py` — shared document and evaluation-query loading for BM25 and semantic search
 - `data/evaluation/test_queries.json` — evaluation queries and information needs
 - `data/evaluation/reference_standard/` — relevance judgments for each query (`Q01.json` to `Q15.json`), exported from the manual-review workbook
 - Each query file reports the number of judged documents (scores 1–5) and relevant documents (scores 3–5); results contain document IDs and relevance scores, not ranks
@@ -85,25 +86,37 @@ BM25 uses each query's full `information_need` question and NLTK's standard Germ
 
 ## Semantic Search
 
-Run a single query:
+Run a single full-text search:
 
 ```bash
-python scripts/semantic_search.py "wohnung kosten paris" --json
+python scripts/semantic_search.py "Wie viel kostet das Wohnen und Leben in Paris für Austauschstudierende?" --json
 ```
 
-The first run downloads the multilingual embedding model and caches document embeddings in `data/processed/document_embeddings.npz`. Later searches reuse the cache; it is rebuilt when the documents or model change. Results are ranked by cosine similarity.
+Generate semantic results for all evaluation questions:
+
+```bash
+python scripts/generate_semantic_results.py
+```
+
+Semantic search embeds each full document as-is (without chunking) and ranks results by cosine similarity. The multilingual model is loaded and document embeddings are rebuilt on each run.
 
 ## Evaluation
 
 The relevance judgments use scores from 0 to 5. Scores of 3 or higher count as relevant for Precision, Recall, and MRR. nDCG uses the graded scores.
 
-Run the metric calculation:
+Evaluate BM25 results:
 
 ```bash
 python scripts/calculate_metrics.py
 ```
 
-The metric script reads the Top-20 files in `results/bm25/`, evaluates their first 10 results, and writes the report to `results/metrics/bm25_metrics.json`.
+Evaluate semantic-search results with the same Reference Standard:
+
+```bash
+python scripts/calculate_metrics.py --retriever semantic
+```
+
+The metric script reads the Top-20 files for the selected retriever, evaluates their first 10 results, and writes the report to `results/metrics/<retriever>_metrics.json`.
 
 Queries with no relevant Reference Standard judgments have undefined Recall. Their per-query Recall is stored as `null` and excluded from the mean Recall.
 

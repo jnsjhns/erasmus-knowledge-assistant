@@ -1,0 +1,170 @@
+{
+  "query_id": "Q06",
+  "query": "Welche Schwierigkeiten gibt es bei der Wohnungssuche und was hilft dabei?",
+  "information_need": "Welche Schwierigkeiten gibt es bei der Wohnungssuche und was hilft dabei?",
+  "retriever": "semantic",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.5967,
+      "document_id": "p09_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Drei Punkte:\n Erstens: Das Wohnungsproblem nicht auf die leichte Schulter nehmen. Ich würde genau wie ich eine befristete Übergangslösung für die ersten Wochen buchen und dann vor Ort in Ruhe suchen. Und vorher über Visale informieren, das erspart Frustration.\n Zweitens: Französisch lernen, auch wenn die Kurse auf Englisch sind. Mit B1-Niveau kam ich im Alltag gut klar, und ohne Französisch ist die Wohnungssuche und einfach der ganze Verwaltungsalltag deutlich anstrengender.\n Drittens: Seid offen für die wirtschaftlicheren Kurse, wenn ihr wie ich aus einem technischen Programm kommt – Governance und Risk Management haben mir eine Perspektive gegeben, die ich zu Hause so nicht bekommen hätte.\n Und fahrt Fahrrad in Paris. Vertraut mir."
+    },
+    {
+      "rank": 2,
+      "score": 0.5948,
+      "document_id": "OFF_04",
+      "source_type": "official",
+      "topic": "housing",
+      "text": "Die ISEP unterstützt Austauschstudierende bei der Wohnungssuche. Möglich sind unter anderem ein Wohnheim, ein privates Zimmer oder eine Wohnung. Das genaue Verfahren wird nach der Zulassung mitgeteilt."
+    },
+    {
+      "rank": 3,
+      "score": 0.5825,
+      "document_id": "p06_q2_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe im Internet auf den üblichen Plattformen für möblierte Wohnungen gesucht. Dazu habe ich mir ein paar Angebote angeschaut, die über Bekannte meiner Familie in Frankreich gelaufen sind. Am Ende habe ich eine kleine möblierte Einzimmerwohnung im 5. genommen. Sie war nicht groß, aber die Lage war ideal, weil ich zu Fuß oder mit dem Rad schnell in der Uni war. Ich habe mich ziemlich schnell entschieden, weil gute Wohnungen schnell weg sind und ich nicht ewig in einer Zwischenlösung hängen wollte.\n Im Nachhinein war ich da wahrscheinlich zu schnell und hatte zu wenig verglichen. Mit knapp 1.000 € im Monat war das schon die obere Grenze für ein Semester. Ich hätte früher angefangen und auch Viertel angeschaut, die etwas weiter draußen liegen. Dort ist es günstiger, und die Métro ist ja sowieso schnell. Außerdem hätte ich ernsthafter über eine WG oder ein Zimmer nachgedacht. Ich wollte unbedingt meine Ruhe haben, aber das hat mich am Ende doch viel gekostet. Und ich hätte vorher genauer nachgefragt, was in der Miete alles drin ist, also Nebenkosten, Internet und so weiter."
+    },
+    {
+      "rank": 4,
+      "score": 0.567,
+      "document_id": "p04_q6_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ja, besonders wenn das Budget begrenzt ist oder man nicht viel Zeit in die private Wohnungssuche investieren möchte. Für mich war der größte Vorteil, dass die Unterkunft schon vor der Anreise geklärt war. Dadurch hatte ich weniger Stress und musste mich in den ersten Wochen nicht zusätzlich um eine Wohnung kümmern.\n Ein weiterer Vorteil war, dass dort viele andere Studierende gewohnt haben. Dadurch war es einfacher, erste Kontakte zu knüpfen.\n Der Nachteil ist, dass man weniger Komfort und Privatsphäre hat. Mein Zimmer war klein und die Gemeinschaftsbereiche wurden von mehreren Personen genutzt. Man muss außerdem mit den Regeln des Wohnheims und mit unterschiedlichen Gewohnheiten der anderen Bewohner klarkommen.\n Wenn mir vor allem eine günstige und unkomplizierte Unterkunft wichtig wäre, würde ich CROUS wieder wählen. Wenn ich mehr Platz und Privatsphäre wollte und ein höheres Budget hätte, würde ich eher nach einer privaten Wohnung oder einer guten WG suchen."
+    },
+    {
+      "rank": 5,
+      "score": 0.5415,
+      "document_id": "p04_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Bewerbung lief über meine Heimatuniversität und das Erasmus-Programm. Ich musste mich relativ früh um das Learning Agreement, Versicherungen und weitere Dokumente kümmern. Die Unterkunft war für mich zunächst die größte Unsicherheit. Eine private Wohnung in Paris war mir zu teuer und die Wohnungssuche aus Spanien heraus erschien mir kompliziert. Deshalb habe ich mich für ein CROUS-Wohnheim beworben.\n Die Bewerbung dafür habe ich möglichst früh gemacht, weil ich gehört hatte, dass die Plätze begrenzt sind. Als die Zusage kam, war ich erleichtert, weil ich dadurch schon vor der Anreise wusste, wo ich wohnen würde. Für die Anreise selbst habe ich nicht viel organisiert, aber ich war trotzdem nervös, weil ich nur wenig Französisch konnte."
+    },
+    {
+      "rank": 6,
+      "score": 0.541,
+      "document_id": "p11_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Unterkunft würde ich nicht nur darauf achten, ob das Zimmer günstig ist und gut aussieht. Gerade bei einer WG würde ich versuchen, vorher möglichst viel über die Mitbewohner und das Zusammenleben herauszufinden. Wenn möglich, würde ich auch einmal mit den zukünftigen Mitbewohnern telefonieren oder zumindest genauer nachfragen, wie sie sich die Aufgaben in der Wohnung vorstellen. 700 Euro für ein Zimmer sind im Nachhinein nicht unbedingt günstig, wenn man sich dafür jeden Tag über das Zusammenleben ärgert.\n Bei der Kurswahl würde ich außerdem nicht versuchen, möglichst viele anspruchsvolle Kurse gleichzeitig zu nehmen. Wenn mehrere Kurse gleichzeitig Projekte und Prüfungen haben, kann sich der Arbeitsaufwand plötzlich ziemlich stark konzentrieren. Ich würde deshalb nicht nur auf die ECTS schauen, sondern auch darauf, wie die Prüfungs- und Abgabetermine liegen.\n Und was Paris selbst betrifft: Ich würde mir nicht vornehmen, in den ersten Wochen unbedingt alles sehen zu müssen. Ich hatte am Anfang ständig das Gefühl, ich müsste jede freie Stunde nutzen, um etwas zu unternehmen. Dadurch hatte ich irgendwann fast mehr Stress mit meiner Freizeit als mit dem Studium. Mittlerweile plane ich nicht mehr alles im Voraus und lasse auch einfach einmal einen Abend frei.\n Am wichtigsten finde ich aber, dass man sich selbst ein bisschen aus der Komfortzone bewegt. Gerade wenn man offen auf andere zugeht, findet man relativ schnell Leute. Gleichzeitig würde ich nicht erwarten, dass der gesamte Aufenthalt automatisch durch Erasmus-Veranstaltungen organisiert wird. Man muss schon selbst aktiv werden und auch einmal allein irgendwo hingehen."
+    },
+    {
+      "rank": 7,
+      "score": 0.5368,
+      "document_id": "p01_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde zuerst sagen: Kümmert euch früh um die Unterkunft und fragt nicht nur auf den großen Wohnungsportalen. Bei mir hat es über persönliche Kontakte geklappt. Deshalb würde ich auch bei der Hochschule und im eigenen Umfeld nachfragen, selbst wenn man erst einmal denkt, dass dort wahrscheinlich niemand etwas weiß.\n Beim Budget würde ich vorsichtig rechnen. Geld, das beantragt ist, aber noch nicht ausgezahlt wurde, würde ich nicht für die nächste Miete einplanen. Mir hat dieser Puffer einiges an Stress erspart.\n Für das Studium: Klärt vorher möglichst genau, welche Kurse ihr anerkennen lassen könnt. Und sobald ihr vor Ort seid, schaut nach, ob der Stundenplan tatsächlich funktioniert. Mein Learning Agreement war abgestimmt, trotzdem gab es noch die Überschneidung bei den Laboren.\n Bei Gruppenprojekten lohnt es sich, am Anfang über Erwartungen zu sprechen. Ich hätte gern früh Klarheit darüber, wer was übernimmt und wie wir zusammenarbeiten. Gleichzeitig würde ich mir selbst sagen: Du musst nicht jede Kleinigkeit vorgeben, nur weil du schon Berufserfahrung hast.\n Und ein bisschen Französisch vor der Abreise würde ich auf jeden Fall wieder machen. Mein A1-Kurs hat nicht alle Probleme gelöst, aber ich musste wenigstens nicht bei jedem Einkauf komplett bei null anfangen.\n Was ich genauso machen würde: mir Zeit für die Stadt nehmen. Wenn ich nur zwischen Wohnung und Hochschule unterwegs wäre, hätte ich zwar meine Kurse in Paris absolviert, aber von Paris selbst ziemlich wenig mitbekommen."
+    },
+    {
+      "rank": 8,
+      "score": 0.5321,
+      "document_id": "p06_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Fangt früh mit der Wohnungssuche an und rechnet ehrlich durch, was ihr euch leisten könnt. Eine eigene Wohnung in guter Lage klingt super, ist aber teuer. Eine WG wäre vielleicht günstiger gewesen und hätte mehr Kontakte gebracht. Wählt Kurse, die euch wirklich interessieren, und nutzt die Stadt zu Fuß oder mit dem Rad, denn das spart Geld und macht Spaß."
+    },
+    {
+      "rank": 9,
+      "score": 0.5181,
+      "document_id": "p05_q2_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei der Wohnungssuche war für mich am schwierigsten, dass es extrem schnell gehen muss in Paris. Du siehst eine Anzeige, schreibst eine Nachricht, und wenn du nicht innerhalb von ein paar Stunden antwortest oder die Unterlagen schickst, ist das Zimmer schon weg. Das war für mich neu – in Turin lief das alles viel entspannter.\n Was mich zusätzlich genervt hat: Viele Vermieter wollen französische Bürgen oder mindestens drei Monatsmieten im Voraus. Als Erasmus-Student ohne französisches Einkommen bist du da natürlich im Nachteil. Ich hab ein paar Absagen bekommen, einfach weil ich keine französischen Garantien vorlegen konnte.\n Was mir letztendlich geholfen hat: Ich hab mich auf WG-Gesuche konzentriert, wo private Untervermieter suchen, nicht große Agenturen. Die sind oft flexibler, was Dokumente angeht. Außerdem hab ich meine Bewerbungsmappe auf Französisch vorbereitet – Anschreiben, Lebenslauf, Scholastic Records, alles kompakt in einer PDF. Das hat professioneller gewirkt.\n Am Ende war es ein Zimmer in einer WG im 13. Arrondissement, das über eine Facebook-Gruppe für internationale Studierende ausgeschrieben war. Der Hauptmieter war selbst Ausländer, hat die Situation verstanden und war bereit, mich ohne französische Bürgschaft zu nehmen. Ich musste nur die erste Miete plus Kaution im Voraus zahlen. War nicht billig, aber besser als nichts.\n Im Nachhinein würde ich sagen: Sei schnell, hab alle Unterlagen bereit, und such eher bei privaten Vermietern oder WGs statt bei großen Agenturen. Das macht es als Ausländer deutlich einfacher."
+    },
+    {
+      "rank": 10,
+      "score": 0.5126,
+      "document_id": "p01_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Am schwierigsten finde ich die Kombination aus Studium und Verwaltung. Beides wäre für sich wahrscheinlich gut machbar. Aber wenn mehrere Abgaben anstehen und dann noch eine Rückfrage zum Wohngeld kommt, für die ich wieder Unterlagen zusammensuchen muss, wird es irgendwann zu viel.\n Beim Studium setze ich mich auch selbst unter Druck. Ich möchte die Leistungen rechtzeitig abschließen, weil ich die Nachweise für die Bildungskarenz brauche. Dadurch fällt es mir schwer, bei einer Gruppenaufgabe einfach zu sagen: Wird schon irgendwie.\n Wenn andere später anfangen möchten, denke ich sofort darüber nach, was alles schiefgehen könnte. Ich versuche, das sachlich anzusprechen. Aber innerlich bin ich nicht immer so gelassen, wie ich vielleicht wirke.\n Bei der CAF war eher das Warten schwierig. Man reicht etwas ein und weiß dann längere Zeit nicht, ob es passt oder ob noch etwas fehlt. Mit begrenztem Französisch nachzufragen kostet zusätzlich Überwindung.\n Dass ich älter bin als viele andere, spielt da manchmal mit hinein. Ich habe andere Verpflichtungen und denke vielleicht stärker an die Folgen, wenn etwas nicht klappt. Das heißt aber nicht, dass die jüngeren Studierenden grundsätzlich sorglos sind. Manche arbeiten sehr zuverlässig. Es hängt schon von den einzelnen Personen ab."
+    },
+    {
+      "rank": 11,
+      "score": 0.5086,
+      "document_id": "p06_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich hatte meine eigene kleine Wohnung im 5. Arrondissement, mit knapp 1.000 € Miete im Monat. Die Lage ist super, ich konnte viel zu Fuß machen oder mit dem Fahrrad fahren, und die Métro gab es für längere Strecken. Aber das Geld war schon knapp, weil die Miete einen großen Teil vom Budget gefressen hat. Beim Essen und bei den Ausgaben im Alltag musste ich darum aufpassen. Ich habe öfter selbst gekocht, statt auszugehen."
+    },
+    {
+      "rank": 12,
+      "score": 0.5009,
+      "document_id": "p06_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Bewerbung lief über meine Heimatuni, mit Nomination und dann ein paar Formularen für die ISEP. Das war okay, nur etwas Papierkram. Sprachlich musste ich mich nicht vorbereiten. Die Anreise war unkompliziert, ich bin einfach hingefahren und hatte nicht so viel Gepäck. Die Wohnungssuche war der anstrengendste Teil. Ich wollte keine WG, sondern was Eigenes, und so bin ich in einer kleinen Wohnung im 5. Arrondissement gelandet. Das war ziemlich teuer."
+    },
+    {
+      "rank": 13,
+      "score": 0.4996,
+      "document_id": "OFF_06",
+      "source_type": "official",
+      "topic": "housing_costs",
+      "text": "Studierende können unter bestimmten Voraussetzungen eine staatliche Wohnbeihilfe erhalten: APL, ALF oder ALS. Voraussetzungen sind unter anderem ein angemieteter, angemessener Wohnraum, keine nahe Verwandtschaft zum Vermieter sowie niedrige Einkünfte. Die erste Auszahlung erfolgt in der Regel etwa zwei Monate nach Antragstellung. Bei einer WG kann jede Person einen eigenen Antrag stellen."
+    },
+    {
+      "rank": 14,
+      "score": 0.4938,
+      "document_id": "p10_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Erasmus-Bewerbung lief über meine Heimathochschule. Ich musste die üblichen Unterlagen einreichen und mich frühzeitig um das Learning Agreement kümmern. Bei der Unterkunft habe ich mich bewusst gegen eine klassische Wohnung oder WG entschieden und nach einer Au-pair-Stelle gesucht. Dadurch konnte ich die Wohnungssuche vermeiden und gleichzeitig stärker in den französischen Alltag eintauchen. Ich habe über eine Au-pair-Plattform eine Gastfamilie gefunden und mich bereits vor meiner Anreise mit der Familie ausgetauscht. Dabei haben wir vorab besprochen, welche Aufgaben ich übernehmen soll, wie viele Stunden ich arbeite und wann ich freie Zeit für mein Studium habe."
+    },
+    {
+      "rank": 15,
+      "score": 0.4914,
+      "document_id": "p09_q8",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Klar die Wohnungssuche. Das Airbnb war ja nur als Puffer gedacht, aber eine langfristige Unterkunft zu finden, war schwieriger als gedacht. Das Pariser Wohnungsmarkt-System ist für Neulinge sehr zäh: Viele Inserate sind unseriös, die Nachfrage ist riesig, und als ausländischer Student ohne französisches Einkommen oder französische Bürgen sind viele Vermieter skeptisch. Ich hatte zwei oder drei Besichtigungen, bei denen nach den ersten fünf Minuten klar war, dass es nicht klappt, weil ich die üblichen Nachweise nicht vorlegen konnte.\n Dazu kam, dass ich vom International Office der ISEP bei diesem Thema leider keine wesentliche Unterstützung erfahren habe. Es gab Hinweise auf Plattformen und allgemeine Links, aber keine konkrete Hilfe. Das war ehrlich gesagt enttäuschend, gerade weil Wohnungssuche für Internationale die zentrale Hürde ist."
+    },
+    {
+      "rank": 16,
+      "score": 0.4871,
+      "document_id": "p12_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde die Unterkunft und das Learning Agreement wirklich früh angehen. Vor allem bei der Wohnungssuche würde ich nicht erst kurz vor der Abreise anfangen. Und man sollte vorsichtig sein, bevor man Geld überweist. Ich habe bei manchen Angeboten schon ein komisches Gefühl gehabt und würde lieber einmal zu viel prüfen.\n Beim Budget würde ich auch realistischer planen. Nicht nur die Miete einrechnen, sondern auch Kaution, Transport, Lebensmittel und die ganzen kleinen Ausgaben. Die merkt man am Anfang gar nicht so stark, aber sie summieren sich.\n Bei den Kursen würde ich alle Inhalte und ECTS vorher mit der Heimatuniversität absprechen. Und auch wenn die meisten Kurse auf Englisch sind, würde ich vorher ein bisschen Französisch lernen. Schon einfache Sätze helfen im Alltag.\n Mein wichtigster Tipp wäre aber, in der ersten Woche aktiv auf andere Leute zuzugehen. Das ist vielleicht etwas unangenehm, besonders wenn man niemanden kennt, aber bei mir hat die Sportgruppe wirklich einen Unterschied gemacht. Dadurch hatte ich relativ schnell Leute, mit denen ich etwas unternehmen konnte, und Paris hat sich viel weniger fremd angefühlt."
+    },
+    {
+      "rank": 17,
+      "score": 0.486,
+      "document_id": "p04_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe in einem CROUS-Wohnheim gewohnt. Für mich war das vor allem deshalb praktisch, weil ich dadurch bereits vor meiner Anreise eine Unterkunft hatte und mich nicht mit privaten Vermietern, Besichtigungen oder komplizierten Mietverträgen beschäftigen musste.\n Das Zimmer war relativ klein und eher funktional eingerichtet. Küche und teilweise auch andere Bereiche habe ich mit anderen Studierenden geteilt. Dafür waren die Kosten deutlich niedriger als bei vielen privaten Wohnungen in Paris.\n Bei den Lebenshaltungskosten habe ich vor allem unterschätzt, wie schnell sich kleinere Ausgaben summieren. Essen gehen, Kaffee, Aktivitäten und spontane Fahrten waren einzeln nicht extrem teuer, aber über einen Monat kam einiges zusammen. Deshalb habe ich angefangen, häufiger selbst zu kochen und meine Ausgaben etwas genauer zu verfolgen."
+    },
+    {
+      "rank": 18,
+      "score": 0.4847,
+      "document_id": "p06_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich versuche immer erst, Sachen selbst zu lösen. Beim Geld habe ich meine Ausgaben im Blick behalten und gespart, wo es ging, zum Beispiel beim Essen und bei den Wegen mit Fahrrad statt Métro. An der Miete selbst konnte ich nichts ändern. Von der ISEP habe ich dafür keine spezielle Hilfe bekommen, und ich habe auch nicht aktiv danach gefragt. Bei der Identitätsfrage hat mir einfach das Reden mit Leuten geholfen."
+    },
+    {
+      "rank": 19,
+      "score": 0.4845,
+      "document_id": "p05_q2",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Bewerbung lief eigentlich ganz smooth. An meiner Heimatuni in Turin gab es ein Erasmus-Büro, das hat die meisten Formalitäten übernommen. Ich musste Motivationsschreiben, Notenspiegel und so Zeug einreichen, dann kam relativ schnell die Zusage.\n Bei der Unterkunftssuche war’s schon stressiger. Ich wollte nicht zu viel Miete zahlen, aber gleichzeitig auch nicht total am Rand wohnen. Hab dann über verschiedene Facebook-Gruppen und WG-Gesuche gesucht und am Ende ein Zimmer in einer WG im 13. Arrondissement gefunden. Die Anreise war dann relativ unkompliziert – Flug von Turin nach Paris, dann mit der RER direkt in die Stadt."
+    },
+    {
+      "rank": 20,
+      "score": 0.4823,
+      "document_id": "p10_q6",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe ein eigenes Zimmer bei meiner Gastfamilie. Durch die Au-pair-Vereinbarung zahle ich keine klassische Miete, sondern übernehme bestimmte Aufgaben und die Betreuung der Kinder. Das ist finanziell natürlich ein großer Vorteil gegenüber einer normalen Wohnung in Paris. Gleichzeitig muss man sich bewusst sein, dass man dadurch weniger unabhängig ist und die Aufgaben und Arbeitszeiten mit dem Studium vereinbaren muss. Bei den sonstigen Ausgaben versuche ich eher sparsam zu sein und viel zu Fuß oder mit der Metro zu machen."
+    }
+  ]
+}
