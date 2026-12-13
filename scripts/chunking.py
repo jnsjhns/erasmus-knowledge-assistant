@@ -32,6 +32,17 @@ def load_tokenizer():
     return AutoTokenizer.from_pretrained(MODEL_ID, use_fast=True)
 
 
+def encode_full_text(tokenizer, text, add_special_tokens=False):
+    backend_tokenizer = getattr(tokenizer, "backend_tokenizer", None)
+    if backend_tokenizer is None:
+        return None
+
+    tokenizer_type = type(backend_tokenizer)
+    full_tokenizer = tokenizer_type.from_str(backend_tokenizer.to_str())
+    full_tokenizer.no_truncation()
+    return full_tokenizer.encode(text, add_special_tokens=add_special_tokens)
+
+
 def chunk_documents(
     documents,
     tokenizer,
@@ -48,14 +59,19 @@ def chunk_documents(
         elif tokenizer is None:
             raise ValueError("Ein Tokenizer ist erforderlich, wenn Chunking aktiviert ist.")
         else:
-            encoded = tokenizer(
-                text,
-                add_special_tokens=False,
-                return_offsets_mapping=True,
-            )
+            encoding = encode_full_text(tokenizer, text)
+            if encoding is None:
+                encoded = tokenizer(
+                    text,
+                    add_special_tokens=False,
+                    return_offsets_mapping=True,
+                )
+                offsets = encoded["offset_mapping"]
+            else:
+                offsets = encoding.offsets
             offsets = [
                 (start, end)
-                for start, end in encoded["offset_mapping"]
+                for start, end in offsets
                 if end > start
             ]
 
