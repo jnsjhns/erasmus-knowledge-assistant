@@ -27,17 +27,12 @@ def tokenize(text):
     ]
 
 
-def search(
-    query,
+def build_index(
     documents,
-    top_k=20,
     chunk_size=DEFAULT_CHUNK_SIZE,
     overlap=DEFAULT_OVERLAP,
     tokenizer=None,
 ):
-    if top_k < 1:
-        raise ValueError("top_k muss mindestens 1 sein.")
-
     validate_chunk_settings(chunk_size, overlap)
 
     if tokenizer is None and chunk_size > 0:
@@ -55,6 +50,12 @@ def search(
     ]
 
     bm25 = BM25Okapi(tokenized_corpus)
+    return chunks, bm25
+
+
+def search_index(query, chunks, bm25, top_k=20):
+    if top_k < 1:
+        raise ValueError("top_k muss mindestens 1 sein.")
 
     tokenized_query = tokenize(query)
 
@@ -69,6 +70,23 @@ def search(
         if score > 0
     ]
     return aggregate_chunk_scores(chunk_scores, top_k)
+
+
+def search(
+    query,
+    documents,
+    top_k=20,
+    chunk_size=DEFAULT_CHUNK_SIZE,
+    overlap=DEFAULT_OVERLAP,
+    tokenizer=None,
+):
+    chunks, bm25 = build_index(
+        documents,
+        chunk_size=chunk_size,
+        overlap=overlap,
+        tokenizer=tokenizer,
+    )
+    return search_index(query, chunks, bm25, top_k=top_k)
 
 
 def print_human_results(query, results):

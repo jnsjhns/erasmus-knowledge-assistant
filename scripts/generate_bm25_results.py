@@ -3,7 +3,7 @@
 import argparse
 import json
 
-from bm25_search import search
+from bm25_search import build_index, search_index
 from chunking import (
     DEFAULT_CHUNK_SIZE,
     DEFAULT_OVERLAP,
@@ -37,6 +37,12 @@ def main():
     test_queries = load_test_queries()
     documents = load_documents()
     tokenizer = load_tokenizer() if args.chunk_size > 0 else None
+    chunks, bm25 = build_index(
+        documents,
+        chunk_size=args.chunk_size,
+        overlap=args.overlap,
+        tokenizer=tokenizer,
+    )
     results_dir.mkdir(parents=True, exist_ok=True)
 
     print(
@@ -48,13 +54,11 @@ def main():
         query = test_query["information_need"]
 
         print(f"[{query_id}] {query}")
-        results = search(
+        results = search_index(
             query,
-            documents,
+            chunks,
+            bm25,
             top_k=20,
-            chunk_size=args.chunk_size,
-            overlap=args.overlap,
-            tokenizer=tokenizer,
         )
 
         output = {
