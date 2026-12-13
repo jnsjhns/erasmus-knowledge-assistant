@@ -1,0 +1,213 @@
+{
+  "query_id": "Q09",
+  "query": "Welche Unterstützung bietet das International Office oder die ISEP bei Problemen, und wo müssen Studierende sich selbst helfen?",
+  "information_need": "Welche Unterstützung bietet das International Office oder die ISEP bei Problemen, und wo müssen Studierende sich selbst helfen?",
+  "retriever": "semantic",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "run_id": "chunk64_overlap12",
+  "chunk_size_tokens": 64,
+  "overlap_tokens": 12,
+  "top_k": 20,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.6792,
+      "document_id": "p12_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Beim Geld habe ich am Anfang ehrlich gesagt ein bisschen zu locker gelebt. Nach dem ersten Monat habe ich dann gemerkt, dass ich so nicht weit komme. Danach habe ich angefangen, meine Ausgaben genauer aufzuschreiben und mir ungefähr festzulegen, wie viel ich pro Woche für Essen und Freizeit ausgeben kann.\n Wir haben auch oft gemeinsam in der WG gekocht. Das war günstiger und gleichzeitig eine gute Möglichkeit, etwas mit den anderen zu machen. Für Freizeit habe ich öfter kostenlose Sachen gemacht, zum Beispiel Spaziergänge oder Sport.\n Bei organisatorischen Problemen habe ich meistens zuerst selbst auf der ISEP-Webseite oder in meinen Unterlagen gesucht. Wenn ich danach noch nicht weiterwusste, habe ich beim International Office nachgefragt. Andere Austauschstudierende waren ebenfalls sehr hilfreich, weil manche Probleme bei ihnen schon einmal aufgetreten waren.\n Beim Französisch habe ich versucht, nicht sofort auf Englisch zu wechseln. Das hat nicht immer funktioniert und manchmal war es auch etwas unangenehm, wenn ich kaum verstanden habe, was die andere Person sagt. Aber wahrscheinlich habe ich dadurch mehr gelernt, als wenn ich immer sofort ins Englische gewechselt hätte.",
+      "matched_chunk": "Spaziergänge oder Sport.\n Bei organisatorischen Problemen habe ich meistens zuerst selbst auf der ISEP-Webseite oder in meinen Unterlagen gesucht. Wenn ich danach noch nicht weiterwusste, habe ich beim International Office nachgefragt. Andere Austauschstudierende waren ebenfalls sehr hilfreich, weil manche Probleme bei ihnen schon",
+      "chunk_id": "p12_q9_2"
+    },
+    {
+      "rank": 2,
+      "score": 0.6597,
+      "document_id": "p10_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich plane meine Woche inzwischen möglichst früh und stimme mich mit der Gastfamilie ab, wenn an der ISEP besonders viel zu tun ist. Für die Sprache versuche ich, möglichst viel Französisch im Alltag zu sprechen, auch wenn ich nicht alles verstehe. Neue Wörter schreibe ich mir auf und versuche, sie später wieder zu verwenden. Bei organisatorischen Fragen zur ISEP kann ich mich an das International Office wenden. Bei fachlichen Problemen helfen mir außerdem die Lehrenden oder andere Studierende.",
+      "matched_chunk": "verstehe. Neue Wörter schreibe ich mir auf und versuche, sie später wieder zu verwenden. Bei organisatorischen Fragen zur ISEP kann ich mich an das International Office wenden. Bei fachlichen Problemen helfen mir außerdem die Lehrenden oder andere Studierende.",
+      "chunk_id": "p10_q9_1"
+    },
+    {
+      "rank": 3,
+      "score": 0.624,
+      "document_id": "p12_q4",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die Kurswahl war grundsätzlich gut organisiert, aber es gab ein paar Überschneidungen und später auch Änderungen bei den Stundenplänen. Ich hatte Software Engineering, Web Development, Datenbanken, Projektmanagement und einen Französischkurs ausgewählt.\n Ich habe die Kurse zuerst mit dem Angebot der ISEP und danach mit meiner Universität in Zagreb verglichen. Bei manchen Kursen musste ich dann noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen.\n Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst ziemlich genau aufpassen. Ich habe irgendwann gemerkt, dass man sich nicht darauf verlassen sollte, dass automatisch alles passt, nur weil ein Kurs im Learning Agreement steht. Ich wollte 30 ECTS machen und hatte deshalb schon etwas Angst, dass am Ende ein Kurs nicht anerkannt wird.",
+      "matched_chunk": "die Kurse zuerst mit dem Angebot der ISEP und danach mit meiner Universität in Zagreb verglichen. Bei manchen Kursen musste ich dann noch einmal nachfragen, ob die Inhalte und der Arbeitsaufwand wirklich für die Anerkennung passen.\n Das International Office an der ISEP hat mir dabei geholfen, aber ich musste trotzdem selbst",
+      "chunk_id": "p12_q4_1"
+    },
+    {
+      "rank": 4,
+      "score": 0.61,
+      "document_id": "p11_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe versucht, Probleme möglichst direkt anzusprechen, bevor sie sich über längere Zeit aufstauen. Zum Beispiel haben wir über die Reinigung und gemeinsame Regeln gesprochen. Das funktioniert manchmal ganz gut, aber natürlich kann man nicht erwarten, dass sich alle plötzlich gleich verhalten.\n Ich glaube, ich musste auch lernen, nicht jede Kleinigkeit persönlich zu nehmen. Wenn man mit mehreren Menschen zusammenlebt, gibt es einfach unterschiedliche Gewohnheiten. Bei größeren Problemen würde ich allerdings schon versuchen, klar zu sagen, was mich stört, statt einfach immer nachzugeben.\n Die ISEP war für mich vor allem bei Fragen zum Studium und zur Organisation eine Anlaufstelle. Bei einem WG-Konflikt würde ich jetzt nicht erwarten, dass die Universität das für mich löst.",
+      "matched_chunk": "sagen, was mich stört, statt einfach immer nachzugeben.\n Die ISEP war für mich vor allem bei Fragen zum Studium und zur Organisation eine Anlaufstelle. Bei einem WG-Konflikt würde ich jetzt nicht erwarten, dass die Universität das für mich löst.",
+      "chunk_id": "p11_q9_2"
+    },
+    {
+      "rank": 5,
+      "score": 0.6001,
+      "document_id": "p09_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich habe es letztlich über den klassischen Weg gelöst: täglich Anzeigen durchsuchen, auf seriöse Inserate schreiben, mit einem kurzen, ordentlichen Vorstellungsschreiben – auf Französisch, das hat glaube ich tatsächlich einen Unterschied gemacht. Beim Besuch der WG hatte ich alle Dokumente dabei: Immatrikulationsbescheinigung, Kontoauszüge, Kopie des Ausweises. Und ich habe relativ früh erwähnt, dass ich mit der Erasmus-Zusage und dem Zuschuss finanziell abgesichert bin.\n Was geholfen hätte und wovon ich erst später erfahren habe: Visale, die staatliche Bürgschaft für Studierende unter 30. Das kann man als internationaler Student beantragen und damit das Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende hat dann aber die WG in Vanves funktioniert, und zwar über den klassischen Weg – Bestätigung meines Bauchgefühls: man muss einfach dranbleiben. Von der ISEP selbst kam, wie gesagt, bei der Wohnungsfrage keine substanzielle Unterstützung, die Lösung war im Wesentlichen Eigeninitiative.",
+      "matched_chunk": "t bin.\n Was geholfen hätte und wovon ich erst später erfahren habe: Visale, die staatliche Bürgschaft für Studierende unter 30. Das kann man als internationaler Student beantragen und damit das Bürgen-Problem umgehen. Das hätte mir ein paar Absagen ersparen können. Am Ende",
+      "chunk_id": "p09_q9_2"
+    },
+    {
+      "rank": 6,
+      "score": 0.5901,
+      "document_id": "p07_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich recherchiere viel selbst und nutze Übersetzungs-Apps. Bei wichtigen Sachen frage ich lieber direkt nach, bevor ich etwas falsch verstehe. Ich lerne jetzt auch langsam ein paar Basics, zum Beispiel für Bestellungen und Begrüßungen. Von der ISEP kam Unterstützung vor allem über die Ansprechpersonen für Austauschstudierende, die auf Fragen geantwortet haben. Hilfe gab es auch von anderen Leuten im Wohnheim, die schon länger Französisch können.",
+      "matched_chunk": ". Von der ISEP kam Unterstützung vor allem über die Ansprechpersonen für Austauschstudierende, die auf Fragen geantwortet haben. Hilfe gab es auch von anderen Leuten im Wohnheim, die schon länger Französisch können.",
+      "chunk_id": "p07_q9_1"
+    },
+    {
+      "rank": 7,
+      "score": 0.5484,
+      "document_id": "p08_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Was mir dann letztlich geholfen hat: Ich habe ein paar Kurse wieder abgewählt. Das war für mich ein schwieriger Schritt, weil es sich erstmal wie ein Eingeständnis angefühlt hat, dass ich es nicht schaffe – aber rückblicklich war es genau richtig. Ich habe mich auf die Kurse konzentriert, die ich für mein Erasmus brauche, und der Druck wurde deutlich weniger. Reden musste ich dafür mit der internationalen Koordination an der ISEP, und das war – wieder mal typisch für mich – das eigentliche Hindernis. Ich habe die E-Mail dreimal umformuliert, bevor ich sie abgeschickt habe. Aber die Antwort war total unkompliziert, abwählen war in der Frist kein Problem, und man hat mir auch versichert, dass mein Learning Agreement angepasst werden kann. Meine Koordinatorin in Köln war auch per E-Mail erreichbar und hat beruhigt. So ganz allein gelassen wurde ich also nicht, ich musste nur den ersten Schritt machen, und das war für mich die eigentliche Herausforderung.",
+      "matched_chunk": "lich war es genau richtig. Ich habe mich auf die Kurse konzentriert, die ich für mein Erasmus brauche, und der Druck wurde deutlich weniger. Reden musste ich dafür mit der internationalen Koordination an der ISEP, und das war – wieder mal typisch für mich – das eigentliche Hindernis. Ich habe die",
+      "chunk_id": "p08_q9_1"
+    },
+    {
+      "rank": 8,
+      "score": 0.5449,
+      "document_id": "p05_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Das Studium an der ISEP ist schon intensiv, aber fair. Die Kurse sind eher praxisorientiert, es gibt viele Projekte und Gruppenarbeiten. Der Unterricht ist auf Englisch, was für mich kein Problem war, aber für manche andere schon eine Umstellung.\n Der Arbeitsaufwand ist höher als an meiner Heimatuni, würde ich sagen. Es gibt regelmäßig Deadlines für Projekte, und man muss schon selbstständig arbeiten. Aber ich fand das gut, weil man dadurch wirklich was lernt und nicht nur Vorlesungen hört.",
+      "matched_chunk": "Das Studium an der ISEP ist schon intensiv, aber fair. Die Kurse sind eher praxisorientiert, es gibt viele Projekte und Gruppenarbeiten. Der Unterricht ist auf Englisch, was für mich kein Problem war, aber für manche andere schon eine Umstellung.\n Der Arbeitsaufwand ist höher als an meiner Heimatuni,",
+      "chunk_id": "p05_q5_0"
+    },
+    {
+      "rank": 9,
+      "score": 0.5403,
+      "document_id": "p09_q5",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Die ISEP ist eine kleine, sehr spezialisierte Ingenieursschule – das merkt man überall. Klassen sind klein, die Dozenten sind ansprechbar, vieles ist praxisnah organisiert. Der Unterricht war stärker strukturiert und termingetaktet, als ich es von meiner Hochschule kenne: klare Deadlines, Gruppenprojekte, Präsentationen.\n Der Arbeitsaufwand war meiner Einschätzung nach moderat bis ordentlich. Risk Management und Governance waren leselastig mit Fallstudien, Management Training war eher praktisch mit Übungen und Präsentationen, und das Learning Track Project war der größte Brocken, weil da ein ganzes Projekt über das Semester läuft. Insgesamt: machbar, aber man sollte die Projekte nicht vor sich herschieben. Und man muss sich darauf einstellen, dass die Schule technisch geprägt ist – die wirtschaftliche Tiefe, die ich mir erhofft hatte, war vorhanden, aber halt im Rahmen einer Ingenieursschule.",
+      "matched_chunk": "Die ISEP ist eine kleine, sehr spezialisierte Ingenieursschule – das merkt man überall. Klassen sind klein, die Dozenten sind ansprechbar, vieles ist praxisnah organisiert. Der Unterricht war stärker strukturiert und termingetaktet, als ich es von meiner Hochschule kenne: klare Dead",
+      "chunk_id": "p09_q5_0"
+    },
+    {
+      "rank": 10,
+      "score": 0.5393,
+      "document_id": "OFF_04",
+      "source_type": "official",
+      "topic": "housing",
+      "text": "Die ISEP unterstützt Austauschstudierende bei der Wohnungssuche. Möglich sind unter anderem ein Wohnheim, ein privates Zimmer oder eine Wohnung. Das genaue Verfahren wird nach der Zulassung mitgeteilt.",
+      "matched_chunk": "Die ISEP unterstützt Austauschstudierende bei der Wohnungssuche. Möglich sind unter anderem ein Wohnheim, ein privates Zimmer oder eine Wohnung. Das genaue Verfahren wird nach der Zulassung mitgeteilt.",
+      "chunk_id": "OFF_04_0"
+    },
+    {
+      "rank": 11,
+      "score": 0.5346,
+      "document_id": "p04_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Lucia, bin 24 Jahre alt und komme aus Spanien. Ich studiere im Bachelor an der Universität Sevilla und bin für ein ganzes Studienjahr nach Paris gegangen. Ich wollte schon länger einmal für längere Zeit in Paris leben und die Stadt nicht nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "matched_chunk": "nur als Touristin kennenlernen. Außerdem wollte ich internationale Erfahrungen sammeln und selbstständiger werden. Die ISEP hat für mich gut gepasst, weil es dort viele englischsprachige Kurse gibt und ich mein Studium dadurch auch während des Auslandsaufenthalts weiterführen konnte.",
+      "chunk_id": "p04_q1_1"
+    },
+    {
+      "rank": 12,
+      "score": 0.5322,
+      "document_id": "p01_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei den Gruppenarbeiten hilft mir, möglichst früh konkret zu werden. Nicht nur: „Wir sollten bald anfangen“, sondern: Wer übernimmt welchen Teil, und wann schauen wir gemeinsam darauf?\n Ich habe dafür zum Beispiel das Repository eingerichtet und eine Struktur für die Dokumentation vorbereitet. So etwas liegt mir durch meine frühere Arbeit. Ich versuche aber, die Aufgaben nicht einfach für alle festzulegen, sondern gemeinsam abzustimmen.\n Das klappt nicht immer sofort. Ich muss manchmal auch akzeptieren, dass jemand anders arbeitet als ich und trotzdem rechtzeitig ein gutes Ergebnis liefert.\n Bei der Kursüberschneidung hat mir das International Office geholfen. Für die Organisation innerhalb unserer Projektgruppen mussten wir bisher eher selbst eine Lösung finden.\n Bei der CAF habe ich irgendwann alle Unterlagen ausgedruckt und bin persönlich zu einer Außenstelle gegangen. Vorher hatte ich mir die wichtigsten Sätze auf Französisch aufgeschrieben.\n Im Gespräch stellte sich heraus, dass es ein Missverständnis bei einer Angabe in der Vermieterbescheinigung gab. Das konnte ich dort klären. Die Auszahlung ist damit aber nicht automatisch erledigt; darauf warte ich weiterhin. Immerhin wusste ich danach besser, woran der Antrag gehangen hatte.\n Und ganz praktisch hilft mir die Wohnung. Dort kann ich mich zurückziehen und die Sachen in Ruhe sortieren. Außerdem hatte ich mein Budget ohne CAF-Auszahlung geplant. Dadurch ist die Verzögerung ärgerlich, aber nicht sofort ein finanzieller Notfall.",
+      "matched_chunk": "arbeitet als ich und trotzdem rechtzeitig ein gutes Ergebnis liefert.\n Bei der Kursüberschneidung hat mir das International Office geholfen. Für die Organisation innerhalb unserer Projektgruppen mussten wir bisher eher selbst eine Lösung finden.\n Bei der CAF habe ich irgendwann alle Unterlagen ausgedruckt und bin persönlich zu einer Außenstelle gegangen.",
+      "chunk_id": "p01_q9_2"
+    },
+    {
+      "rank": 13,
+      "score": 0.5253,
+      "document_id": "p10_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Annica, 23 Jahre alt und studiere im fünften Semester Software Design and Cloud Computing an der FH JOANNEUM in Kapfenberg. Ich wollte schon länger für einen längeren Zeitraum ins Ausland und habe mich deshalb für ein Erasmus-Semester entschieden. Paris hat mich wegen der internationalen Umgebung und des großen kulturellen Angebots interessiert. Die ISEP hat außerdem ein gutes Angebot für Informatik, sodass ich dort mein Studium fachlich weiterführen kann. Ursprünglich war ein Semester geplant, aber inzwischen überlege ich, meinen Aufenthalt auf ein ganzes Jahr zu verlängern.",
+      "matched_chunk": "-Semester entschieden. Paris hat mich wegen der internationalen Umgebung und des großen kulturellen Angebots interessiert. Die ISEP hat außerdem ein gutes Angebot für Informatik, sodass ich dort mein Studium fachlich weiterführen kann. Ursprünglich war ein Semester geplant, aber inzwischen überlege ich, meinen Aufenthalt auf ein",
+      "chunk_id": "p10_q1_1"
+    },
+    {
+      "rank": 14,
+      "score": 0.5225,
+      "document_id": "OFF_01",
+      "source_type": "official",
+      "topic": "application",
+      "text": "Bewerbungsfristen für Austauschstudierende an der ISEP sind der 31. Mai für das erste Semester (Anfang September bis Ende Januar) und der 31. Oktober für das zweite Semester (Anfang Februar bis Ende Juni). Interessierte Studierende müssen zunächst über das International Office ihrer Heimatuniversität nominiert werden.",
+      "matched_chunk": "Bewerbungsfristen für Austauschstudierende an der ISEP sind der 31. Mai für das erste Semester (Anfang September bis Ende Januar) und der 31. Oktober für das zweite Semester (Anfang Februar bis Ende Juni). Interessierte Studierende müssen zunächst über das International Office ihrer Heimatuniversität nominiert werden.",
+      "chunk_id": "OFF_01_0"
+    },
+    {
+      "rank": 15,
+      "score": 0.5181,
+      "document_id": "p02_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich bin Luca, 25, aus Italien. Ich studiere in Bologna Computer Science and Engineering im Master und bin für ein Semester an die ISEP gegangen. Mein Schwerpunkt ist eher so Systemarchitektur, Cloud, solche Sachen. Ich programmiere gern, aber ich will auch verstehen, wie das ganze Zeug dahinter zusammenhängt.\n Warum Paris? Ehrlich gesagt waren schon Freunde von mir dort. Das hat die Entscheidung ziemlich erleichtert. Ich hatte dadurch nicht dieses Gefühl, komplett allein irgendwo anzufangen. Und eine Studienkollegin war im Jahr davor an der ISEP, mit der habe ich viel gesprochen. Ich habe mich schon ziemlich auf ihre Einschätzung verlassen, statt selbst wochenlang alles zu recherchieren.\n Die englischsprachigen IT-Kurse haben dann auch gut gepasst. Französisch konnte ich am Anfang überhaupt nicht, also auf Französisch zu studieren wäre … ja, keine besonders intelligente Idee gewesen. Gleichzeitig wollte ich mal aus Bologna raus. Mir war das Studium dort teilweise zu theoretisch, immer erst sehr viel reden und irgendwann vielleicht etwas bauen. Von der ISEP habe ich mir mehr Projekte und praktische Arbeit versprochen. Und Paris war natürlich auch nicht nur eine akademische Entscheidung. Ich wollte Leute kennenlernen, ausgehen und schauen, ob sich vielleicht ein Kontakt für ein späteres Praktikum ergibt. Aber gute Noten wollte ich trotzdem. Nur zum Feiern bin ich nicht hingegangen.",
+      "matched_chunk": "eine Studienkollegin war im Jahr davor an der ISEP, mit der habe ich viel gesprochen. Ich habe mich schon ziemlich auf ihre Einschätzung verlassen, statt selbst wochenlang alles zu recherchieren.\n Die englischsprachigen IT-Kurse haben dann auch gut gepasst. Französisch",
+      "chunk_id": "p02_q1_2"
+    },
+    {
+      "rank": 16,
+      "score": 0.5102,
+      "document_id": "p09_q7",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Über drei Kanäle. Erstens die Erasmus-Gruppe an der ISEP selbst – wir waren eine überschaubare Zahl an Austauschstudierenden, da kennt man sich schnell alle. Zweitens über das Learning Track Project, wo ich in einer Gruppe mit französischen Studierenden gearbeitet habe. Und drittens über meine Mitbewohner, die mich mit in ihre Kneipen und zu ihren Freunden genommen haben. Das war für mich der wertvollste Teil, weil man über die WG die Stadt viel unabhängiger vom Studium erlebt.\n Ich bin viel mit dem Fahrrad durch Paris gefahren, das empfehle ich jedem – man lernt die Stadt so in zwei Monaten besser kennen als mit zwei Jahren Métro.",
+      "matched_chunk": "Über drei Kanäle. Erstens die Erasmus-Gruppe an der ISEP selbst – wir waren eine überschaubare Zahl an Austauschstudierenden, da kennt man sich schnell alle. Zweitens über das Learning Track Project, wo ich in einer Gruppe mit französischen Studierenden gearbeitet habe. Und drittens über",
+      "chunk_id": "p09_q7_0"
+    },
+    {
+      "rank": 17,
+      "score": 0.51,
+      "document_id": "p09_q1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich heiße Kevin, bin 23 Jahre alt und komme aus den Niederlanden. An der HZ University of Applied Sciences in Vlissingen mache ich meinen Bachelor in Information and Communication Technology, das Erasmus-Semester war mein fünftes Semester. Die Entscheidung für die ISEP war für mich recht pragmatisch: Ich wollte ohnehin ein Semester in Paris verbringen, das stand für mich relativ früh fest. Die ISEP kam dazu, weil ich meine technischen Kenntnisse gerne um wirtschaftliche und organisatorische Themen ergänzen wollte – also nicht nochmal reine Programmierkurse, sondern eher Governance, Risikomanagement, sowas. Das passte zu meinem Plan, weil ich in meinem bisherigen Studium genau diese Management-Perspektive teilweise vermisst habe. Und ehrlich gesagt: Eine große Stadt für ein paar Monate richtig kennenlernen, das war auch ein Grund.",
+      "matched_chunk": ". Die Entscheidung für die ISEP war für mich recht pragmatisch: Ich wollte ohnehin ein Semester in Paris verbringen, das stand für mich relativ früh fest. Die ISEP kam dazu, weil ich meine technischen Kenntnisse gerne um wirtschaftliche und organisatorische Themen ergänzen wollte – also nicht nochmal reine Programmierkurs",
+      "chunk_id": "p09_q1_1"
+    },
+    {
+      "rank": 18,
+      "score": 0.5037,
+      "document_id": "p15_q9_1",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Ich würde das vor der Abreise getrennt für Anerkennung und Förderung klären. Bei der Erasmus-Koordination in Groningen würde ich konkret nachfragen: Wie viele ECTS muss ich anmelden, wie viele muss ich tatsächlich bestehen und was passiert mit der Förderung, wenn ich darunter bleibe? Zusätzlich würde ich klären, welche ISEP-Kurse mir tatsächlich für meinen Studiengang angerechnet werden.\n Die Antworten würde ich mir schriftlich geben lassen und zusammen mit dem Learning Agreement speichern. Ich hatte diese beiden Themen vorher ziemlich durcheinandergeworfen und außerdem eine Zahl von 15 bis 20 ECTS aus einer Erasmus-Gruppe übernommen, ohne zu prüfen, ob sie für meinen Fall überhaupt stimmt. Das würde ich heute nicht mehr machen.",
+      "matched_chunk": "darunter bleibe? Zusätzlich würde ich klären, welche ISEP-Kurse mir tatsächlich für meinen Studiengang angerechnet werden.\n Die Antworten würde ich mir schriftlich geben lassen und zusammen mit dem Learning Agreement speichern. Ich hatte diese beiden Themen vorher ziemlich durcheinandergeworfen und außerdem eine Zahl von 15 bis 20 ECTS aus",
+      "chunk_id": "p15_q9_1_1"
+    },
+    {
+      "rank": 19,
+      "score": 0.5036,
+      "document_id": "p04_q9",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Bei den fachlichen Problemen habe ich zunächst versucht, selbstständig Lösungen zu finden. Ich habe Vorlesungsunterlagen noch einmal durchgearbeitet, zusätzliche Quellen gesucht und KI genutzt, wenn mir ein Konzept oder ein Fachbegriff nicht klar war. Das hat meistens gut funktioniert, solange ich schon ungefähr verstanden hatte, worum es ging.\n Wenn ich organisatorische Fragen hatte, habe ich mich an das International Office der ISEP oder meine Erasmus-Koordinatorin in Sevilla gewandt. Anfangs habe ich manchmal zu allgemein gefragt und dadurch nicht die Antwort bekommen, die ich eigentlich gebraucht hätte. Später habe ich meine Fragen konkreter formuliert und möglichst direkt angegeben, welchen Kurs oder welches Dokument es betrifft.\n Gegen das Heimweh hat mir vor allem geholfen, regelmäßig mit meiner Familie zu telefonieren, aber gleichzeitig meinen Alltag in Paris nicht aufzugeben. Ich habe versucht, mich auch dann mit anderen zu verabreden, wenn ich eigentlich lieber zu Hause geblieben wäre.",
+      "matched_chunk": "meistens gut funktioniert, solange ich schon ungefähr verstanden hatte, worum es ging.\n Wenn ich organisatorische Fragen hatte, habe ich mich an das International Office der ISEP oder meine Erasmus-Koordinatorin in Sevilla gewandt. Anfangs habe ich manchmal zu allgemein gefragt und dadurch nicht die Antwort bekommen",
+      "chunk_id": "p04_q9_1"
+    },
+    {
+      "rank": 20,
+      "score": 0.5004,
+      "document_id": "p15_q10",
+      "source_type": "interview",
+      "topic": "",
+      "text": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement.\n Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen, wie viele laufende Abgaben, Gruppenarbeiten und Anwesenheitspflichten ein Kurs hat. Und plant neben dem Studium bewusst Zeit für Paris ein, aber nicht so, als gäbe es am nächsten Morgen keine Uni. Ich hätte mir einiges erspart, wenn ich früher verstanden hätte, dass ein Erasmus-Semester gleichzeitig Studium und Aufenthalt ist.",
+      "matched_chunk": "Lest die Mails von beiden Hochschulen und klärt vor der Abreise genau, welche Leistungen ihr für Anerkennung und Förderung braucht. Lasst euch wichtige Informationen schriftlich geben und speichert sie zusammen mit dem Learning Agreement.\n Bei der Kurswahl würde ich nicht nur nach interessanten Inhalten gehen, sondern auch prüfen,",
+      "chunk_id": "p15_q10_0"
+    }
+  ]
+}

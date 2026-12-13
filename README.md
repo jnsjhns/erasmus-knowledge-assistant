@@ -99,6 +99,14 @@ python scripts/generate_semantic_results.py
 
 Both generators use the same chunk size, overlap, and run directory. For example, run each with `--chunk-size 80 --overlap 20 --run-id chunks80` to compare them without overwriting another configuration. Chunk hits are grouped by their original document ID before evaluation.
 
+Inspect what a document's chunks contain and what the model actually receives after its token limit:
+
+```bash
+python scripts/inspect_chunks.py p02_q3 --chunk-size 0 --overlap 0
+```
+
+Use the default chunk settings by leaving out those options, or provide another `--chunk-size` and `--overlap`. The script reports both the chunk text and the text retained for embedding.
+
 Compare the embeddings of two text chunks with the same model used by semantic search:
 
 ```bash
